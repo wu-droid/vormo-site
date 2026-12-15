@@ -37,7 +37,7 @@
       --serif-en: "Cormorant Garamond", Georgia, "Times New Roman", serif;
 
       --surface-carbo: #0B0C0E;
-      --surface-adama: #14161A;
+      --surface-adama: #C8CDD5;
       --surface-nube: #E2E4E8;
       --surface-fjell: #282722;
       --surface-ossa: #7B7E84;
@@ -64,7 +64,7 @@
     }
 
     body.theme-carbo { --bg: var(--surface-carbo); --surface-panel: #121316; --bg-drawer: #101114; --ink: #F2F2EF; --ink-2: rgba(242,242,239,.68); --ink-3: rgba(242,242,239,.42); --line: rgba(255,255,255,.09); --line-2: rgba(255,255,255,.22); --btn-bg: #F2F2EF; --btn-ink: #0B0C0E; --accent: #D7DCE2; --wm-color: #FFFFFF; --wm-opacity: .085; }
-    body.theme-adama { --bg: var(--surface-adama); --surface-panel: #1B1E24; --bg-drawer: #16181D; --ink: #F5F6F8; --ink-2: rgba(235,239,246,.74); --ink-3: rgba(210,218,230,.48); --line: rgba(226,233,244,.12); --line-2: rgba(226,233,244,.28); --btn-bg: #EEF1F6; --btn-ink: #121418; --accent: #DCE3EE; --wm-color: #E6ECF5; --wm-opacity: .095; }
+    body.theme-adama { --bg: var(--surface-adama); --surface-panel: rgba(244, 247, 251, 0.74); --bg-drawer: #D8DCE3; --ink: #101216; --ink-2: rgba(16, 18, 22, .72); --ink-3: rgba(16, 18, 22, .48); --line: rgba(16, 18, 22, .12); --line-2: rgba(16, 18, 22, .28); --btn-bg: #111318; --btn-ink: #F5F7FA; --accent: #101216; --wm-color: #FFFFFF; --wm-opacity: .34; }
     body.theme-nube  { --bg: var(--surface-nube);  --surface-panel: #ECEEF1; --bg-drawer: #EFF1F4; --ink: #16181B; --ink-2: rgba(22,24,27,.68); --ink-3: rgba(22,24,27,.45); --line: rgba(22,24,27,.10); --line-2: rgba(22,24,27,.22); --btn-bg: #16181B; --btn-ink: #F4F5F7; --accent: #16181B; --wm-color: #16181B; --wm-opacity: .11; }
     body.theme-fjell { --bg: var(--surface-fjell); --surface-panel: #31302A; --bg-drawer: #2D2C26; --ink: #EEEDE6; --ink-2: rgba(238,237,230,.68); --ink-3: rgba(238,237,230,.45); --line: rgba(238,237,230,.11); --line-2: rgba(169,183,104,.46); --btn-bg: #A9B768; --btn-ink: #1D1D18; --accent: #A9B768; --wm-color: #E7E6DB; --wm-opacity: .11; }
     body.theme-ossa  { --bg: var(--surface-ossa);  --surface-panel: #85888E; --bg-drawer: #6B6E74; --ink: #FFFFFF; --ink-2: rgba(255,255,255,.88); --ink-3: rgba(255,255,255,.66); --line: rgba(255,255,255,.20); --line-2: rgba(255,255,255,.46); --btn-bg: #FFFFFF; --btn-ink: #1F2124; --accent: #FFFFFF; --wm-color: #FFFFFF; --wm-opacity: .11; }
@@ -270,36 +270,44 @@
     .mobile-line-pill .en { font-size: 10px; letter-spacing: .18em; color: var(--ink-3); }
 
     /* ==========================================================================
-       ADAMA / SU MISURA FLOWING GREY-SILVER LUMINOUS ATMOSPHERE
+       ADAMA / SU MISURA LIQUID-SILVER ATMOSPHERE & FACET GLINTS
        ========================================================================== */
     .adama-atmosphere {
       position: fixed; inset: 0; z-index: 0; pointer-events: none; overflow: hidden;
       opacity: 0; transition: opacity .95s var(--ease);
-      background: radial-gradient(ellipse 92% 82% at 50% 30%, #1B1E25 0%, #14161A 56%, #0F1115 100%);
+      background: linear-gradient(132deg, #B6BDC8 0%, #DCE1E9 28%, #C1C7D1 54%, #E6EAF1 78%, #B2B9C5 100%);
     }
     body.theme-adama .adama-atmosphere { opacity: 1; }
+    .adama-brushed-sheen {
+      position: absolute; inset: 0; pointer-events: none; opacity: .7;
+      background: repeating-linear-gradient(116deg, rgba(255,255,255,.065) 0px, rgba(255,255,255,.065) 1px, transparent 1px, transparent 4px);
+    }
     .adama-veil { position: absolute; pointer-events: none; will-change: transform, opacity; }
     .adama-veil-1 {
-      width: 78vw; height: 68vh; left: -12vw; top: -10vh;
-      background: radial-gradient(ellipse 58% 48% at 50% 50%, rgba(214,222,236,.16) 0%, rgba(168,178,194,.06) 48%, transparent 74%);
-      filter: blur(40px);
-      animation: adamaDrift1 20s ease-in-out infinite alternate;
+      width: 82vw; height: 70vh; left: -12vw; top: -10vh;
+      background: radial-gradient(ellipse 62% 48% at 50% 50%, rgba(255,255,255,.78) 0%, rgba(242,246,252,.30) 46%, transparent 74%);
+      filter: blur(34px);
+      animation: adamaDrift1 16s ease-in-out infinite alternate;
     }
     .adama-veil-2 {
-      width: 140vw; height: 42vh; left: -20vw; top: 24vh;
-      background: linear-gradient(112deg, transparent 16%, rgba(210,219,234,.08) 44%, rgba(244,248,255,.13) 50%, rgba(190,200,218,.06) 58%, transparent 84%);
-      filter: blur(46px); transform-origin: center;
-      animation: adamaSweep 26s ease-in-out infinite alternate;
+      width: 145vw; height: 42vh; left: -22vw; top: 24vh;
+      background: linear-gradient(114deg, transparent 22%, rgba(255,255,255,.24) 43%, rgba(255,255,255,.84) 50%, rgba(232,238,247,.26) 57%, transparent 78%);
+      filter: blur(22px); transform-origin: center;
+      animation: adamaSweep 14s ease-in-out infinite alternate;
     }
     .adama-veil-3 {
-      width: 64vw; height: 64vh; right: -10vw; bottom: -14vh;
-      background: radial-gradient(circle at 50% 50%, rgba(194,204,220,.13) 0%, rgba(136,146,164,.04) 50%, transparent 72%);
-      filter: blur(48px);
-      animation: adamaDrift2 18s ease-in-out infinite alternate;
+      width: 68vw; height: 66vh; right: -10vw; bottom: -14vh;
+      background: radial-gradient(ellipse 56% 52% at 50% 50%, rgba(110,120,136,.36) 0%, rgba(146,156,172,.14) 48%, transparent 72%);
+      filter: blur(42px);
+      animation: adamaDrift2 19s ease-in-out infinite alternate;
     }
+    .adama-facets { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+    .adama-facet-line { stroke: rgba(255,255,255,.46); stroke-width: .8; animation: adamaFacetPulse 11s ease-in-out infinite alternate; }
+    .adama-glint { fill: #FFFFFF; transform-box: fill-box; transform-origin: center; opacity: 0; animation: adamaGlint var(--gd, 7s) ease-in-out var(--gdelay, 0s) infinite; }
     .adama-cursor-glow {
-      position: absolute; left: 0; top: 0; width: 560px; height: 560px; border-radius: 50%;
-      background: radial-gradient(circle, rgba(226,234,248,.10) 0%, rgba(188,198,214,.03) 44%, transparent 70%);
+      position: absolute; left: 0; top: 0; width: 520px; height: 520px; border-radius: 50%;
+      background: radial-gradient(circle, rgba(255,255,255,.64) 0%, rgba(240,245,252,.22) 38%, transparent 70%);
+      mix-blend-mode: overlay;
       opacity: 0; transition: opacity .6s ease; will-change: transform, opacity;
     }
     body.theme-adama .adama-cursor-glow.is-active { opacity: 1; }
@@ -309,13 +317,22 @@
       100% { transform: translate3d(34vw, 4vh, 0) scale(.96); opacity: .82; }
     }
     @keyframes adamaSweep {
-      0%   { transform: translate3d(-12vw, 6vh, 0) rotate(-6deg); opacity: .66; }
+      0%   { transform: translate3d(-14vw, 6vh, 0) rotate(-6deg); opacity: .66; }
       50%  { transform: translate3d(6vw, -2vh, 0) rotate(-1deg); opacity: 1; }
-      100% { transform: translate3d(16vw, 8vh, 0) rotate(4deg); opacity: .72; }
+      100% { transform: translate3d(18vw, 8vh, 0) rotate(4deg); opacity: .72; }
     }
     @keyframes adamaDrift2 {
       0%   { transform: translate3d(0, 0, 0) scale(.94); opacity: .72; }
       100% { transform: translate3d(-20vw, -12vh, 0) scale(1.08); opacity: 1; }
+    }
+    @keyframes adamaFacetPulse {
+      0%   { opacity: .35; }
+      100% { opacity: .85; }
+    }
+    @keyframes adamaGlint {
+      0%, 72%, 100% { opacity: 0; transform: scale(.35) rotate(0deg); }
+      84%           { opacity: .92; transform: scale(1.12) rotate(45deg); }
+      92%           { opacity: .25; transform: scale(.65) rotate(90deg); }
     }
 
     /* ==========================================================================
@@ -340,7 +357,14 @@
       transition: opacity .65s var(--ease);
     }
     .collection-watermark-char.is-switching { opacity: 0; }
-    body.theme-adama .collection-watermark-char { text-shadow: 0 0 64px rgba(220, 230, 245, 0.14); }
+    body.theme-adama .collection-watermark-char {
+      text-shadow: 0 0 48px rgba(255, 255, 255, 0.55);
+      animation: adamaWmFloat 9s ease-in-out infinite alternate;
+    }
+    @keyframes adamaWmFloat {
+      0%   { margin-top: 0px; filter: drop-shadow(0 0 24px rgba(255,255,255,.35)); }
+      100% { margin-top: -14px; filter: drop-shadow(0 0 44px rgba(255,255,255,.65)); }
+    }
 
     /* ==========================================================================
        MAIN STAGE
@@ -462,7 +486,17 @@
     body.theme-fjell .line-switch-btn.is-active::after, body.theme-fjell .filter-tab.is-active::after { background: var(--accent); }
     body.theme-fjell .collection-en-label { color: var(--accent); }
     body.theme-adama .line-switch-btn.is-active::after, body.theme-adama .filter-tab.is-active::after { background: var(--accent); }
-    body.theme-adama .collection-en-label { color: var(--accent); }
+    body.theme-adama .collection-en-label { color: var(--ink-2); letter-spacing: .26em; }
+    body.theme-adama #collection-cn-heading {
+      background: linear-gradient(115deg, #0D0F13 0%, #4A5260 36%, #0D0F13 50%, #6A7384 64%, #0D0F13 100%);
+      background-size: 240% 100%;
+      -webkit-background-clip: text; background-clip: text; color: transparent;
+      animation: adamaMetalText 7.5s ease-in-out infinite;
+    }
+    @keyframes adamaMetalText {
+      0%, 100% { background-position: 100% 0; }
+      50%      { background-position: 0% 0; }
+    }
 
     .segmented-filter { display: flex; gap: clamp(18px, 2.4vw, 30px); align-items: center; }
     .filter-tab {
@@ -546,39 +580,75 @@
     .swatch-preview-row { display: flex; gap: 5px; flex-shrink: 0; }
     .swatch-mini-dot { width: 7px; height: 7px; border-radius: 50%; box-shadow: 0 0 0 1px var(--line-2); }
 
-    /* ADAMA (Frosted mineral-slate luxury panels + flowing silver hairline & blueprint draw) */
-    .adama-panel { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: clamp(24px, 4vw, 56px); align-items: stretch; }
+    /* ADAMA (Frosted-platinum silver panels + 3D specular tilt, scanline & blueprint draw) */
+    .adama-panel { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: clamp(24px, 4vw, 56px); align-items: stretch; perspective: 1400px; }
     .adama-blueprint-box, .adama-content-col {
       position: relative; overflow: hidden;
-      background: linear-gradient(155deg, rgba(31,35,43,.86) 0%, rgba(19,21,26,.92) 100%);
-      -webkit-backdrop-filter: blur(16px); backdrop-filter: blur(16px);
-      border: 1px solid rgba(226,233,244,.14);
-      box-shadow: 0 24px 64px rgba(0,0,0,.38);
+      background:
+        radial-gradient(420px circle at var(--mx, 50%) var(--my, 20%), rgba(255,255,255,.58), transparent 62%),
+        linear-gradient(148deg, rgba(252,253,255,.80) 0%, rgba(226,231,239,.68) 52%, rgba(244,247,252,.76) 100%);
+      -webkit-backdrop-filter: blur(22px) saturate(1.15); backdrop-filter: blur(22px) saturate(1.15);
+      border: 1px solid rgba(255,255,255,.78);
+      box-shadow: 0 24px 60px rgba(26,34,48,.14), inset 0 1px 0 rgba(255,255,255,.92);
+      transform: rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg));
+      transition: transform .35s var(--ease), box-shadow .45s var(--ease), border-color .45s var(--ease);
+    }
+    .adama-blueprint-box:hover, .adama-content-col:hover {
+      border-color: rgba(255,255,255,.95);
+      box-shadow: 0 30px 72px rgba(20,28,42,.18), inset 0 1px 0 rgba(255,255,255,1);
     }
     .adama-blueprint-box::before, .adama-content-col::before {
       content: ""; position: absolute; top: 0; left: 0; right: 0; height: 1px;
-      background: linear-gradient(90deg, transparent 0%, rgba(236,242,252,.42) 50%, transparent 100%);
+      background: linear-gradient(90deg, transparent 0%, rgba(255,255,255,.95) 50%, transparent 100%);
       background-size: 200% 100%;
-      animation: adamaHairline 10s ease-in-out infinite;
-      pointer-events: none;
+      animation: adamaHairline 7s ease-in-out infinite;
+      pointer-events: none; z-index: 2;
     }
+    .adama-blueprint-box::after, .adama-content-col::after {
+      content: ""; position: absolute; inset: -20%;
+      background: linear-gradient(112deg, transparent 32%, rgba(255,255,255,.38) 49%, rgba(255,255,255,.10) 56%, transparent 68%);
+      transform: translateX(-60%);
+      animation: adamaPanelSheen 10s ease-in-out infinite;
+      pointer-events: none; z-index: 1;
+    }
+    .adama-blueprint-box > *, .adama-content-col > * { position: relative; z-index: 2; }
     .adama-blueprint-box { padding: clamp(24px, 3vw, 36px); display: flex; flex-direction: column; justify-content: space-between; gap: 20px; }
     .adama-blueprint-top, .adama-blueprint-foot { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px 16px; font-size: 10.5px; letter-spacing: .18em; color: var(--ink-3); }
-    .adama-blueprint-svg-wrap { max-width: 320px; margin: 0 auto; width: 100%; }
+    .adama-blueprint-foot span {
+      padding: 4px 10px; border: 1px solid rgba(16,18,22,.12); background: rgba(255,255,255,.42);
+      transition: transform .35s var(--ease), border-color .35s var(--ease), background-color .35s var(--ease);
+    }
+    .adama-blueprint-foot span:hover { transform: translateY(-2px); border-color: rgba(16,18,22,.32); background: rgba(255,255,255,.72); color: var(--ink); }
+    .adama-blueprint-stage { position: relative; width: 100%; max-width: 320px; margin: 0 auto; }
+    .adama-blueprint-svg-wrap { width: 100%; }
+    .adama-scan-line {
+      position: absolute; left: 6%; right: 6%; top: 10%; height: 2px; pointer-events: none;
+      background: linear-gradient(90deg, transparent, rgba(255,255,255,.95), rgba(16,18,22,.32), rgba(255,255,255,.95), transparent);
+      box-shadow: 0 0 14px rgba(255,255,255,.85);
+      animation: adamaScan 7.5s ease-in-out infinite alternate;
+    }
     .adama-content-col { padding: clamp(24px, 3.6vw, 44px); }
     .adama-panel.is-entered .adama-blueprint-box { animation: adamaCardIn .85s var(--ease) both; }
     .adama-panel.is-entered .adama-content-col { animation: adamaCardIn .85s var(--ease) .10s both; }
     .adama-blueprint-contour { stroke-dasharray: 1400; stroke-dashoffset: 1400; }
-    .adama-panel.is-entered .adama-blueprint-contour { animation: adamaDraw 1.5s var(--ease) .16s forwards; }
+    .adama-panel.is-entered .adama-blueprint-contour { animation: adamaDraw 1.4s var(--ease) .16s forwards; }
     .adama-blueprint-lapel { stroke-dasharray: 520; stroke-dashoffset: 520; }
-    .adama-panel.is-entered .adama-blueprint-lapel { animation: adamaDraw 1.15s var(--ease) .42s forwards; }
-    .adama-stance-dot { animation: adamaPulse 4s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
-    @keyframes adamaCardIn { from { opacity: 0; transform: translate3d(0, 18px, 0); } to { opacity: 1; transform: none; } }
+    .adama-panel.is-entered .adama-blueprint-lapel { animation: adamaDraw 1.05s var(--ease) .38s forwards; }
+    .adama-blueprint-stitch { animation: adamaStitchFlow 5s linear infinite; }
+    .adama-stance-dot { animation: adamaPulse 3.6s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+    .adama-stance-ripple { animation: adamaRipple 3.6s ease-out infinite; transform-box: fill-box; transform-origin: center; }
+    @keyframes adamaCardIn { from { opacity: 0; transform: translate3d(0, 18px, 0); } to { opacity: 1; transform: rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)); } }
     @keyframes adamaDraw { to { stroke-dashoffset: 0; } }
     @keyframes adamaHairline { 0%,100% { background-position: 100% 0; } 50% { background-position: -100% 0; } }
-    @keyframes adamaPulse { 0%,100% { opacity: .45; transform: scale(1); } 50% { opacity: 1; transform: scale(1.22); } }
-    .adama-status-line { display: inline-flex; align-items: center; gap: 8px; font-size: 11px; letter-spacing: .22em; color: #DCE3EE; text-transform: uppercase; }
-    .adama-status-line::before { content: ""; width: 4px; height: 4px; background: #DCE3EE; transform: rotate(45deg); animation: adamaPulse 4s ease-in-out infinite; }
+    @keyframes adamaPanelSheen { 0%, 60%, 100% { transform: translateX(-60%); opacity: 0; } 75% { opacity: .9; } 90% { transform: translateX(60%); opacity: 0; } }
+    @keyframes adamaScan { 0% { top: 10%; opacity: .35; } 50% { opacity: .95; } 100% { top: 86%; opacity: .35; } }
+    @keyframes adamaStitchFlow { to { stroke-dashoffset: -24; } }
+    @keyframes adamaPulse { 0%,100% { opacity: .55; transform: scale(1); } 50% { opacity: 1; transform: scale(1.22); } }
+    @keyframes adamaRipple { 0% { opacity: .65; transform: scale(1); } 75%, 100% { opacity: 0; transform: scale(2.8); } }
+    @keyframes adamaDiamondSpin { to { transform: rotate(405deg); } }
+    @keyframes adamaBtnGlint { 0%, 68%, 100% { transform: translateX(-120%); } 86% { transform: translateX(120%); } }
+    .adama-status-line { display: inline-flex; align-items: center; gap: 8px; font-size: 11px; letter-spacing: .22em; color: #1D222B; text-transform: uppercase; }
+    .adama-status-line::before { content: ""; width: 5px; height: 5px; border: 1px solid #1D222B; background: rgba(255,255,255,.7); transform: rotate(45deg); animation: adamaDiamondSpin 8s linear infinite; }
     .adama-heading { font-family: var(--sans); font-weight: 400; font-size: clamp(26px, 2.8vw, 38px); line-height: 1.25; margin: 12px 0 6px; }
     .adama-sub-en { font-family: var(--serif-en); font-style: italic; font-weight: 400; font-size: 17px; color: var(--ink-2); }
     .adama-copy { font-size: 13.5px; line-height: 1.9; color: var(--ink-2); max-width: 52ch; margin-top: 18px; }
@@ -586,18 +656,26 @@
     .adama-form-title { font-weight: 400; font-size: 16px; }
     .adama-form-sub { font-size: 12.5px; color: var(--ink-3); margin: 4px 0 22px; }
     .form-grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 0 24px; }
-    .field-group { margin-bottom: 18px; }
+    .field-group { position: relative; margin-bottom: 18px; }
+    body.theme-adama .field-group::after {
+      content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 1.5px;
+      background: var(--ink); transform: scaleX(0); transform-origin: left;
+      transition: transform .42s var(--ease); pointer-events: none;
+    }
+    body.theme-adama .field-group:focus-within::after { transform: scaleX(1); }
     .field-label { display: block; font-size: 11px; letter-spacing: .1em; color: var(--ink-3); margin-bottom: 4px; }
     .field-input { width: 100%; background: transparent; border: 0; border-bottom: 1px solid var(--line-2); padding: 9px 0; font: inherit; font-size: 14px; color: var(--ink); border-radius: 0; outline: none; transition: border-color .35s var(--ease); -webkit-appearance: none; appearance: none; }
     .field-input::placeholder { color: var(--ink-3); }
     .field-input:focus { border-bottom-color: var(--ink); }
     select.field-input { padding-right: 24px; cursor: pointer; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12' fill='none' stroke='%23ECECEA' stroke-width='1.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M2.5 4.5L6 8l3.5-3.5'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: right 2px center; }
+    body.theme-adama select.field-input { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12' fill='none' stroke='%23101216' stroke-width='1.3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M2.5 4.5L6 8l3.5-3.5'/%3E%3C/svg%3E"); }
     select.field-input option { color: #111111; background: #FFFFFF; }
     .form-error { min-height: 20px; font-size: 12.5px; color: #E2A3A3; margin-bottom: 10px; }
-    .adama-submit-btn { position: relative; overflow: hidden; height: 46px; padding: 0 30px; background: var(--btn-bg); color: var(--btn-ink); font-size: 13px; letter-spacing: .06em; transition: opacity .35s var(--ease); }
-    .adama-submit-btn::after { content: ""; position: absolute; inset: 0; background: linear-gradient(110deg, transparent 25%, rgba(255,255,255,.45) 50%, transparent 75%); transform: translateX(-110%); transition: transform .7s var(--ease); pointer-events: none; }
-    .adama-submit-btn:hover { opacity: .92; }
-    .adama-submit-btn:hover::after { transform: translateX(110%); }
+    body.theme-adama .form-error { color: #9E2A2B; }
+    .adama-submit-btn { position: relative; overflow: hidden; height: 46px; padding: 0 30px; background: var(--btn-bg); color: var(--btn-ink); font-size: 13px; letter-spacing: .06em; transition: transform .35s var(--ease), box-shadow .35s var(--ease), opacity .35s var(--ease); }
+    .adama-submit-btn::after { content: ""; position: absolute; inset: 0; background: linear-gradient(110deg, transparent 25%, rgba(255,255,255,.42) 50%, transparent 75%); transform: translateX(-120%); animation: adamaBtnGlint 6s ease-in-out infinite; transition: transform .7s var(--ease); pointer-events: none; }
+    .adama-submit-btn:hover { opacity: .94; transform: translateY(-1px); box-shadow: 0 10px 24px rgba(16,18,22,.22); }
+    .adama-submit-btn:hover::after { animation: none; transform: translateX(120%); }
     .adama-success-box { display: none; padding-top: 16px; }
     .adama-success-box.is-visible { display: block; animation: fadeUp .65s var(--ease) both; }
     .adama-success-box h4 { font-weight: 400; font-size: 17px; margin-bottom: 8px; }
@@ -788,7 +866,8 @@
       [data-reveal] { opacity: 1 !important; transform: none !important; }
       .opening-cover.is-opening .cover-layer-bg, .opening-cover.is-opening .cover-lines-bar, .opening-cover.is-opening .cover-poster-wumo, .opening-cover.is-opening .cover-wordmark-flight { opacity: 0; transform: none; }
       .adama-blueprint-contour, .adama-blueprint-lapel { stroke-dashoffset: 0 !important; }
-      .custom-cursor, .adama-cursor-glow { display: none !important; }
+      .adama-scan-line, .adama-glint, .adama-stance-ripple, .custom-cursor, .adama-cursor-glow { display: none !important; }
+      body.theme-adama #collection-cn-heading { background: none; color: var(--ink); }
     }
   </style>
 </head>
@@ -932,11 +1011,21 @@
     <button class="mobile-menu-link" type="button" id="mobile-cover-replay"><span>重播开场封面</span><span>↺</span></button>
   </div>
 
-  <!-- ADAMA / SU MISURA flowing grey-silver luminous atmosphere -->
+  <!-- ADAMA / SU MISURA liquid-silver luminous atmosphere & diamond facets -->
   <div id="adama-atmosphere" class="adama-atmosphere" aria-hidden="true">
+    <div class="adama-brushed-sheen"></div>
     <div class="adama-veil adama-veil-1"></div>
     <div class="adama-veil adama-veil-2"></div>
     <div class="adama-veil adama-veil-3"></div>
+    <svg class="adama-facets" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice">
+      <line class="adama-facet-line" x1="-80" y1="680" x2="920" y2="-60" />
+      <line class="adama-facet-line" x1="480" y1="960" x2="1520" y2="120" />
+      <line class="adama-facet-line" x1="240" y1="-40" x2="1140" y2="940" />
+      <path class="adama-glint" style="--gd:7.2s;--gdelay:0.4s;" d="M260 198 L263 207 L272 210 L263 213 L260 222 L257 213 L248 210 L257 207 Z" />
+      <path class="adama-glint" style="--gd:8.4s;--gdelay:2.1s;" d="M1140 164 L1143.5 174.5 L1154 178 L1143.5 181.5 L1140 192 L1136.5 181.5 L1126 178 L1136.5 174.5 Z" />
+      <path class="adama-glint" style="--gd:6.8s;--gdelay:3.8s;" d="M1260 688 L1263 697 L1272 700 L1263 703 L1260 712 L1257 703 L1248 700 L1257 697 Z" />
+      <path class="adama-glint" style="--gd:9.1s;--gdelay:5.2s;" d="M410 726 L412.5 733.5 L420 736 L412.5 738.5 L410 746 L407.5 738.5 L400 736 L407.5 733.5 Z" />
+    </svg>
     <div id="adama-cursor-glow" class="adama-cursor-glow"></div>
   </div>
 
@@ -1237,7 +1326,10 @@
           <div class="adama-panel">
             <div class="adama-blueprint-box">
               <div class="adama-blueprint-top"><span>ADAMA / SU MISURA</span><span>TRADITIONAL SUITING</span></div>
-              <div id="adama-blueprint-svg" class="adama-blueprint-svg-wrap" aria-label="传统西装结构线稿"></div>
+              <div class="adama-blueprint-stage">
+                <div id="adama-blueprint-svg" class="adama-blueprint-svg-wrap" aria-label="传统西装结构线稿"></div>
+                <div class="adama-scan-line" aria-hidden="true"></div>
+              </div>
               <div class="adama-blueprint-foot"><span>全毛衬传统结构</span><span>独立一人一版</span><span>精选精纺毛料</span></div>
             </div>
 
@@ -2241,30 +2333,32 @@
         return `
           <svg viewBox="0 0 320 380" fill="none" xmlns="http://www.w3.org/2000/svg">
             <!-- Fine drafting construction grid guides -->
-            <line x1="160" y1="14" x2="160" y2="366" stroke="rgba(220,227,238,0.24)" stroke-dasharray="4 5"/>
-            <line x1="26" y1="68" x2="294" y2="68" stroke="rgba(220,227,238,0.14)" stroke-dasharray="2 4"/>
-            <line x1="26" y1="208" x2="294" y2="208" stroke="rgba(220,227,238,0.20)" stroke-dasharray="2 4"/>
-            <line x1="26" y1="322" x2="294" y2="322" stroke="rgba(220,227,238,0.14)" stroke-dasharray="2 4"/>
+            <line x1="160" y1="14" x2="160" y2="366" stroke="rgba(20,24,32,0.18)" stroke-dasharray="4 5"/>
+            <line x1="26" y1="68" x2="294" y2="68" stroke="rgba(20,24,32,0.12)" stroke-dasharray="2 4"/>
+            <line x1="26" y1="208" x2="294" y2="208" stroke="rgba(20,24,32,0.16)" stroke-dasharray="2 4"/>
+            <line x1="26" y1="322" x2="294" y2="322" stroke="rgba(20,24,32,0.12)" stroke-dasharray="2 4"/>
 
             <!-- Traditional tailored suit jacket outer contour -->
-            <path class="adama-blueprint-contour" d="M126 42 L60 66 L44 268 L80 272 L94 146 L96 322 Q128 334 156 326 L160 220 L164 326 Q192 334 224 322 L226 146 L240 272 L276 268 L260 66 L194 42 L160 156 Z" fill="rgba(220,227,238,0.04)" stroke="#DCE3EE" stroke-width="1" stroke-linejoin="round"/>
+            <path class="adama-blueprint-contour" d="M126 42 L60 66 L44 268 L80 272 L94 146 L96 322 Q128 334 156 326 L160 220 L164 326 Q192 334 224 322 L226 146 L240 272 L276 268 L260 66 L194 42 L160 156 Z" fill="rgba(255,255,255,0.22)" stroke="#141820" stroke-width="1.1" stroke-linejoin="round"/>
 
             <!-- Classic notched/peaked lapels & collar roll line -->
-            <path class="adama-blueprint-lapel" d="M126 42 L160 184 L112 132 L126 116 L108 102 Z M194 42 L160 184 L208 132 L194 116 L212 102 Z" fill="rgba(220,227,238,0.08)" stroke="#DCE3EE" stroke-width="1.15" stroke-linejoin="round"/>
-            <path d="M126 42 Q160 58 194 42" stroke="#DCE3EE" stroke-width="1.1"/>
+            <path class="adama-blueprint-lapel" d="M126 42 L160 184 L112 132 L126 116 L108 102 Z M194 42 L160 184 L208 132 L194 116 L212 102 Z" fill="rgba(255,255,255,0.34)" stroke="#141820" stroke-width="1.2" stroke-linejoin="round"/>
+            <path d="M126 42 Q160 58 194 42" stroke="#141820" stroke-width="1.15"/>
 
             <!-- Full-canvas chest basting stitches & shaping darts -->
-            <path d="M114 148 Q122 206 116 318 M206 148 Q198 206 204 318" stroke="rgba(220,227,238,0.48)" stroke-width="1" stroke-dasharray="3 3"/>
-            <path d="M180 124 L210 116" stroke="#DCE3EE" stroke-width="1.2"/>
-            <rect x="104" y="246" width="38" height="4" rx="1" fill="rgba(220,227,238,0.32)"/>
-            <rect x="178" y="246" width="38" height="4" rx="1" fill="rgba(220,227,238,0.32)"/>
+            <path class="adama-blueprint-stitch" d="M114 148 Q122 206 116 318 M206 148 Q198 206 204 318" stroke="rgba(20,24,32,0.46)" stroke-width="1" stroke-dasharray="3 3"/>
+            <path d="M180 124 L210 116" stroke="#141820" stroke-width="1.2"/>
+            <rect x="104" y="246" width="38" height="4" rx="1" fill="rgba(20,24,32,0.28)"/>
+            <rect x="178" y="246" width="38" height="4" rx="1" fill="rgba(20,24,32,0.28)"/>
 
-            <!-- Two-button stance markers -->
-            <circle class="adama-stance-dot" cx="155" cy="196" r="3.2" stroke="#DCE3EE" stroke-width="1.2"/>
-            <circle class="adama-stance-dot" cx="155" cy="236" r="3.2" stroke="#DCE3EE" stroke-width="1.2"/>
+            <!-- Two-button stance markers + silver ripple rings -->
+            <circle class="adama-stance-ripple" cx="155" cy="196" r="4.5" stroke="rgba(20,24,32,0.45)" stroke-width="0.9"/>
+            <circle class="adama-stance-dot" cx="155" cy="196" r="3.2" stroke="#141820" stroke-width="1.25"/>
+            <circle class="adama-stance-ripple" cx="155" cy="236" r="4.5" stroke="rgba(20,24,32,0.45)" stroke-width="0.9"/>
+            <circle class="adama-stance-dot" cx="155" cy="236" r="3.2" stroke="#141820" stroke-width="1.25"/>
 
             <!-- Tailoring measurement ticks -->
-            <g fill="rgba(220,227,238,0.68)" font-family="-apple-system, sans-serif" font-size="9" letter-spacing="1.4">
+            <g fill="rgba(20,24,32,0.68)" font-family="-apple-system, sans-serif" font-size="9" letter-spacing="1.4">
               <text x="28" y="62">SHOULDER PITCH</text>
               <text x="28" y="202">WAIST SUPPRESSION</text>
               <text x="220" y="346">BESPOKE PATTERN</text>
@@ -2417,7 +2511,9 @@
         if (el.coverWumoParallax) el.coverWumoParallax.style.transform = '';
         if (el.coverWordmarkParallax) el.coverWordmarkParallax.style.transform = '';
 
-        const isDarkDest = state.route === 'collection' && ['carbo', 'fjell', 'ossa', 'etch'].includes(state.activeLine);
+        const isDarkDest = state.route === 'collection'
+          && !(state.activeLine === 'carbo' && state.activeFilter === 'adama')
+          && ['carbo', 'fjell', 'ossa', 'etch'].includes(state.activeLine);
         el.cover.classList.toggle('is-dark-target', isDarkDest);
 
         if (!prefersReducedMotion && el.coverPosterStage && el.coverWordmarkFlight && el.navLogoSvg) {
@@ -3147,7 +3243,7 @@
           if (el.adamaCursorGlow && el.body.classList.contains('theme-adama')) {
             haloX += (cursorX - haloX) * 0.075;
             haloY += (cursorY - haloY) * 0.075;
-            el.adamaCursorGlow.style.transform = 'translate3d(' + (haloX - 280).toFixed(1) + 'px, ' + (haloY - 280).toFixed(1) + 'px, 0)';
+            el.adamaCursorGlow.style.transform = 'translate3d(' + (haloX - 260).toFixed(1) + 'px, ' + (haloY - 260).toFixed(1) + 'px, 0)';
           }
 
           smoothCursorX += (cursorX - smoothCursorX) * 0.24;
@@ -3158,6 +3254,23 @@
           window.requestAnimationFrame(tick);
         }
         window.requestAnimationFrame(tick);
+
+        document.querySelectorAll('.adama-blueprint-box, .adama-content-col').forEach(function (card) {
+          card.addEventListener('mousemove', function (e) {
+            if (!el.body.classList.contains('theme-adama')) return;
+            const r = card.getBoundingClientRect();
+            const px = (e.clientX - r.left) / r.width;
+            const py = (e.clientY - r.top) / r.height;
+            card.style.setProperty('--mx', (px * 100).toFixed(1) + '%');
+            card.style.setProperty('--my', (py * 100).toFixed(1) + '%');
+            card.style.setProperty('--rx', ((0.5 - py) * 3.0).toFixed(2) + 'deg');
+            card.style.setProperty('--ry', ((px - 0.5) * 3.2).toFixed(2) + 'deg');
+          });
+          card.addEventListener('mouseleave', function () {
+            card.style.setProperty('--rx', '0deg');
+            card.style.setProperty('--ry', '0deg');
+          });
+        });
       }
 
       /* ======================================================================
