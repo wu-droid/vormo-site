@@ -590,16 +590,20 @@
     .look01-piece-en { font-size: 11.5px; color: var(--ink-3); margin-top: 1px; }
     .look01-piece-arrow { font-size: 12px; color: var(--ink-2); white-space: nowrap; }
 
-    /* FJELL PASSO Flagship Footwear Showcase */
-    #fjell-passo-container { margin-bottom: clamp(48px, 8vh, 88px); }
+    /* FJELL PASSO, CRESTA & OSSA Flagship Showcases */
+    #fjell-passo-container, #fjell-cresta-container, #ossa-flagship-container { margin-bottom: clamp(48px, 8vh, 88px); }
     .passo-showcase { display: flex; flex-direction: column; gap: clamp(20px, 3vw, 32px); }
     .passo-hero-frame { position: relative; aspect-ratio: 16 / 9; width: 100%; background: var(--surface-panel); overflow: hidden; cursor: zoom-in; }
     .passo-hero-photo, .passo-detail-photo { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .9s var(--ease); }
-    .passo-hero-frame:hover .passo-hero-photo, .passo-detail-frame:hover .passo-detail-photo { transform: scale(1.015); }
+    .passo-hero-frame:hover .passo-hero-photo, .passo-detail-frame:hover .passo-detail-photo,
+    .cresta-combo-frame:hover .passo-detail-photo, .ossa-duo-frame:hover .passo-detail-photo { transform: scale(1.015); }
     .passo-frame-bar { display: flex; justify-content: space-between; align-items: center; gap: 14px; flex-wrap: wrap; padding-top: 12px; font-size: 11px; letter-spacing: .14em; color: var(--ink-3); text-transform: uppercase; }
     .passo-detail-grid { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: clamp(24px, 4vw, 56px); align-items: stretch; }
     .passo-detail-media { display: flex; flex-direction: column; }
     .passo-detail-frame { position: relative; aspect-ratio: 4 / 3; width: 100%; background: var(--surface-panel); overflow: hidden; cursor: zoom-in; flex-shrink: 0; }
+    .cresta-detail-frame { aspect-ratio: 16 / 9; }
+    .cresta-combo-grid, .ossa-duo-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(18px, 2.6vw, 32px); }
+    .cresta-combo-frame, .ossa-duo-frame { position: relative; aspect-ratio: 16 / 9; width: 100%; background: var(--surface-panel); overflow: hidden; cursor: zoom-in; }
     .passo-info-col { background: var(--surface-panel); padding: clamp(24px, 3.6vw, 44px); display: flex; flex-direction: column; justify-content: space-between; gap: 28px; }
     .passo-row-head { display: flex; align-items: center; gap: 10px; }
     .passo-row-dot { width: 9px; height: 9px; border-radius: 50%; box-shadow: 0 0 0 1px var(--line-2); flex-shrink: 0; }
@@ -800,10 +804,10 @@
     .drawer-body { flex: 1; overflow-y: auto; padding: 0 28px 28px; display: flex; flex-direction: column; gap: 24px; }
     .drawer-body > * { flex-shrink: 0; }
     .drawer-stage { position: relative; flex-shrink: 0; height: 268px; min-height: 248px; background: var(--surface-panel); display: flex; align-items: center; justify-content: center; }
-    .drawer-stage.is-photo-stage { height: min(400px, 46vh); min-height: 280px; padding: 0; overflow: hidden; background: #D8D4CC; }
+    .drawer-stage.is-photo-stage { height: min(400px, 46vh); min-height: 280px; padding: 0; overflow: hidden; background: var(--surface-panel); }
     .drawer-stage svg { width: 192px; height: 226px; aspect-ratio: 220 / 260; max-width: 86%; max-height: 100%; flex-shrink: 0; }
     .drawer-stage-canvas { display: flex; align-items: center; justify-content: center; width: 100%; height: 100%; }
-    .drawer-stage-photo { width: 100%; height: 100%; object-fit: cover; display: block; cursor: zoom-in; transition: opacity .35s var(--ease); }
+    .drawer-stage-photo { width: 100%; height: 100%; object-fit: contain; display: block; cursor: zoom-in; transition: opacity .35s var(--ease); }
     .drawer-stage-color-label { position: absolute; left: 16px; bottom: 12px; font-size: 11px; letter-spacing: .12em; color: var(--ink-3); }
     .drawer-stage.is-photo-stage .drawer-stage-color-label { left: 12px; bottom: 12px; padding: 5px 10px; background: rgba(20, 20, 18, .72); color: #F2F2EF; backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); font-size: 11px; letter-spacing: .1em; }
     .drawer-thumbs { flex-shrink: 0; display: none; gap: 8px; margin-top: -12px; overflow-x: auto; padding-bottom: 2px; }
@@ -886,7 +890,7 @@
       .adama-bar-tag { padding: 12px 0; font-size: 11px; }
       .collection-hero { max-width: 100%; }
       .collection-watermark { width: 68vw; }
-      .look01-module, .passo-detail-grid, .adama-panel, .designer-grid, .pillars-grid { grid-template-columns: 1fr; }
+      .look01-module, .passo-detail-grid, .cresta-combo-grid, .ossa-duo-grid, .adama-panel, .designer-grid, .pillars-grid { grid-template-columns: 1fr; }
       .look01-specs { grid-template-columns: 1fr; gap: 14px; }
       .designer-portrait-card { position: static; max-width: 320px; }
       .form-grid-2 { grid-template-columns: 1fr; }
@@ -1140,7 +1144,7 @@
           </button>
 
           <button class="gallery-col" type="button" data-line="fjell" data-go-line="fjell">
-            <div class="gallery-col-top"><span>03</span><span class="gallery-col-badge">PASSO</span></div>
+            <div class="gallery-col-top"><span>03</span><span class="gallery-col-badge">PASSO · CRESTA</span></div>
             <div class="gallery-col-middle"><span class="gallery-col-center-char" aria-hidden="true">山</span></div>
             <div class="gallery-col-bottom">
               <div class="gallery-col-title-row"><span class="gallery-col-cn">山</span><span class="gallery-col-en">FJELL</span></div>
@@ -1150,7 +1154,7 @@
           </button>
 
           <button class="gallery-col" type="button" data-line="ossa" data-go-line="ossa">
-            <div class="gallery-col-top"><span>04</span></div>
+            <div class="gallery-col-top"><span>04</span><span class="gallery-col-badge">OSSA SET</span></div>
             <div class="gallery-col-middle"><span class="gallery-col-center-char" aria-hidden="true">骨</span></div>
             <div class="gallery-col-bottom">
               <div class="gallery-col-title-row"><span class="gallery-col-cn">骨</span><span class="gallery-col-en">OSSA</span></div>
@@ -1369,6 +1373,190 @@
                       <span class="look01-piece-arrow">查看实拍 →</span>
                     </button>
                   </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- FJELL CRESTA Flagship Cargo Showcase (shown in 山 · FJELL) -->
+        <div id="fjell-cresta-container" style="display:none;">
+          <div class="passo-showcase">
+            <div>
+              <div class="passo-hero-frame" role="button" tabindex="0" aria-label="点击放大查看 FJELL-02 岩脊 CRESTA 三色同版型全家福" data-lightbox-frame>
+                <img
+                  class="passo-hero-photo"
+                  src="assets/fjell/cresta/00_family.jpg"
+                  alt="VORMO 山 · FJELL-02 岩脊 CRESTA 曜石黑、深岩棕、粉笔白三色同版型工装裤全家福实拍"
+                  data-lightbox-caption="FJELL-02 岩脊 · CRESTA — 曜石黑 / 深岩棕 / 粉笔白 三色同版型工装裤实拍"
+                />
+              </div>
+              <div class="passo-frame-bar">
+                <span>FJELL-02 · 岩脊 CRESTA 三色同版型全家福实拍</span>
+                <span>点击放大预览</span>
+              </div>
+            </div>
+
+            <div class="passo-detail-grid">
+              <div class="passo-detail-media">
+                <div class="passo-detail-frame cresta-detail-frame" role="button" tabindex="0" aria-label="点击放大查看 岩脊 CRESTA 核心结构细节特写" data-lightbox-frame>
+                  <img
+                    class="passo-detail-photo"
+                    src="assets/fjell/cresta/00_detail.jpg"
+                    alt="VORMO 岩脊 CRESTA 腰头金属快挂环、立体拉链风琴侧袋与裤脚双模式细节特写"
+                    data-lightbox-caption="FJELL-02 岩脊 · CRESTA — 可拆卸金属挂环、垂直拉链风琴侧袋与裤脚双模式细节"
+                  />
+                </div>
+                <div class="passo-frame-bar">
+                  <span>DETAILS · 金属快挂环、风琴侧袋与双模式裤脚</span>
+                  <span>点击放大预览</span>
+                </div>
+              </div>
+
+              <div class="passo-info-col">
+                <div>
+                  <p class="look01-eyebrow">Fjell Flagship Cargo · FJELL-02</p>
+                  <h3 class="look01-title">岩脊 · CRESTA 立体多袋机能工装裤</h3>
+                  <p class="look01-desc">以建筑感垂直线条重构户外工装裤。腰头搭扣门襟搭配可拆卸金属快挂圆环，大腿双侧嵌入带盖垂直拉链风琴侧袋与立体膝部省道；裤脚提供按扣直筒放开与交叉绑带束口两种穿法，适配岩步徒步靴与日常穿搭。</p>
+                  <div class="look01-specs">
+                    <div><div class="look01-spec-label">腰头配件</div><div class="look01-spec-val">搭扣门襟 · 可拆金属挂环</div></div>
+                    <div><div class="look01-spec-label">功能收纳</div><div class="look01-spec-val">风琴立体侧袋 · 垂直拉链</div></div>
+                    <div><div class="look01-spec-label">裤脚切换</div><div class="look01-spec-val">按扣直筒 / 交叉绑带束口</div></div>
+                  </div>
+                </div>
+
+                <div>
+                  <div class="look01-pieces-label">三款同版型配色 · 点击查看正反双模式实拍</div>
+                  <div class="look01-pieces-list">
+                    <button class="look01-piece-btn" type="button" data-open-sku="FJELL-02" data-open-swatch="0">
+                      <div>
+                        <div class="passo-row-head"><span class="passo-row-dot" style="background:#1A1A1C;"></span><div class="look01-piece-sku">01 · OBSIDIAN BLACK</div></div>
+                        <div class="look01-piece-name">曜石黑</div>
+                        <div class="look01-piece-en">防撕裂微弹机能斜纹 · 正面 / 束口 / 放开 6 张实拍</div>
+                      </div>
+                      <span class="look01-piece-arrow">查看实拍 →</span>
+                    </button>
+                    <button class="look01-piece-btn" type="button" data-open-sku="FJELL-02" data-open-swatch="1">
+                      <div>
+                        <div class="passo-row-head"><span class="passo-row-dot" style="background:#433329;"></span><div class="look01-piece-sku">02 · ESPRESSO BROWN</div></div>
+                        <div class="look01-piece-name">深岩棕</div>
+                        <div class="look01-piece-en">防泼水高密机能混纺 · 正面 / 束口 / 放开 4 张实拍</div>
+                      </div>
+                      <span class="look01-piece-arrow">查看实拍 →</span>
+                    </button>
+                    <button class="look01-piece-btn" type="button" data-open-sku="FJELL-02" data-open-swatch="2">
+                      <div>
+                        <div class="passo-row-head"><span class="passo-row-dot" style="background:#E4E1D9;"></span><div class="look01-piece-sku">03 · CHALK WHITE</div></div>
+                        <div class="look01-piece-name">粉笔白</div>
+                        <div class="look01-piece-en">哑光防泼水粉笔白混纺 · 正面 / 束口 / 放开 4 张实拍</div>
+                      </div>
+                      <span class="look01-piece-arrow">查看实拍 →</span>
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="cresta-combo-grid">
+              <div>
+                <div class="cresta-combo-frame" role="button" tabindex="0" aria-label="点击放大查看 岩脊工装裤双模式与岩步靴正面搭配对比" data-lightbox-frame>
+                  <img
+                    class="passo-detail-photo"
+                    src="assets/fjell/cresta/00_combo_front.jpg"
+                    alt="VORMO 岩脊 CRESTA 裤脚放开与束口穿法搭配岩步 PASSO 徒步靴正面对比"
+                    data-lightbox-caption="FJELL-02 岩脊 × FJELL-01 岩步 — 裤脚放开（直筒微阔）与绑带束口（利落收靴）正面对比"
+                  />
+                </div>
+                <div class="passo-frame-bar">
+                  <span>STYLING · 裤脚双模式 × 岩步靴搭配（正面）</span>
+                  <span>点击放大预览</span>
+                </div>
+              </div>
+
+              <div>
+                <div class="cresta-combo-frame" role="button" tabindex="0" aria-label="点击放大查看 岩脊工装裤双模式与岩步靴背面搭配对比" data-lightbox-frame>
+                  <img
+                    class="passo-detail-photo"
+                    src="assets/fjell/cresta/00_combo_back.jpg"
+                    alt="VORMO 岩脊 CRESTA 裤脚放开与束口穿法搭配岩步 PASSO 徒步靴背面对比"
+                    data-lightbox-caption="FJELL-02 岩脊 × FJELL-01 岩步 — 裤脚放开与交叉绑带束口背面对比"
+                  />
+                </div>
+                <div class="passo-frame-bar">
+                  <span>STYLING · 裤脚双模式 × 岩步靴搭配（背面）</span>
+                  <span>点击放大预览</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- OSSA Compression Two-Piece Flagship Showcase (shown in 骨 · OSSA ALL & MEN) -->
+        <div id="ossa-flagship-container" style="display:none;">
+          <div class="passo-showcase">
+            <div class="ossa-duo-grid">
+              <div>
+                <div class="ossa-duo-frame" role="button" tabindex="0" aria-label="点击放大查看 OSSA 骨系列男装两件套全家福 骨灰" data-lightbox-frame>
+                  <img
+                    class="passo-detail-photo"
+                    src="assets/ossa/00_set_grey.jpg"
+                    alt="VORMO 骨 · OSSA 男装骨灰高弹紧身两件套实拍：OSSA-01 骨构紧身衣与 OSSA-02 骨脉紧身裤"
+                    data-lightbox-caption="OSSA 骨系列男装两件套（骨灰 Slate Grey）— 骨构 STRUTTURA 上衣 + 骨脉 TENDINE 长裤"
+                  />
+                </div>
+                <div class="passo-frame-bar">
+                  <span>OSSA SET · 骨灰 Slate Grey 男装两件套</span>
+                  <span>点击放大预览</span>
+                </div>
+              </div>
+
+              <div>
+                <div class="ossa-duo-frame" role="button" tabindex="0" aria-label="点击放大查看 OSSA 骨系列男装两件套全家福 骨白" data-lightbox-frame>
+                  <img
+                    class="passo-detail-photo"
+                    src="assets/ossa/00_set_white.jpg"
+                    alt="VORMO 骨 · OSSA 男装骨白高弹紧身两件套实拍：OSSA-01 骨构紧身衣与 OSSA-02 骨脉紧身裤"
+                    data-lightbox-caption="OSSA 骨系列男装两件套（骨白 Bone White）— 骨构 STRUTTURA 上衣 + 骨脉 TENDINE 长裤"
+                  />
+                </div>
+                <div class="passo-frame-bar">
+                  <span>OSSA SET · 骨白 Bone White 男装两件套</span>
+                  <span>点击放大预览</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="passo-info-col">
+              <div>
+                <p class="look01-eyebrow">Ossa Flagship Compression Set · 骨构 + 骨脉</p>
+                <h3 class="look01-title">骨系列男装高弹紧身两件套</h3>
+                <p class="look01-desc">以极简解剖学分割车线重塑运动紧身着装语言。OSSA-01「骨构」通过微立领与胸背双弧形分割勾勒肩胸倒三角轮廓；OSSA-02「骨脉」以加宽贴合高腰与立体腿部走线支撑双腿线条，在骨灰与骨白双色间保持克制的雕塑张力。</p>
+                <div class="look01-specs">
+                  <div><div class="look01-spec-label">高弹面料</div><div class="look01-spec-val">高密哑光四面弹力针织</div></div>
+                  <div><div class="look01-spec-label">结构分割</div><div class="look01-spec-val">胸背弧形骨线 · 平缝工艺</div></div>
+                  <div><div class="look01-spec-label">成套配色</div><div class="look01-spec-val">骨灰 Slate / 骨白 Bone</div></div>
+                </div>
+              </div>
+
+              <div>
+                <div class="look01-pieces-label">两件套单品拆解 · 点击查看正/侧/背全视角实拍</div>
+                <div class="look01-pieces-list">
+                  <button class="look01-piece-btn" type="button" data-open-sku="OSSA-01" data-open-swatch="0">
+                    <div>
+                      <div class="look01-piece-sku">OSSA-01 · 紧身衣</div>
+                      <div class="look01-piece-name">骨构 · STRUTTURA 雕塑感高弹紧身衣</div>
+                      <div class="look01-piece-en">骨灰 / 骨白 双色正侧背多角度实拍</div>
+                    </div>
+                    <span class="look01-piece-arrow">查看详情 →</span>
+                  </button>
+                  <button class="look01-piece-btn" type="button" data-open-sku="OSSA-02" data-open-swatch="0">
+                    <div>
+                      <div class="look01-piece-sku">OSSA-02 · 紧身裤</div>
+                      <div class="look01-piece-name">骨脉 · TENDINE 雕塑感高弹紧身裤</div>
+                      <div class="look01-piece-en">骨灰 / 骨白 双色正侧背多角度实拍</div>
+                    </div>
+                    <span class="look01-piece-arrow">查看详情 →</span>
+                  </button>
                 </div>
               </div>
             </div>
@@ -1770,6 +1958,94 @@
         { name: '白色', hex: '#F3F4F6', base: '#F2F3F5', shadow: '#CFD3DA', highlight: '#FFFFFF', stroke: '#9EA3AC' }
       ];
 
+      const CRESTA_SWATCHES = [
+        {
+          name: '曜石黑',
+          hex: '#1A1A1C',
+          material: '防撕裂微弹机能斜纹 · 可拆金属挂环 · 裤脚双模式切换',
+          photos: [
+            { src: 'assets/fjell/cresta/black/01_front.jpg', label: '正面全貌' },
+            { src: 'assets/fjell/cresta/black/02_cinch_back.jpg', label: '右后 45° 束口' },
+            { src: 'assets/fjell/cresta/black/03_open_back.jpg', label: '背面放开直筒' },
+            { src: 'assets/fjell/cresta/00_detail.jpg', label: '核心结构细节' },
+            { src: 'assets/fjell/cresta/00_combo_front.jpg', label: '双模式×岩步靴正面' },
+            { src: 'assets/fjell/cresta/00_combo_back.jpg', label: '双模式×岩步靴背面' }
+          ]
+        },
+        {
+          name: '深岩棕',
+          hex: '#433329',
+          material: '防泼水高密机能混纺 · 垂直拉链风琴侧袋 · 双模式裤脚',
+          photos: [
+            { src: 'assets/fjell/cresta/brown/01_front.jpg', label: '正面全貌' },
+            { src: 'assets/fjell/cresta/brown/02_cinch_back.jpg', label: '右后 45° 束口' },
+            { src: 'assets/fjell/cresta/brown/03_open_back.jpg', label: '背面放开直筒' },
+            { src: 'assets/fjell/cresta/00_family.jpg', label: '三色同版型全家福' }
+          ]
+        },
+        {
+          name: '粉笔白',
+          hex: '#E4E1D9',
+          material: '哑光防泼水粉笔白机能斜纹 · 立体膝部省道 · 绑带束口',
+          photos: [
+            { src: 'assets/fjell/cresta/white/01_front.jpg', label: '正面全貌' },
+            { src: 'assets/fjell/cresta/white/02_cinch_back.jpg', label: '右后 45° 束口' },
+            { src: 'assets/fjell/cresta/white/03_open_back.jpg', label: '背面放开直筒' },
+            { src: 'assets/fjell/cresta/00_family.jpg', label: '三色同版型全家福' }
+          ]
+        }
+      ];
+
+      const OSSA_STRUTTURA_SWATCHES = [
+        {
+          name: '骨灰',
+          hex: '#63676E',
+          material: '高密哑光四面弹力针织 · 胸背双弧形分割走线',
+          photos: [
+            { src: 'assets/ossa/struttura/grey/01_front.jpg', label: '正面全貌' },
+            { src: 'assets/ossa/struttura/grey/02_side.jpg', label: '侧面 45°' },
+            { src: 'assets/ossa/struttura/grey/03_back.jpg', label: '背面全貌' },
+            { src: 'assets/ossa/00_set_grey.jpg', label: '骨灰两件套搭配' }
+          ]
+        },
+        {
+          name: '骨白',
+          hex: '#F1F2F4',
+          material: '高密哑光骨白弹力针织 · 立体微立领与收腰骨线',
+          photos: [
+            { src: 'assets/ossa/struttura/white/01_front.jpg', label: '正面全貌' },
+            { src: 'assets/ossa/struttura/white/02_side.jpg', label: '侧面 45°' },
+            { src: 'assets/ossa/struttura/white/03_back.jpg', label: '背面全貌' },
+            { src: 'assets/ossa/00_set_white.jpg', label: '骨白两件套搭配' }
+          ]
+        }
+      ];
+
+      const OSSA_TENDINE_SWATCHES = [
+        {
+          name: '骨灰',
+          hex: '#63676E',
+          material: '高回弹支撑四面弹织物 · 加宽贴合高腰结构',
+          photos: [
+            { src: 'assets/ossa/tendine/grey/01_front.jpg', label: '正面全貌' },
+            { src: 'assets/ossa/tendine/grey/02_side.jpg', label: '侧面 45°' },
+            { src: 'assets/ossa/tendine/grey/03_back.jpg', label: '背面全貌' },
+            { src: 'assets/ossa/00_set_grey.jpg', label: '骨灰两件套搭配' }
+          ]
+        },
+        {
+          name: '骨白',
+          hex: '#F1F2F4',
+          material: '高回弹哑光骨白支撑面料 · 无勒感宽幅弹力腰头',
+          photos: [
+            { src: 'assets/ossa/tendine/white/01_front.jpg', label: '正面全貌' },
+            { src: 'assets/ossa/tendine/white/02_side.jpg', label: '侧面 45°' },
+            { src: 'assets/ossa/tendine/white/03_back.jpg', label: '背面全貌' },
+            { src: 'assets/ossa/00_set_white.jpg', label: '骨白两件套搭配' }
+          ]
+        }
+      ];
+
       const ETCH_SWATCHES = [
         { name: '暗酒红', hex: '#54262C', base: '#58292F', shadow: '#36161B', highlight: '#763B43', stroke: '#A66C74' },
         { name: '深邃黑', hex: '#1B181A', base: '#211D20', shadow: '#110E10', highlight: '#3A3438', stroke: '#695E64' },
@@ -1957,15 +2233,15 @@
         {
           sku: 'FJELL-02',
           line: 'fjell',
-          gender: 'men',
-          name: '立体剪裁多袋工装长裤',
-          en: 'Articulated Utilitarian Cargo Trousers',
+          gender: 'unisex',
+          name: '岩脊 · CRESTA 立体多袋机能工装裤',
+          en: 'CRESTA Articulated Dual-Hem Cargo Trousers',
           archetype: 'cargo',
-          shortNote: '膝部人体工学省道与平整立体侧袋，兼顾徒步活动量与干净线条。',
-          desc: '告别臃肿传统工装轮廓，通过立体膝部折褶与克制侧袋容积，确保攀爬与长距行走灵活自如，同时在城市日常保持整洁利落。',
-          fabric: '防撕裂微弹机能尼龙棉 · 立体膝部剪裁',
-          swatches: FJELL_SWATCHES,
-          defaultSwatch: 1
+          shortNote: '可拆腰头金属快挂环、带盖垂直拉链风琴侧袋与直筒/束口双模式裤脚。',
+          desc: '以干净建筑感直线重构功能性工装裤。腰头配搭扣门襟与可拆卸金属快挂圆环，大腿双侧设有翻盖垂直拉链风琴袋并配合膝部立体省道；裤脚设按扣直筒放开与交叉绑带束口两种模式，既可垂落覆盖鞋面，亦可利落收进岩步 PASSO 徒步靴。',
+          fabric: '防撕裂微弹机能斜纹 · 垂直压胶拉链 · 双模式裤脚结构',
+          swatches: CRESTA_SWATCHES,
+          defaultSwatch: 0
         },
         {
           sku: 'FJELL-03',
@@ -2020,22 +2296,35 @@
           defaultSwatch: 0
         },
 
-        /* ----- OSSA (骨) — 2-color Grey / White, showcasing body lines & curves ----- */
+        /* ----- OSSA (骨) — Slate Grey / Bone White, sculpted athletic curves ----- */
         {
           sku: 'OSSA-01',
           line: 'ossa',
           gender: 'men',
-          name: '雕塑感高弹紧身长袖',
-          en: 'Sculpted High-Stretch Long Sleeve',
+          name: '骨构 · STRUTTURA 雕塑感高弹紧身衣',
+          en: 'STRUTTURA Sculpted Compression Top',
           archetype: 'sculpt_long',
-          shortNote: '贴合肩背与手臂线条的高弹紧身长袖，极简分割突出利落身材轮廓。',
-          desc: '甄选高密度哑光四面弹力针织，顺应肌肉与肩臂自然走向的极简插肩缝线清晰勾勒上身线条，让训练表现与高级极简审美合二为一。',
-          fabric: '高密哑光四面弹力面料 · 人体工学贴合剪裁',
-          swatches: OSSA_SWATCHES,
+          shortNote: '微立领搭配前胸双弧形人体工学骨线分割，精准勾勒肩背与胸腹倒三角轮廓。',
+          desc: '甄选高密度哑光四面弹力针织，前片顺应胸肌与肋部走向嵌入双道弧形平缝结构线，后背与腰侧收出利落纵向分割，兼顾高强度训练贴合支撑与克制极简的雕塑美学。',
+          fabric: '高密哑光四面弹力针织 · 胸背双弧形平缝结构线',
+          swatches: OSSA_STRUTTURA_SWATCHES,
           defaultSwatch: 0
         },
         {
           sku: 'OSSA-02',
+          line: 'ossa',
+          gender: 'men',
+          name: '骨脉 · TENDINE 雕塑感高弹紧身裤',
+          en: 'TENDINE Sculpted Compression Pants',
+          archetype: 'sculpt_pants',
+          shortNote: '加宽贴合高腰结构配合顺应腿部肌理的人体工学分割，支撑力与流畅线条兼备。',
+          desc: '以无勒感宽幅弹力腰头稳定核心包裹感，立体剪裁顺滑贴合股四头肌与小腿起伏，与「骨构」上衣成套穿搭呈现完整而克制的运动雕塑比例。',
+          fabric: '高回弹支撑四面弹织物 · 加宽结构高腰头',
+          swatches: OSSA_TENDINE_SWATCHES,
+          defaultSwatch: 0
+        },
+        {
+          sku: 'OSSA-03',
           line: 'ossa',
           gender: 'men',
           name: '贴身轮廓高弹训练短袖',
@@ -2046,19 +2335,6 @@
           fabric: '微压透气高弹针织 · 无感平缝工艺',
           swatches: OSSA_SWATCHES,
           defaultSwatch: 1
-        },
-        {
-          sku: 'OSSA-03',
-          line: 'ossa',
-          gender: 'men',
-          name: '高弹贴合修身训练长裤',
-          en: 'Sculpted Stretch Training Pants',
-          archetype: 'sculpt_pants',
-          shortNote: '稳固包裹腿部曲线的高弹训练长裤，兼顾支撑力与极简外观。',
-          desc: '立体剪裁贴合大腿与小腿自然起伏，高回弹织物提供持续支撑与舒适延展，适合力量训练及运动后直接步入日常街道。',
-          fabric: '高回弹支撑针织 · 无勒感宽幅弹力腰头',
-          swatches: OSSA_SWATCHES,
-          defaultSwatch: 0
         },
         {
           sku: 'OSSA-04',
@@ -2480,6 +2756,8 @@
         collectionFilterBar: document.getElementById('collection-filter-bar'),
         carboLook01Container: document.getElementById('carbo-look01-container'),
         fjellPassoContainer: document.getElementById('fjell-passo-container'),
+        fjellCrestaContainer: document.getElementById('fjell-cresta-container'),
+        ossaFlagshipContainer: document.getElementById('ossa-flagship-container'),
         look01Frame: document.getElementById('look01-frame'),
         look01Img: document.getElementById('look01-img'),
         look01Illustration: document.getElementById('look01-illustration'),
@@ -2849,6 +3127,8 @@
         if (isAdama) {
           el.carboLook01Container.style.display = 'none';
           el.fjellPassoContainer.style.display = 'none';
+          el.fjellCrestaContainer.style.display = 'none';
+          el.ossaFlagshipContainer.style.display = 'none';
           el.collectionProductGrid.style.display = 'none';
           el.carboAdamaContainer.style.display = 'block';
           if (el.adamaPanel) {
@@ -2865,6 +3145,8 @@
         const showLook01 = col.key === 'carbo' && (state.activeFilter === 'all' || state.activeFilter === 'men');
         el.carboLook01Container.style.display = showLook01 ? 'block' : 'none';
         el.fjellPassoContainer.style.display = col.key === 'fjell' ? 'block' : 'none';
+        el.fjellCrestaContainer.style.display = col.key === 'fjell' ? 'block' : 'none';
+        el.ossaFlagshipContainer.style.display = (col.key === 'ossa' && (state.activeFilter === 'all' || state.activeFilter === 'men')) ? 'block' : 'none';
 
         function formatGenderLabel(gender) {
           if (gender === 'unisex') return '男女同款 UNISEX';
