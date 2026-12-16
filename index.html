@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>VORMO — 好版型，让日常自带轮廓</title>
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23141517'/%3E%3Cpath d='M16 17h12v1.8h-3.6l8.8 25.4L42 18.8h-3.6V17h9.6v1.8h-3.2L32.8 50h-1.6L19.4 18.8H16Z' fill='%23F3F2EE'/%3E%3C/svg%3E" />
-  <meta name="description" content="VORMO 独立服装设计工作室官方网站。以意式产品设计思维雕琢日常版型与结构比例，涵盖炭、云、山、骨、蚀五大男女装支线，以及炭支线专属钻 · ADAMA / SU MISURA 传统西装定制。" />
+  <meta name="description" content="VORMO 独立服装设计工作室官方网站。以意式产品设计思维雕琢日常版型与结构比例，涵盖炭、云、山、骨、蚀、钻六大独立支线，从日常轻奢成衣延伸至传统西装专属高定。" />
 
   <!-- Non-blocking serif fonts with priority subset for the six collection glyphs -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -413,7 +413,7 @@
       --c-bg: #0B0C0E; --c-ink: #F2F2EF; --c-ink2: rgba(242,242,239,.60);
       position: relative; flex: 1 1 0; min-width: 0; overflow: hidden;
       display: flex; flex-direction: column; justify-content: space-between;
-      padding: clamp(20px, 2vw, 28px); background: var(--c-bg); color: var(--c-ink);
+      padding: clamp(16px, 1.6vw, 24px); background: var(--c-bg); color: var(--c-ink);
       text-align: left; border-right: 1px solid rgba(255,255,255,.06);
       transition: flex-grow .75s var(--ease);
     }
@@ -423,8 +423,21 @@
     .gallery-col[data-line="fjell"] { --c-bg: #282722; }
     .gallery-col[data-line="ossa"]  { --c-bg: #7B7E84; --c-ink: #FFFFFF; --c-ink2: rgba(255,255,255,.78); }
     .gallery-col[data-line="etch"]  { --c-bg: #3D1E22; --c-ink: #F5EEEF; --c-ink2: rgba(245,238,239,.64); }
-    .five-line-gallery:hover .gallery-col { flex-grow: .82; }
-    .five-line-gallery .gallery-col:hover, .five-line-gallery .gallery-col:focus-visible { flex-grow: 2.3; }
+    .gallery-col[data-line="adama"] {
+      --c-bg: linear-gradient(148deg, #E2E6EE 0%, #B8BFC9 48%, #D6DCE6 78%, #AEB6C3 100%);
+      --c-ink: #101216; --c-ink2: rgba(16,18,22,.62);
+      border-right-color: rgba(16,18,22,.08);
+    }
+    .gallery-col[data-line="adama"]::before {
+      content: ""; position: absolute; inset: -20%; pointer-events: none;
+      background: linear-gradient(118deg, transparent 32%, rgba(255,255,255,.52) 50%, transparent 68%);
+      transform: translate3d(-45%, 0, 0);
+      transition: transform .95s var(--ease);
+    }
+    .gallery-col[data-line="adama"]:hover::before,
+    .gallery-col[data-line="adama"]:focus-visible::before { transform: translate3d(45%, 0, 0); }
+    .five-line-gallery:hover .gallery-col { flex-grow: .78; }
+    .five-line-gallery .gallery-col:hover, .five-line-gallery .gallery-col:focus-visible { flex-grow: 2.5; }
     .gallery-col:focus-visible { outline-offset: -4px; outline-color: var(--c-ink); }
     .gallery-col-top { display: flex; justify-content: space-between; align-items: baseline; font-size: 11px; letter-spacing: .2em; color: var(--c-ink2); }
     .gallery-col-badge { font-size: 10.5px; letter-spacing: .18em; opacity: .88; }
@@ -435,7 +448,7 @@
       transition: opacity .65s var(--ease), transform .75s var(--ease);
     }
     .gallery-col:hover .gallery-col-center-char, .gallery-col:focus-visible .gallery-col-center-char { opacity: .30; transform: scale(1.06); }
-    .gallery-col-bottom { min-width: 210px; }
+    .gallery-col-bottom { min-width: 176px; }
     .gallery-col-title-row { display: flex; align-items: baseline; gap: 12px; }
     .gallery-col-cn { font-family: var(--serif-cn); font-weight: 400; font-size: clamp(26px, 2.4vw, 34px); line-height: 1.1; }
     .gallery-col-en { font-size: 10.5px; letter-spacing: .24em; color: var(--c-ink2); }
@@ -506,6 +519,10 @@
     .filter-tab::after { content: ""; position: absolute; left: 0; right: 0; bottom: -1px; height: 1px; background: var(--ink); transform: scaleX(0); transform-origin: right; transition: transform .5s var(--ease); }
     .filter-tab:hover, .filter-tab.is-active { color: var(--ink); }
     .filter-tab.is-active::after { transform: scaleX(1); transform-origin: left; }
+    .adama-bar-tag {
+      padding: 16px 0; font-size: 11.5px; letter-spacing: .16em; text-transform: uppercase;
+      color: var(--ink-2); white-space: nowrap;
+    }
 
     /* Left-confined hero so 40vw Songti watermark occupies clean negative space on right */
     .collection-hero { padding: clamp(44px, 8vh, 88px) 0 clamp(36px, 6vh, 64px); max-width: 50%; }
@@ -725,7 +742,7 @@
     .designer-en-quote { font-family: var(--serif-en); font-style: italic; font-weight: 400; font-size: clamp(20px, 2vw, 27px); line-height: 1.48; color: var(--ink); margin-bottom: 28px; }
     .designer-statement p { font-size: 14px; line-height: 1.95; color: var(--ink-2); max-width: 58ch; margin-bottom: 16px; }
     .designer-method-heading { font-weight: 400; font-size: clamp(20px, 2vw, 26px); margin: 8px 0 22px; }
-    .designer-method-grid { display: grid; grid-template-columns: repeat(5, 1fr); border-top: 1px solid var(--line-2); }
+    .designer-method-grid { display: grid; grid-template-columns: repeat(6, 1fr); border-top: 1px solid var(--line-2); }
     .method-card { padding: 24px 20px 24px 0; text-align: left; transition: opacity .35s var(--ease); }
     .designer-method-grid:hover .method-card { opacity: .45; }
     .designer-method-grid .method-card:hover { opacity: 1; }
@@ -831,6 +848,7 @@
       .five-line-gallery:hover .gallery-col, .five-line-gallery .gallery-col:hover { flex-grow: 0; }
       .gallery-col { flex: none; min-height: 112px; padding: 18px var(--gutter); justify-content: center; border-right: 0; border-bottom: 1px solid rgba(255,255,255,.06); }
       .gallery-col[data-line="nube"] { border-bottom-color: rgba(22,24,27,.08); }
+      .gallery-col[data-line="adama"] { border-bottom-color: rgba(16,18,22,.08); }
       .gallery-col-top { display: none; }
       .gallery-col-middle { position: absolute; right: var(--gutter); top: 50%; transform: translateY(-50%); flex: none; }
       .gallery-col-center-char { font-size: 56px; opacity: .22; }
@@ -843,6 +861,7 @@
       .line-switcher-pills { border-bottom: 1px solid var(--line); gap: 24px; }
       .segmented-filter { justify-content: flex-start; gap: 20px; flex-wrap: wrap; }
       .line-switch-btn, .filter-tab { padding: 13px 0; }
+      .adama-bar-tag { padding: 12px 0; font-size: 11px; }
       .collection-hero { max-width: 100%; }
       .collection-watermark { width: 68vw; }
       .look01-module, .passo-detail-grid, .adama-panel, .designer-grid, .pillars-grid { grid-template-columns: 1fr; }
@@ -851,10 +870,10 @@
       .form-grid-2 { grid-template-columns: 1fr; }
     }
     @media (max-width: 520px) {
-      .cover-lines-bar { gap: clamp(8px, 2.8vw, 18px); }
-      .cover-line-emblem { min-width: 44px; height: 32px; }
-      .cover-line-cn { font-size: 21px; }
-      .cover-line-en { font-size: 8px; letter-spacing: .18em; padding-left: .18em; }
+      .cover-lines-bar { gap: clamp(4px, 1.8vw, 14px); }
+      .cover-line-emblem { min-width: 38px; height: 30px; padding: 0 2px; }
+      .cover-line-cn { font-size: 20px; }
+      .cover-line-en { font-size: 7.5px; letter-spacing: .14em; padding-left: .14em; }
       .cover-poster-stage, .home-wumo-stage { width: min(88vw, calc(64dvh * 1520 / 1920)); max-height: 64dvh; }
       .product-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 12px; }
       .product-card-top { flex-direction: column; align-items: flex-start; gap: 6px; }
@@ -899,7 +918,7 @@
   <section id="opening-cover" class="opening-cover" aria-label="VORMO 品牌开场封面">
     <div id="cover-bg-plane" class="cover-layer-bg" aria-hidden="true"></div>
     <div class="cover-layer-fg">
-      <nav class="cover-lines-bar" aria-label="五大服装支线入口">
+      <nav class="cover-lines-bar" aria-label="六大服装支线入口">
         <button class="cover-line-emblem" type="button" data-cover-line="carbo" aria-label="进入 炭 CARBO 系列">
           <span class="cover-line-cn" aria-hidden="true">炭</span>
           <span class="cover-line-en">CARBO</span>
@@ -919,6 +938,10 @@
         <button class="cover-line-emblem" type="button" data-cover-line="etch" aria-label="进入 蚀 ETCH 系列">
           <span class="cover-line-cn" aria-hidden="true">蚀</span>
           <span class="cover-line-en">ETCH</span>
+        </button>
+        <button class="cover-line-emblem" type="button" data-cover-line="adama" aria-label="进入 钻 ADAMA 系列">
+          <span class="cover-line-cn" aria-hidden="true">钻</span>
+          <span class="cover-line-en">ADAMA</span>
         </button>
       </nav>
 
@@ -978,6 +1001,7 @@
             <button class="dropdown-option" type="button" data-go-line="fjell" role="menuitem"><span class="dropdown-cn">山</span><span class="dropdown-en">FJELL</span></button>
             <button class="dropdown-option" type="button" data-go-line="ossa" role="menuitem"><span class="dropdown-cn">骨</span><span class="dropdown-en">OSSA</span></button>
             <button class="dropdown-option" type="button" data-go-line="etch" role="menuitem"><span class="dropdown-cn">蚀</span><span class="dropdown-en">ETCH</span></button>
+            <button class="dropdown-option" type="button" data-go-line="adama" role="menuitem"><span class="dropdown-cn">钻</span><span class="dropdown-en">ADAMA</span></button>
           </div>
         </div>
 
@@ -997,15 +1021,15 @@
 
   <div id="mobile-menu" class="mobile-menu" aria-hidden="true">
     <button class="mobile-menu-link" type="button" data-nav="home"><span>首页</span><span>→</span></button>
-    <div class="mobile-menu-label">五大系列 Collections</div>
+    <div class="mobile-menu-label">六大系列 Collections</div>
     <div class="mobile-menu-subgrid">
       <button class="mobile-line-pill" type="button" data-go-line="carbo"><span class="cn">炭</span><span class="en">CARBO</span></button>
       <button class="mobile-line-pill" type="button" data-go-line="nube"><span class="cn">云</span><span class="en">NUBE</span></button>
       <button class="mobile-line-pill" type="button" data-go-line="fjell"><span class="cn">山</span><span class="en">FJELL</span></button>
       <button class="mobile-line-pill" type="button" data-go-line="ossa"><span class="cn">骨</span><span class="en">OSSA</span></button>
       <button class="mobile-line-pill" type="button" data-go-line="etch"><span class="cn">蚀</span><span class="en">ETCH</span></button>
+      <button class="mobile-line-pill" type="button" data-go-line="adama"><span class="cn">钻</span><span class="en">ADAMA</span></button>
     </div>
-    <button class="mobile-menu-link" type="button" data-nav="adama"><span>钻 · 为你定制</span><span>→</span></button>
     <button class="mobile-menu-link" type="button" data-nav="about"><span>品牌介绍与尺码参考</span><span>→</span></button>
     <button class="mobile-menu-link" type="button" data-nav="designer"><span>设计师 · 吴卓涵</span><span>→</span></button>
     <button class="mobile-menu-link" type="button" id="mobile-cover-replay"><span>重播开场封面</span><span>↺</span></button>
@@ -1054,7 +1078,7 @@
           <h1 class="home-hero-title" data-reveal>好版型，让日常自带轮廓</h1>
           <p class="home-hero-en" data-reveal style="--d:.06s">Tailored Proportion, Made for Everyday.</p>
           <p class="home-hero-desc" data-reveal style="--d:.12s">
-            源于意式产品设计思维的日常轻奢男女装。以五大独立支线回应通勤剪裁、松弛垂坠、山野机能、紧身运动与先锋秀场，让得体与舒适成为每日步调。
+            源于意式产品设计思维的日常轻奢男女装。以六大独立支线回应通勤剪裁、松弛垂坠、山野机能、紧身运动、先锋秀场与传统西装高定，让得体与舒适成为每日步调。
           </p>
           <div class="home-hero-actions" data-reveal style="--d:.18s">
             <button id="home-explore-lines-btn" class="btn-studio-solid" type="button">探索全部系列</button>
@@ -1066,8 +1090,8 @@
       <div id="home-gallery-anchor" class="home-gallery-section">
         <div class="container">
           <div class="section-header-row" data-reveal>
-            <h2 class="section-heading">五大服装支线</h2>
-            <span class="section-hint">01 — 05</span>
+            <h2 class="section-heading">六大服装支线</h2>
+            <span class="section-hint">01 — 06</span>
           </div>
         </div>
 
@@ -1077,7 +1101,7 @@
             <div class="gallery-col-middle"><span class="gallery-col-center-char" aria-hidden="true">炭</span></div>
             <div class="gallery-col-bottom">
               <div class="gallery-col-title-row"><span class="gallery-col-cn">炭</span><span class="gallery-col-en">CARBO</span></div>
-              <p class="gallery-col-summary">专注结构剪裁、短截比例与日常分寸感，内嵌传统西装定制空间。</p>
+              <p class="gallery-col-summary">专注结构剪裁、短截比例与日常分寸感，构筑克制有序的日常核心衣橱。</p>
               <span class="gallery-col-enter">进入系列 →</span>
             </div>
           </button>
@@ -1121,6 +1145,16 @@
               <span class="gallery-col-enter">进入系列 →</span>
             </div>
           </button>
+
+          <button class="gallery-col" type="button" data-line="adama" data-go-line="adama">
+            <div class="gallery-col-top"><span>06</span><span class="gallery-col-badge">SU MISURA</span></div>
+            <div class="gallery-col-middle"><span class="gallery-col-center-char" aria-hidden="true">钻</span></div>
+            <div class="gallery-col-bottom">
+              <div class="gallery-col-title-row"><span class="gallery-col-cn">钻</span><span class="gallery-col-en">ADAMA</span></div>
+              <p class="gallery-col-summary">独立传统西装高定支线，全毛衬工艺与一对一量体裁制。</p>
+              <span class="gallery-col-enter">进入定制 →</span>
+            </div>
+          </button>
         </div>
       </div>
 
@@ -1139,12 +1173,12 @@
 
           <article class="index-cell">
             <div>
-              <p class="editorial-kicker">ADAMA / SU MISURA · 隶属炭支线</p>
+              <p class="editorial-kicker">ADAMA / SU MISURA · 独立高定支线</p>
               <h3>钻 · 为你定制</h3>
-              <p>严格隶属于「炭 · CARBO」的传统西装专属高定线。目前款式处于打版与面料筹备阶段，欢迎登记优先通知。</p>
+              <p>VORMO 独立设立的传统西装专属高定支线。目前款式处于打版与面料筹备阶段，欢迎登记优先通知。</p>
             </div>
             <div class="index-cell-actions">
-              <button class="studio-link" type="button" data-nav="adama">了解筹备与私享登记<span class="arrow">→</span></button>
+              <button class="studio-link" type="button" data-go-line="adama">了解筹备与私享登记<span class="arrow">→</span></button>
             </div>
           </article>
 
@@ -1166,9 +1200,9 @@
     <!-- ==================== VIEW 2: COLLECTION SPACE ==================== -->
     <section id="view-collection" class="page-view" aria-label="VORMO 服装支线空间">
       <div class="container collection-page-wrap">
-        <!-- Single unified control bar: 5-line switcher on left, gender/adama filter on right -->
+        <!-- Single unified control bar: 6-line switcher on left, gender filter or bespoke tag on right -->
         <div class="collection-control-bar">
-          <div id="line-switcher-pills" class="line-switcher-pills" role="tablist" aria-label="快速切换五大支线"></div>
+          <div id="line-switcher-pills" class="line-switcher-pills" role="tablist" aria-label="快速切换六大支线"></div>
           <div id="collection-filter-bar" class="segmented-filter" role="tablist" aria-label="性别与类别筛选"></div>
         </div>
 
@@ -1321,7 +1355,7 @@
         <!-- Ready-to-wear product grid -->
         <div id="collection-product-grid" class="product-grid"></div>
 
-        <!-- ADAMA / SU MISURA bespoke suiting view (exclusively inside CARBO) -->
+        <!-- ADAMA / SU MISURA standalone bespoke suiting view -->
         <div id="carbo-adama-container" style="display:none;">
           <div class="adama-panel">
             <div class="adama-blueprint-box">
@@ -1337,7 +1371,7 @@
               <span class="adama-status-line">IN DEVELOPMENT · 款式筹备中</span>
               <h3 class="adama-heading">钻 · 为你定制</h3>
               <p class="adama-sub-en">ADAMA / SU MISURA · Bespoke Traditional Suiting</p>
-              <p class="adama-copy">「钻」严格隶属于「炭 · CARBO」支线，仅面向特定传统正装西服开放一对一量体定制。目前首批经典款式正在进行版型精修、面料甄选与工艺打样，上线后将优先向已登记的客人发出预约邀约。</p>
+              <p class="adama-copy">「钻 · ADAMA / SU MISURA」为 VORMO 独立设立的传统西装专属高定支线，专注全毛衬结构与一对一量体裁制。目前首批经典款式正在进行版型精修、面料甄选与工艺打样，上线后将优先向已登记的客人发出预约邀约。</p>
 
               <div class="adama-form-card">
                 <h4 class="adama-form-title">私享优先通知登记</h4>
@@ -1399,9 +1433,9 @@
             <p>不堆砌多余装饰，而是通过肩点落差、短截比例与裤腿垂坠的细微推敲，让日常基础单品也能呈现干净利落的整体线条。</p>
           </article>
           <article class="pillar-card" data-reveal style="--d:.08s">
-            <div class="pillar-num">02 / Everyday Five</div>
-            <h3>五大生活场景各得其所</h3>
-            <p>「炭」的正式剪裁、「云」的松弛垂坠、「山」的户外功能、「骨」的高弹运动线条与「蚀」的秀场探索，彼此独立又共享克制审美。</p>
+            <div class="pillar-num">02 / Six Pillars</div>
+            <h3>六大衣橱维度各得其所</h3>
+            <p>「炭」的正式剪裁、「云」的松弛垂坠、「山」的户外功能、「骨」的高弹运动线条、「蚀」的秀场探索与「钻」的传统西装高定，彼此独立又共享克制审美。</p>
           </article>
           <article class="pillar-card" data-reveal style="--d:.16s">
             <div class="pillar-num">03 / Accessible Craft</div>
@@ -1435,11 +1469,11 @@
 
         <div class="about-adama-banner" data-reveal>
           <div>
-            <p class="editorial-kicker">Bespoke Suiting · 炭支线专属</p>
+            <p class="editorial-kicker">Bespoke Suiting · 独立高定支线</p>
             <h3>寻找专属传统西装定制？</h3>
-            <p>VORMO 的常规成衣专注标准尺码与现货选购体验；如果您有传统正装西服的专属量体需求，欢迎前往「炭 · CARBO」支线内部的「钻 · ADAMA / SU MISURA（为你定制）」了解筹备进展并登记私享通知。</p>
+            <p>VORMO 的常规成衣专注标准尺码与现货选购体验；如果您有传统正装西服的专属量体需求，欢迎前往独立的「钻 · ADAMA / SU MISURA（为你定制）」支线了解筹备进展并登记私享通知。</p>
           </div>
-          <button class="studio-link" type="button" data-nav="adama">前往 钻 · 为你定制<span class="arrow">→</span></button>
+          <button class="studio-link" type="button" data-go-line="adama">前往 钻 · 为你定制<span class="arrow">→</span></button>
         </div>
       </div>
     </section>
@@ -1475,21 +1509,22 @@
             <div class="designer-statement">
               <blockquote class="designer-en-quote">“Good garments share the same quiet discipline as great Italian industrial objects: balanced proportion, honest materials, and effortless comfort from morning to night.”</blockquote>
               <p>在意大利博洛尼亚美术学院修读产品设计本科的经历，让我习惯把一件衣服当作“每天与身体共处的器物”来思考。一件真正耐穿的衣服，不应该让人时刻紧张自己的站姿，而应该像一把好椅子或一盏好台灯一样——合身、顺手、比例自然、经得起时间细看。</p>
-              <p>创立 VORMO 时，我希望把这种平实而严谨的产品思维带进男装与女装的日常衣橱。从「炭」对肩线与腰节结构的精确拿捏，到「云」的松弛垂坠、「山」在城市与山野间的实用平衡、「骨」对流畅身材线条的简洁呈现，再到「蚀」在秀场语境下的实验张力，每一条支线都对应一种真实的生活状态。</p>
+              <p>创立 VORMO 时，我希望把这种平实而严谨的产品思维带进男装与女装的日常衣橱。从「炭」对肩线与腰节结构的精确拿捏，到「云」的松弛垂坠、「山」在城市与山野间的实用平衡、「骨」对流畅身材线条的简洁呈现、「蚀」在秀场语境下的实验张力，以及「钻」的传统西装专属高定，每一条支线都对应一种真实的生活状态。</p>
               <p>好版型不是用来制造距离感的，而是为了让每一个普通清晨，穿衣这件事都变得更轻松、更笃定。</p>
             </div>
           </div>
         </div>
 
         <div data-reveal>
-          <p class="section-eyebrow">Design Methodology · 五大支线的设计逻辑</p>
-          <h3 class="designer-method-heading">用产品设计的分寸感，回应五种日常时刻</h3>
+          <p class="section-eyebrow">Design Methodology · 六大支线的设计逻辑</p>
+          <h3 class="designer-method-heading">用产品设计的分寸感，回应六种衣橱时刻</h3>
           <div class="designer-method-grid">
             <button class="method-card" type="button" data-go-line="carbo"><div class="method-char">炭</div><div class="method-en">CARBO</div><p class="method-desc">专注版型结构与剪裁比例，建立清晰克制的日常正式轮廓。</p></button>
             <button class="method-card" type="button" data-go-line="nube"><div class="method-char">云</div><div class="method-en">NUBE</div><p class="method-desc">通过轻盈垂坠面料与利落短截，平衡松弛体感与得体气度。</p></button>
             <button class="method-card" type="button" data-go-line="fjell"><div class="method-char">山</div><div class="method-en">FJELL</div><p class="method-desc">将徒步功能性收束进极简短截语言，自然穿梭户外与城市。</p></button>
             <button class="method-card" type="button" data-go-line="ossa"><div class="method-char">骨</div><div class="method-en">OSSA</div><p class="method-desc">以高弹贴合面料和干净缝线，自然展现运动线条与身体曲线。</p></button>
             <button class="method-card" type="button" data-go-line="etch"><div class="method-char">蚀</div><div class="method-en">ETCH</div><p class="method-desc">面向时装周与秀场的先锋结构实验，探索材质与廓形的边界。</p></button>
+            <button class="method-card" type="button" data-go-line="adama"><div class="method-char">钻</div><div class="method-en">ADAMA</div><p class="method-desc">独立传统西装高定支线，以全毛衬工艺与一对一量体雕琢正装礼序。</p></button>
           </div>
         </div>
       </div>
@@ -1512,7 +1547,7 @@
           <button class="footer-link-btn" type="button" data-go-line="fjell">山 FJELL</button>
           <button class="footer-link-btn" type="button" data-go-line="ossa">骨 OSSA</button>
           <button class="footer-link-btn" type="button" data-go-line="etch">蚀 ETCH</button>
-          <button class="footer-link-btn" type="button" data-nav="adama">钻 · 为你定制</button>
+          <button class="footer-link-btn" type="button" data-go-line="adama">钻 ADAMA</button>
           <button class="footer-link-btn" type="button" data-nav="about">品牌与尺码</button>
           <button class="footer-link-btn" type="button" data-nav="designer">设计师</button>
           <button id="footer-cover-replay" class="footer-link-btn" type="button">重播封面</button>
@@ -1606,8 +1641,7 @@
           en: 'CARBO',
           themeClass: 'theme-carbo',
           subtitle: '版型结构、剪裁比例与日常分寸感',
-          narrative: '聚焦肩线、腰节与衣长之间的精确比例，以建筑般克制的剪裁语言构筑男女日常核心衣橱。简洁耐看、层次清晰，并在本支线内部独立设立传统西装定制空间「钻 · ADAMA / SU MISURA」。',
-          hasAdama: true
+          narrative: '聚焦肩线、腰节与衣长之间的精确比例，以建筑般克制的剪裁语言构筑男女日常核心衣橱，简洁耐看、层次清晰。'
         },
         nube: {
           key: 'nube',
@@ -1615,8 +1649,7 @@
           en: 'NUBE',
           themeClass: 'theme-nube',
           subtitle: '轻盈垂坠、松弛呼吸与克制正式度',
-          narrative: '以柔韧轻盈的垂坠面料承载 cropped、bomber 与 flared 的利落轮廓。在保持清爽体面正式感的同时，留给身体充裕的空气感与从容步态。',
-          hasAdama: false
+          narrative: '以柔韧轻盈的垂坠面料承载 cropped、bomber 与 flared 的利落轮廓。在保持清爽体面正式感的同时，留给身体充裕的空气感与从容步态。'
         },
         fjell: {
           key: 'fjell',
@@ -1624,8 +1657,7 @@
           en: 'FJELL',
           themeClass: 'theme-fjell',
           subtitle: '户外徒步功能与极简短截正式感的平衡',
-          narrative: '面向城市与山野之间的自由切换，将防风防水与多袋收纳功能收敛于干净的短截（cropped）廓形之内，完整涵盖多功能外套、工装裤、徒步靴与紧身内搭。',
-          hasAdama: false
+          narrative: '面向城市与山野之间的自由切换，将防风防水与多袋收纳功能收敛于干净的短截（cropped）廓形之内，完整涵盖多功能外套、工装裤、徒步靴与紧身内搭。'
         },
         ossa: {
           key: 'ossa',
@@ -1633,8 +1665,7 @@
           en: 'OSSA',
           themeClass: 'theme-ossa',
           subtitle: '高弹紧身运动风格与清晰身材曲线',
-          narrative: '专为展现身材线条与身体曲线打造。甄选哑光高弹力贴合面料，以极简无多余装饰的立体剪裁呈现长袖、短袖、长裤与短裤，在健身与日常之间保持克制的高级张力。',
-          hasAdama: false
+          narrative: '专为展现身材线条与身体曲线打造。甄选哑光高弹力贴合面料，以极简无多余装饰的立体剪裁呈现长袖、短袖、长裤与短裤，在健身与日常之间保持克制的高级张力。'
         },
         etch: {
           key: 'etch',
@@ -1642,8 +1673,16 @@
           en: 'ETCH',
           themeClass: 'theme-etch',
           subtitle: '时装周先锋实验与秀场视觉张力',
-          narrative: '以不对称解构、斜裁折叠与肌理实验回应时装周秀场语境，主动打破常规日常穿衣边界，探索廓形、重力与面料张力的全新可能。',
-          hasAdama: false
+          narrative: '以不对称解构、斜裁折叠与肌理实验回应时装周秀场语境，主动打破常规日常穿衣边界，探索廓形、重力与面料张力的全新可能。'
+        },
+        adama: {
+          key: 'adama',
+          cn: '钻',
+          en: 'ADAMA / SU MISURA',
+          themeClass: 'theme-adama',
+          subtitle: '为你定制 · 传统西装专属高定',
+          narrative: 'VORMO 独立设立的传统西装高定支线，专注全毛衬结构与一对一量体裁制，以银色锋芒诠释专属正装礼序。',
+          isBespoke: true
         }
       };
 
@@ -2375,7 +2414,7 @@
         coverAnimating: false,
         route: 'home',         // 'home' | 'collection' | 'about' | 'designer'
         activeLine: 'carbo',   // 'carbo' | 'nube' | 'fjell' | 'ossa' | 'etch'
-        activeFilter: 'all',   // 'all' | 'men' | 'women' | 'adama'
+        activeFilter: 'all',   // 'all' | 'men' | 'women'
         sizingGender: 'men',
         drawerProduct: null,
         drawerSwatchIdx: 0,
@@ -2512,7 +2551,6 @@
         if (el.coverWordmarkParallax) el.coverWordmarkParallax.style.transform = '';
 
         const isDarkDest = state.route === 'collection'
-          && !(state.activeLine === 'carbo' && state.activeFilter === 'adama')
           && ['carbo', 'fjell', 'ossa', 'etch'].includes(state.activeLine);
         el.cover.classList.toggle('is-dark-target', isDarkDest);
 
@@ -2662,7 +2700,7 @@
         } else if (state.route === 'designer') {
           document.getElementById('nav-designer').classList.add('is-active');
         } else if (state.route === 'collection') {
-          if (state.activeLine === 'carbo' && state.activeFilter === 'adama') {
+          if (state.activeLine === 'adama') {
             document.getElementById('nav-adama').classList.add('is-active');
           } else {
             el.navCollectionsBtn.classList.add('is-active');
@@ -2686,11 +2724,8 @@
         });
 
         if (route === 'collection') {
-          state.activeLine = options.line || state.activeLine || 'carbo';
+          state.activeLine = COLLECTIONS[options.line] ? options.line : (COLLECTIONS[state.activeLine] ? state.activeLine : 'carbo');
           state.activeFilter = options.filter || 'all';
-          if (state.activeFilter === 'adama' && state.activeLine !== 'carbo') {
-            state.activeLine = 'carbo';
-          }
           const col = COLLECTIONS[state.activeLine];
           el.body.classList.add(col.themeClass);
           renderCollectionView();
@@ -2725,7 +2760,7 @@
          6. RENDER COLLECTION SPACE, FILTERS, LOOK 01 & ADAMA
          ====================================================================== */
       function renderLineSwitcher() {
-        const order = ['carbo', 'nube', 'fjell', 'ossa', 'etch'];
+        const order = ['carbo', 'nube', 'fjell', 'ossa', 'etch', 'adama'];
         el.lineSwitcherPills.innerHTML = order.map(function (key) {
           const c = COLLECTIONS[key];
           const active = key === state.activeLine ? ' is-active' : '';
@@ -2742,19 +2777,19 @@
 
       function renderFilterBar() {
         const col = COLLECTIONS[state.activeLine];
-        const tabs = [
-          { id: 'all', label: '全部', isAdama: false },
-          { id: 'men', label: '男装', isAdama: false },
-          { id: 'women', label: '女装', isAdama: false }
-        ];
-        if (col.hasAdama) {
-          tabs.push({ id: 'adama', label: '钻 · 为你定制', isAdama: true });
+        if (col.isBespoke) {
+          el.collectionFilterBar.innerHTML = '<span class="adama-bar-tag">SU MISURA · 传统西装专属高定</span>';
+          return;
         }
+        const tabs = [
+          { id: 'all', label: '全部' },
+          { id: 'men', label: '男装' },
+          { id: 'women', label: '女装' }
+        ];
 
         el.collectionFilterBar.innerHTML = tabs.map(function (t) {
           const activeClass = state.activeFilter === t.id ? ' is-active' : '';
-          const adamaClass = t.isAdama ? ' is-adama-tab' : '';
-          return `<button class="filter-tab${activeClass}${adamaClass}" type="button" role="tab" aria-selected="${state.activeFilter === t.id}" data-filter-id="${t.id}">${t.label}</button>`;
+          return `<button class="filter-tab${activeClass}" type="button" role="tab" aria-selected="${state.activeFilter === t.id}" data-filter-id="${t.id}">${t.label}</button>`;
         }).join('');
 
         el.collectionFilterBar.querySelectorAll('[data-filter-id]').forEach(function (btn) {
@@ -2768,10 +2803,9 @@
 
       function renderCollectionView() {
         const col = COLLECTIONS[state.activeLine];
-        const isAdama = col.key === 'carbo' && state.activeFilter === 'adama';
+        const isAdama = col.key === 'adama';
 
         el.body.classList.toggle('theme-adama', isAdama);
-        el.body.classList.toggle('theme-carbo', col.key === 'carbo' && !isAdama);
 
         renderLineSwitcher();
         renderFilterBar();
@@ -2783,19 +2817,11 @@
           colHero.classList.add('is-switching-line');
         }
 
-        if (isAdama) {
-          el.collectionEnLabel.textContent = 'CARBO · ADAMA / SU MISURA';
-          el.collectionCnHeading.textContent = '钻';
-          el.collectionSubtitle.textContent = '为你定制 · 传统西装专属高定';
-          el.collectionNarrative.textContent = '严格隶属于「炭 · CARBO」支线之下的独立传统西装定制空间，仅针对特定正装款式开放一对一量体裁制。';
-          setWatermarkChar('钻', true);
-        } else {
-          el.collectionEnLabel.textContent = col.en;
-          el.collectionCnHeading.textContent = col.cn;
-          el.collectionSubtitle.textContent = col.subtitle;
-          el.collectionNarrative.textContent = col.narrative;
-          setWatermarkChar(col.cn, true);
-        }
+        el.collectionEnLabel.textContent = col.en;
+        el.collectionCnHeading.textContent = col.cn;
+        el.collectionSubtitle.textContent = col.subtitle;
+        el.collectionNarrative.textContent = col.narrative;
+        setWatermarkChar(col.cn, true);
 
         if (isAdama) {
           el.carboLook01Container.style.display = 'none';
@@ -3310,7 +3336,7 @@
         btn.addEventListener('click', function () {
           const target = btn.getAttribute('data-nav');
           if (target === 'adama') {
-            navigateTo('collection', { line: 'carbo', filter: 'adama' });
+            navigateTo('collection', { line: 'adama', filter: 'all' });
           } else {
             navigateTo(target);
           }
@@ -3377,7 +3403,7 @@
       });
 
       document.getElementById('home-explore-adama-btn').addEventListener('click', function () {
-        navigateTo('collection', { line: 'carbo', filter: 'adama' });
+        navigateTo('collection', { line: 'adama', filter: 'all' });
       });
 
       document.querySelectorAll('[data-sizing-gender]').forEach(function (btn) {
