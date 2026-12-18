@@ -1,0 +1,360 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1040" width="1600" height="1040">
+  <defs>
+    <pattern id="gallery-grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#E7E5DF" stroke-width="0.65"/>
+    </pattern>
+
+    <!-- 520g Heavy Double-Faced Cashmere-Wool Coating -->
+    <pattern id="wool-cashmere" width="8" height="8" patternUnits="userSpaceOnUse">
+      <path d="M 0 8 L 8 0" stroke="#313640" stroke-width="0.6" opacity="0.55"/>
+      <circle cx="2" cy="2" r="0.4" fill="#3B414C" opacity="0.45"/>
+      <circle cx="6" cy="6" r="0.4" fill="#3B414C" opacity="0.45"/>
+    </pattern>
+
+    <!-- Gradient Wide-to-Fine Rib Knit -->
+    <pattern id="knit-wide-rib" width="7" height="8" patternUnits="userSpaceOnUse">
+      <line x1="1.8" y1="0" x2="1.8" y2="8" stroke="#1E2127" stroke-width="1.4"/>
+      <line x1="5" y1="0" x2="5" y2="8" stroke="#4D5462" stroke-width="1"/>
+    </pattern>
+    <pattern id="knit-fine-rib" width="4" height="8" patternUnits="userSpaceOnUse">
+      <line x1="1" y1="0" x2="1" y2="8" stroke="#1E2127" stroke-width="0.9"/>
+      <line x1="3" y1="0" x2="3" y2="8" stroke="#474D59" stroke-width="0.75"/>
+    </pattern>
+
+    <!-- Directional Shading -->
+    <linearGradient id="wool-c-jacket-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2E323A"/>
+      <stop offset="50%" stop-color="#1D2025"/>
+      <stop offset="100%" stop-color="#131519"/>
+    </linearGradient>
+    <linearGradient id="wool-c-pants-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#23262C"/>
+      <stop offset="50%" stop-color="#141619"/>
+      <stop offset="100%" stop-color="#0C0E11"/>
+    </linearGradient>
+    <linearGradient id="knit-c-top-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#292D33"/>
+      <stop offset="50%" stop-color="#3E434C"/>
+      <stop offset="100%" stop-color="#272B31"/>
+    </linearGradient>
+
+    <!-- Clip Paths -->
+    <clipPath id="clip-c-jacket-front">
+      <path d="M 87 26 L 18 41 L 6 276 L 34 278 L 51 130 L 55 172 L 185 172 L 189 130 L 206 278 L 234 276 L 222 41 L 153 26 L 120 116 Z"/>
+    </clipPath>
+    <clipPath id="clip-c-jacket-back">
+      <path d="M 87 24 L 18 41 L 6 276 L 34 278 L 51 130 L 55 172 L 185 172 L 189 130 L 206 278 L 234 276 L 222 41 L 153 24 Q 120 30 87 24 Z"/>
+    </clipPath>
+    <clipPath id="clip-c-top-front">
+      <path d="M 88 46 L 44 62 L 22 288 L 44 291 L 60 142 L 66 320 Q 112 325 158 320 L 164 142 L 180 291 L 202 288 L 180 62 L 136 46 Q 112 56 88 46 Z"/>
+    </clipPath>
+    <clipPath id="clip-c-top-back">
+      <path d="M 88 44 L 44 62 L 22 288 L 44 291 L 60 142 L 66 320 Q 112 326 158 320 L 164 142 L 180 291 L 202 288 L 180 62 L 136 44 Q 112 50 88 44 Z"/>
+    </clipPath>
+    <clipPath id="clip-c-pants-front">
+      <path d="M 50 14 L 170 14 L 177 50 L 184 200 L 202 446 L 127 446 L 114 190 L 110 164 L 106 190 L 93 446 L 18 446 L 36 200 L 43 50 Z"/>
+    </clipPath>
+    <clipPath id="clip-c-pants-back">
+      <path d="M 50 14 L 170 14 L 177 50 L 184 200 L 202 446 L 127 446 L 114 194 L 110 172 L 106 194 L 93 446 L 18 446 L 36 200 L 43 50 Z"/>
+    </clipPath>
+  </defs>
+
+  <!-- Canvas -->
+  <rect width="1600" height="1040" fill="#F4F3EF"/>
+  <rect width="1600" height="1040" fill="url(#gallery-grid)" opacity="0.5"/>
+
+  <!-- Top Header -->
+  <rect x="0" y="0" width="1600" height="74" fill="#F4F3EF"/>
+  <line x1="40" y1="74" x2="1560" y2="74" stroke="#D8D5CD" stroke-width="1"/>
+  <text x="44" y="33" font-family="'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="20" font-weight="600" letter-spacing="1.4" fill="#16181B">VORMO — 炭 · CARBO-01 方案 C：宽枪驳领短截呢大衣廓形</text>
+  <text x="44" y="56" font-family="'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12.5" fill="#5D5B55">男士呢大衣基因短截重构 · 520g 双面羊绒呢宽枪驳领短大衣 × 渐变坑条翻折高领针织 × 侧调扣无腰带长微喇西裤</text>
+
+  <g transform="translate(1248, 22)">
+    <rect x="0" y="0" width="98" height="28" rx="14" fill="#1C1F24"/>
+    <circle cx="15" cy="14" r="5" fill="#2F343D" stroke="#737C8E" stroke-width="0.8"/>
+    <text x="27" y="18" font-family="'Microsoft YaHei', sans-serif" font-size="11.5" fill="#F2F2EF">羊绒炭</text>
+
+    <rect x="108" y="0" width="98" height="28" rx="14" fill="#33373E"/>
+    <circle cx="123" cy="14" r="5" fill="#4B515C" stroke="#858E9E" stroke-width="0.8"/>
+    <text x="135" y="18" font-family="'Microsoft YaHei', sans-serif" font-size="11.5" fill="#F2F2EF">深铅灰</text>
+
+    <rect x="216" y="0" width="96" height="28" rx="14" fill="#141619"/>
+    <circle cx="231" cy="14" r="5" fill="#262A31" stroke="#68707E" stroke-width="0.8"/>
+    <text x="243" y="18" font-family="'Microsoft YaHei', sans-serif" font-size="11.5" fill="#F2F2EF">重磅黑</text>
+  </g>
+
+  <!-- ==================== MAIN 3-PIECE TECHNICAL FLATS PANEL ==================== -->
+  <rect x="40" y="90" width="1520" height="564" fill="#FAF9F6" stroke="#DFDDD5" stroke-width="1"/>
+  <line x1="560" y1="90" x2="560" y2="654" stroke="#E5E3DC" stroke-width="1"/>
+  <line x1="1040" y1="90" x2="1040" y2="654" stroke="#E5E3DC" stroke-width="1"/>
+
+  <!-- ========== PANEL 1: CARBO-01A 外套 ========== -->
+  <g transform="translate(40, 90)">
+    <text x="20" y="28" font-family="'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="14" font-weight="600" fill="#16181B">CARBO-01A 外套 · 宽枪驳领极短截羊绒短大衣</text>
+    <text x="20" y="47" font-family="'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="11.5" fill="#68655E">9.5 cm 建筑宽枪驳领 · 领底风纪扣可立领 · 刀背缝隐形斜插袋 · 无腰带</text>
+    <line x1="16" y1="58" x2="504" y2="58" stroke="#EAE8E1" stroke-width="1"/>
+
+    <!-- Front Flat -->
+    <g transform="translate(22, 86)">
+      <text x="120" y="0" text-anchor="middle" font-family="'Microsoft YaHei', sans-serif" font-size="12" font-weight="600" fill="#2A2C30">正面 FRONT</text>
+      <g transform="translate(0, 26)">
+        <path d="M 87 26 Q 120 18 153 26 L 120 116 Z" fill="#111317" stroke="#4D5461" stroke-width="0.9"/>
+        <path d="M 87 26 L 18 41 L 6 276 L 34 278 L 51 130 L 55 172 L 185 172 L 189 130 L 206 278 L 234 276 L 222 41 L 153 26 L 120 116 Z" fill="url(#wool-c-jacket-grad)" stroke="#687180" stroke-width="1.2" stroke-linejoin="round"/>
+        <g clip-path="url(#clip-c-jacket-front)">
+          <rect x="0" y="20" width="240" height="262" fill="url(#wool-cashmere)" opacity="0.85"/>
+          <path d="M 19 42 L 87 27 M 221 42 L 153 27" stroke="#929CAE" stroke-width="1.45"/>
+          <path d="M 53 39 C 49 78, 49 106, 51 130" fill="none" stroke="#575E6C" stroke-width="0.95"/>
+          <path d="M 187 39 C 191 78, 191 106, 189 130" fill="none" stroke="#575E6C" stroke-width="0.95"/>
+          <!-- Wide 9.5cm Peak Lapels -->
+          <path d="M 87 26 L 120 128 L 62 90 L 74 78 L 58 60 Z" fill="#2D323A" stroke="#8992A3" stroke-width="1.15" stroke-linejoin="round"/>
+          <path d="M 153 26 L 120 128 L 178 90 L 166 78 L 182 60 Z" fill="#2D323A" stroke="#8992A3" stroke-width="1.15" stroke-linejoin="round"/>
+          <!-- Double-Breasted Overlap Line + 2 Matte Buttons -->
+          <line x1="104" y1="122" x2="104" y2="172" stroke="#737C8E" stroke-width="1"/>
+          <circle cx="96" cy="139" r="3" fill="#181B20" stroke="#858EA0" stroke-width="0.95"/>
+          <circle cx="144" cy="139" r="3" fill="#181B20" stroke="#858EA0" stroke-width="0.95"/>
+          <!-- Princess Panel Seam + Hidden Slash Pocket -->
+          <path d="M 68 98 L 72 172 M 172 98 L 168 172" fill="none" stroke="#5A6270" stroke-width="0.95"/>
+          <line x1="71" y1="130" x2="73" y2="158" stroke="#929CAE" stroke-width="1.3"/>
+          <line x1="169" y1="130" x2="167" y2="158" stroke="#929CAE" stroke-width="1.3"/>
+          <!-- Overcoat Topstitch Cuff Band (3cm) -->
+          <line x1="8" y1="248" x2="35" y2="250" stroke="#767F90" stroke-width="1"/>
+          <line x1="205" y1="250" x2="232" y2="248" stroke="#767F90" stroke-width="1"/>
+          <line x1="55" y1="165" x2="185" y2="165" stroke="#5A6270" stroke-width="0.8" stroke-dasharray="3 2.5"/>
+        </g>
+        <text x="120" y="302" text-anchor="middle" font-family="'Microsoft YaHei', sans-serif" font-size="10.5" fill="#68655E">大衣级宽枪驳领 · 短截无腰带纯平下摆</text>
+      </g>
+    </g>
+
+    <!-- Back Flat -->
+    <g transform="translate(264, 86)">
+      <text x="120" y="0" text-anchor="middle" font-family="'Microsoft YaHei', sans-serif" font-size="12" font-weight="600" fill="#2A2C30">背面 BACK</text>
+      <g transform="translate(0, 26)">
+        <path d="M 87 24 L 18 41 L 6 276 L 34 278 L 51 130 L 55 172 L 185 172 L 189 130 L 206 278 L 234 276 L 222 41 L 153 24 Q 120 30 87 24 Z" fill="url(#wool-c-jacket-grad)" stroke="#687180" stroke-width="1.2" stroke-linejoin="round"/>
+        <g clip-path="url(#clip-c-jacket-back)">
+          <rect x="0" y="20" width="240" height="262" fill="url(#wool-cashmere)" opacity="0.85"/>
+          <path d="M 19 42 L 87 25 M 221 42 L 153 25" stroke="#929CAE" stroke-width="1.45"/>
+          <!-- Back Stand Collar Under-Tab -->
+          <path d="M 87 24 Q 120 32 153 24" fill="none" stroke="#858EA0" stroke-width="1.05"/>
+          <!-- Overcoat Center Seam + Curved Princess Seams -->
+          <line x1="120" y1="28" x2="120" y2="172" stroke="#6E7788" stroke-width="1"/>
+          <path d="M 55 54 C 71 96, 73 136, 71 172" fill="none" stroke="#626A78" stroke-width="1"/>
+          <path d="M 185 54 C 169 96, 167 136, 169 172" fill="none" stroke="#626A78" stroke-width="1"/>
+          <!-- Two-Piece Sleeve Seams + Wide Cuff Tab -->
+          <path d="M 38 44 C 31 112, 24 192, 18 277" fill="none" stroke="#4D5461" stroke-width="0.85"/>
+          <path d="M 202 44 C 209 112, 216 192, 222 277" fill="none" stroke="#4D5461" stroke-width="0.85"/>
+          <line x1="8" y1="248" x2="35" y2="250" stroke="#767F90" stroke-width="1"/>
+          <line x1="205" y1="250" x2="232" y2="248" stroke="#767F90" stroke-width="1"/>
+        </g>
+        <text x="120" y="302" text-anchor="middle" font-family="'Microsoft YaHei', sans-serif" font-size="10.5" fill="#68655E">双刀背弧线立体塑型 · 3 cm 宽明线袖口</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- ========== PANEL 2: CARBO-01B 内搭 ========== -->
+  <g transform="translate(560, 90)">
+    <text x="20" y="28" font-family="'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="14" font-weight="600" fill="#16181B">CARBO-01B 内搭 · 翻折高领渐变坑条针织</text>
+    <text x="20" y="47" font-family="'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="11.5" fill="#68655E">8.0 cm 双层翻折高领撑起宽驳领 V 区 · 胸宽坑条渐变腰细罗纹</text>
+    <line x1="16" y1="58" x2="464" y2="58" stroke="#EAE8E1" stroke-width="1"/>
+
+    <!-- Front Flat -->
+    <g transform="translate(18, 86)">
+      <text x="112" y="0" text-anchor="middle" font-family="'Microsoft YaHei', sans-serif" font-size="12" font-weight="600" fill="#2A2C30">正面 FRONT</text>
+      <g transform="translate(0, 26)">
+        <!-- 8.0cm Folded Turtleneck -->
+        <path d="M 86 4 Q 112 -2 138 4 L 138 46 Q 112 53 86 46 Z" fill="url(#knit-c-top-grad)" stroke="#6E7686" stroke-width="1.1"/>
+        <path d="M 86 24 Q 112 19 138 24" fill="none" stroke="#858EA0" stroke-width="1"/>
+        <!-- Body + Sleeves -->
+        <path d="M 88 46 L 44 62 L 22 288 L 44 291 L 60 142 L 66 320 Q 112 325 158 320 L 164 142 L 180 291 L 202 288 L 180 62 L 136 46 Q 112 56 88 46 Z" fill="url(#knit-c-top-grad)" stroke="#6E7686" stroke-width="1.1" stroke-linejoin="round"/>
+        <g clip-path="url(#clip-c-top-front)">
+          <!-- Upper Chest & Sleeves: Wide Rib -->
+          <rect x="16" y="40" width="192" height="162" fill="url(#knit-wide-rib)" opacity="0.7"/>
+          <!-- Lower Waist: Fine Dense Rib -->
+          <rect x="16" y="202" width="192" height="130" fill="url(#knit-fine-rib)" opacity="0.75"/>
+          <line x1="60" y1="202" x2="164" y2="202" stroke="#7A8394" stroke-width="0.8" stroke-dasharray="2.5 2"/>
+          <path d="M 45 62 C 53 92, 57 118, 60 142" fill="none" stroke="#7A8394" stroke-width="0.9"/>
+          <path d="M 179 62 C 171 92, 167 118, 164 142" fill="none" stroke="#7A8394" stroke-width="0.9"/>
+        </g>
+        <path d="M 86 4 Q 112 -2 138 4 L 138 46 Q 112 53 86 46 Z" fill="url(#knit-wide-rib)" opacity="0.45"/>
+        <text x="112" y="352" text-anchor="middle" font-family="'Microsoft YaHei', sans-serif" font-size="10.5" fill="#68655E">8.0 cm 翻折领 · 上宽下细坑条过渡</text>
+      </g>
+    </g>
+
+    <!-- Back Flat -->
+    <g transform="translate(244, 86)">
+      <text x="112" y="0" text-anchor="middle" font-family="'Microsoft YaHei', sans-serif" font-size="12" font-weight="600" fill="#2A2C30">背面 BACK</text>
+      <g transform="translate(0, 26)">
+        <path d="M 86 4 Q 112 0 138 4 L 138 44 Q 112 48 86 44 Z" fill="url(#knit-c-top-grad)" stroke="#6E7686" stroke-width="1.1"/>
+        <path d="M 86 22 Q 112 18 138 22" fill="none" stroke="#858EA0" stroke-width="1"/>
+        <path d="M 88 44 L 44 62 L 22 288 L 44 291 L 60 142 L 66 320 Q 112 326 158 320 L 164 142 L 180 291 L 202 288 L 180 62 L 136 44 Q 112 50 88 44 Z" fill="url(#knit-c-top-grad)" stroke="#6E7686" stroke-width="1.1" stroke-linejoin="round"/>
+        <g clip-path="url(#clip-c-top-back)">
+          <rect x="16" y="40" width="192" height="162" fill="url(#knit-wide-rib)" opacity="0.7"/>
+          <rect x="16" y="202" width="192" height="130" fill="url(#knit-fine-rib)" opacity="0.75"/>
+          <line x1="60" y1="202" x2="164" y2="202" stroke="#7A8394" stroke-width="0.8" stroke-dasharray="2.5 2"/>
+        </g>
+        <text x="112" y="352" text-anchor="middle" font-family="'Microsoft YaHei', sans-serif" font-size="10.5" fill="#68655E">深铅灰重磅针织 · 腰部无缝收紧</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- ========== PANEL 3: CARBO-01C 裤子 ========== -->
+  <g transform="translate(1040, 90)">
+    <text x="20" y="28" font-family="'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="14" font-weight="600" fill="#16181B">CARBO-01C 裤子 · 侧调无袢双褶垂坠长微喇</text>
+    <text x="20" y="47" font-family="'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="11.5" fill="#68655E">4.8 cm 无袢腰头 + 隐藏金属侧调扣 · 建筑深双褶 · 流畅舒展长微喇</text>
+    <line x1="16" y1="58" x2="504" y2="58" stroke="#EAE8E1" stroke-width="1"/>
+
+    <!-- Front Flat -->
+    <g transform="translate(30, 82)">
+      <text x="110" y="0" text-anchor="middle" font-family="'Microsoft YaHei', sans-serif" font-size="12" font-weight="600" fill="#2A2C30">正面 FRONT</text>
+      <g transform="translate(0, 14)">
+        <path d="M 50 14 L 170 14 L 177 50 L 184 200 L 202 446 L 127 446 L 114 190 L 110 164 L 106 190 L 93 446 L 18 446 L 36 200 L 43 50 Z" fill="url(#wool-c-pants-grad)" stroke="#5E6675" stroke-width="1.2" stroke-linejoin="round"/>
+        <g clip-path="url(#clip-c-pants-front)">
+          <rect x="14" y="10" width="192" height="440" fill="url(#wool-cashmere)" opacity="0.72"/>
+          <!-- 4.8cm Clean Waistband with Side Adjuster Tabs -->
+          <rect x="42" y="14" width="136" height="32" fill="#111316" stroke="#6E7788" stroke-width="1"/>
+          <!-- Side Adjuster Buckles -->
+          <rect x="44" y="25" width="13" height="10" rx="1.5" fill="#282C34" stroke="#8C95A6" stroke-width="0.95"/>
+          <rect x="163" y="25" width="13" height="10" rx="1.5" fill="#282C34" stroke="#8C95A6" stroke-width="0.95"/>
+          <!-- J-Stitch Fly -->
+          <path d="M 110 46 L 110 144 Q 110 156 121 157" fill="none" stroke="#626A78" stroke-width="1"/>
+          <!-- Deep Double Pleats -->
+          <path d="M 73 46 L 67 162 M 88 46 L 85 134" fill="none" stroke="#858EA0" stroke-width="1.2"/>
+          <path d="M 147 46 L 153 162 M 132 46 L 135 134" fill="none" stroke="#858EA0" stroke-width="1.2"/>
+          <!-- Crease Lines to Generous Flare -->
+          <path d="M 67 162 L 54 444 M 153 162 L 166 444" fill="none" stroke="#6B7485" stroke-width="1"/>
+          <path d="M 48 58 L 58 116 M 172 58 L 162 116" fill="none" stroke="#6B7485" stroke-width="0.95"/>
+        </g>
+        <text x="110" y="468" text-anchor="middle" font-family="'Microsoft YaHei', sans-serif" font-size="10.5" fill="#68655E">隐藏侧调扣定腰 · 舒展长微喇</text>
+      </g>
+    </g>
+
+    <!-- Back Flat -->
+    <g transform="translate(270, 82)">
+      <text x="110" y="0" text-anchor="middle" font-family="'Microsoft YaHei', sans-serif" font-size="12" font-weight="600" fill="#2A2C30">背面 BACK</text>
+      <g transform="translate(0, 14)">
+        <path d="M 50 14 L 170 14 L 177 50 L 184 200 L 202 446 L 127 446 L 114 194 L 110 172 L 106 194 L 93 446 L 18 446 L 36 200 L 43 50 Z" fill="url(#wool-c-pants-grad)" stroke="#5E6675" stroke-width="1.2" stroke-linejoin="round"/>
+        <g clip-path="url(#clip-c-pants-back)">
+          <rect x="14" y="10" width="192" height="440" fill="url(#wool-cashmere)" opacity="0.72"/>
+          <rect x="42" y="14" width="136" height="32" fill="#111316" stroke="#6E7788" stroke-width="1"/>
+          <rect x="44" y="25" width="13" height="10" rx="1.5" fill="#282C34" stroke="#8C95A6" stroke-width="0.95"/>
+          <rect x="163" y="25" width="13" height="10" rx="1.5" fill="#282C34" stroke="#8C95A6" stroke-width="0.95"/>
+          <line x1="110" y1="14" x2="110" y2="172" stroke="#626A78" stroke-width="1"/>
+          <path d="M 75 46 L 79 92 M 145 46 L 141 92" fill="none" stroke="#6E7788" stroke-width="1"/>
+          <rect x="61" y="94" width="34" height="4" fill="#101215" stroke="#7A8394" stroke-width="0.9"/>
+          <rect x="125" y="94" width="34" height="4" fill="#101215" stroke="#7A8394" stroke-width="0.9"/>
+          <path d="M 70 172 L 56 444 M 150 172 L 164 444" fill="none" stroke="#5A6270" stroke-width="0.9"/>
+        </g>
+        <text x="110" y="468" text-anchor="middle" font-family="'Microsoft YaHei', sans-serif" font-size="10.5" fill="#68655E">后片侧调衔接 · 双一字隐形袋</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- ==================== BOTTOM 3 ENLARGED DETAIL CARDS ==================== -->
+  <!-- Detail 01 -->
+  <g transform="translate(40, 672)">
+    <rect x="0" y="0" width="490" height="332" fill="#FAF9F6" stroke="#DFDDD5" stroke-width="1"/>
+    <text x="20" y="28" font-family="'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13.5" font-weight="600" fill="#16181B">细节 01｜9.5 cm 建筑宽枪驳领 × 领底隐藏风纪扣双穿态</text>
+    <text x="20" y="48" font-family="'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="11.5" fill="#68655E">大衣级宽枪驳领撑出宏阔上身骨架，翻起领片扣上领底暗扣即可防风立领</text>
+
+    <g transform="translate(20, 72)">
+      <path d="M 56 12 L 12 28 L 6 220 L 228 220 L 222 28 L 178 12 L 117 124 Z" fill="url(#wool-c-jacket-grad)" stroke="#687180" stroke-width="1.2"/>
+      <path d="M 56 12 L 12 28 L 6 220 L 228 220 L 222 28 L 178 12 L 117 124 Z" fill="url(#wool-cashmere)" opacity="0.82"/>
+      <!-- Enlarged Peak Lapels -->
+      <path d="M 56 12 L 117 154 L 30 98 L 48 82 L 26 56 Z" fill="#2F343D" stroke="#929CAE" stroke-width="1.3" stroke-linejoin="round"/>
+      <path d="M 178 12 L 117 154 L 204 98 L 186 82 L 208 56 Z" fill="#2F343D" stroke="#929CAE" stroke-width="1.3" stroke-linejoin="round"/>
+      <!-- Concealed Throat Tab Under Left Collar -->
+      <path d="M 172 18 L 194 26 L 188 46 L 166 36 Z" fill="#21252C" stroke="#858EA0" stroke-width="0.95" stroke-dasharray="2.5 1.8"/>
+      <!-- Double-Breasted Buttons & Overlap -->
+      <line x1="98" y1="146" x2="98" y2="220" stroke="#7A8394" stroke-width="1.1"/>
+      <circle cx="84" cy="174" r="5.5" fill="#181B20" stroke="#8C95A6" stroke-width="1.1"/>
+      <circle cx="150" cy="174" r="5.5" fill="#181B20" stroke="#8C95A6" stroke-width="1.1"/>
+      <!-- Hidden Slash Pockets on Both Princess Seams -->
+      <line x1="48" y1="158" x2="52" y2="202" stroke="#9AA3B5" stroke-width="1.5"/>
+      <line x1="186" y1="158" x2="182" y2="202" stroke="#9AA3B5" stroke-width="1.5"/>
+
+      <g font-family="'Microsoft YaHei', sans-serif" font-size="11.5" fill="#3F3D38">
+        <line x1="192" y1="34" x2="254" y2="34" stroke="#8E8A80" stroke-width="0.9"/>
+        <text x="260" y="38">领底隐藏风纪扣（可扣合防风）</text>
+
+        <line x1="198" y1="82" x2="254" y2="82" stroke="#8E8A80" stroke-width="0.9"/>
+        <text x="260" y="86">9.5 cm 高驳位锋利宽枪驳领</text>
+
+        <line x1="156" y1="174" x2="254" y2="174" stroke="#8E8A80" stroke-width="0.9"/>
+        <text x="260" y="178">哑光羊角扣配隐形内暗扣门襟</text>
+
+        <line x1="184" y1="196" x2="254" y2="212" stroke="#8E8A80" stroke-width="0.9"/>
+        <text x="260" y="216">刀背缝隐形斜插口袋 · 无腰带</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- Detail 02 -->
+  <g transform="translate(555, 672)">
+    <rect x="0" y="0" width="490" height="332" fill="#FAF9F6" stroke="#DFDDD5" stroke-width="1"/>
+    <text x="20" y="28" font-family="'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13.5" font-weight="600" fill="#16181B">细节 02｜8 cm 翻折高领 × 胸至腰渐变坑条罗纹</text>
+    <text x="20" y="48" font-family="'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="11.5" fill="#68655E">厚实翻折高领饱满填充宽枪驳领深 V，胸背宽坑条向下自然收细贴腰</text>
+
+    <g transform="translate(24, 72)">
+      <!-- 8cm Double-Fold Collar -->
+      <path d="M 76 6 Q 118 0 160 6 L 160 68 L 76 68 Z" fill="url(#knit-c-top-grad)" stroke="#767F90" stroke-width="1.15"/>
+      <path d="M 76 6 Q 118 0 160 6 L 160 40 Q 118 35 76 40 Z" fill="url(#knit-wide-rib)" opacity="0.58"/>
+      <path d="M 76 40 Q 118 46 160 40" fill="none" stroke="#929CAE" stroke-width="1.1"/>
+      <!-- Chest Wide Rib -> Waist Fine Rib -->
+      <path d="M 20 88 L 76 68 L 160 68 L 216 88 L 222 220 L 14 220 Z" fill="url(#knit-c-top-grad)" stroke="#6E7686" stroke-width="1.1"/>
+      <path d="M 20 88 L 76 68 L 160 68 L 216 88 L 219 156 L 17 156 Z" fill="url(#knit-wide-rib)" opacity="0.7"/>
+      <rect x="17" y="156" width="202" height="64" fill="url(#knit-fine-rib)" opacity="0.75"/>
+      <line x1="17" y1="156" x2="219" y2="156" stroke="#858EA0" stroke-width="0.9" stroke-dasharray="3 2"/>
+
+      <g font-family="'Microsoft YaHei', sans-serif" font-size="11.5" fill="#3F3D38">
+        <line x1="160" y1="24" x2="250" y2="24" stroke="#8E8A80" stroke-width="0.9"/>
+        <text x="256" y="28">8.0 cm 双层厚实翻折高领</text>
+
+        <line x1="204" y1="118" x2="250" y2="118" stroke="#8E8A80" stroke-width="0.9"/>
+        <text x="256" y="122">胸背 5×3 建筑感宽坑条肌理</text>
+
+        <line x1="219" y1="156" x2="250" y2="156" stroke="#8E8A80" stroke-width="0.9"/>
+        <text x="256" y="160">无缝渐变收针过渡带</text>
+
+        <line x1="220" y1="192" x2="250" y2="192" stroke="#8E8A80" stroke-width="0.9"/>
+        <text x="256" y="196">腰腹 2×2 细罗纹贴身零鼓胀</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- Detail 03 -->
+  <g transform="translate(1070, 672)">
+    <rect x="0" y="0" width="490" height="332" fill="#FAF9F6" stroke="#DFDDD5" stroke-width="1"/>
+    <text x="20" y="28" font-family="'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13.5" font-weight="600" fill="#16181B">细节 03｜无皮带隐藏侧调腰扣 × 重磅垂坠双褶结构</text>
+    <text x="20" y="48" font-family="'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="11.5" fill="#68655E">无需腰带即可在 ±3 cm 范围内精调腰围，正面保持完整极简封腰视觉</text>
+
+    <g transform="translate(22, 72)">
+      <!-- Enlarged Side Waistband Adjuster + Pleat View -->
+      <path d="M 16 14 L 214 14 L 222 60 L 228 224 L 8 224 L 14 60 Z" fill="url(#wool-c-pants-grad)" stroke="#626A78" stroke-width="1.2"/>
+      <path d="M 16 14 L 214 14 L 222 60 L 228 224 L 8 224 L 14 60 Z" fill="url(#wool-cashmere)" opacity="0.72"/>
+      <!-- Clean Beltless Waistband -->
+      <rect x="14" y="14" width="208" height="46" fill="#111316" stroke="#7A8394" stroke-width="1.15"/>
+      <!-- Side Metal D-Ring / Slide Adjusters -->
+      <path d="M 14 31 L 50 31 L 50 43 L 14 43 Z" fill="#1F2329" stroke="#929CAE" stroke-width="1.1"/>
+      <rect x="44" y="29" width="12" height="16" rx="2" fill="#2E333C" stroke="#A6AFBF" stroke-width="1.1"/>
+      <path d="M 222 31 L 186 31 L 186 43 L 222 43 Z" fill="#1F2329" stroke="#929CAE" stroke-width="1.1"/>
+      <rect x="180" y="29" width="12" height="16" rx="2" fill="#2E333C" stroke="#A6AFBF" stroke-width="1.1"/>
+      <!-- Front Double Pleats -->
+      <path d="M 76 60 L 70 222 M 94 60 L 90 184" fill="none" stroke="#929CAE" stroke-width="1.35"/>
+      <path d="M 160 60 L 166 222 M 142 60 L 146 184" fill="none" stroke="#929CAE" stroke-width="1.35"/>
+
+      <g font-family="'Microsoft YaHei', sans-serif" font-size="11.5" fill="#3F3D38">
+        <line x1="192" y1="36" x2="252" y2="36" stroke="#8E8A80" stroke-width="0.9"/>
+        <text x="258" y="40">哑光枪灰隐藏侧调扣（±3cm）</text>
+
+        <line x1="118" y1="36" x2="252" y2="72" stroke="#8E8A80" stroke-width="0.9"/>
+        <text x="258" y="76">前腰净面无袢（无需腰带）</text>
+
+        <line x1="162" y1="126" x2="252" y2="126" stroke="#8E8A80" stroke-width="0.9"/>
+        <text x="258" y="130">建筑感深双褶稳固立裆余量</text>
+
+        <line x1="166" y1="192" x2="252" y2="192" stroke="#8E8A80" stroke-width="0.9"/>
+        <text x="258" y="196">520g 同源垂感顺毛呢微喇</text>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,399 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 840" width="1440" height="840">
+  <defs>
+    <!-- Deep Espresso 245g Matte Micro-Suede Fleece Shading -->
+    <linearGradient id="espresso-body" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2C2420"/>
+      <stop offset="52%" stop-color="#211B18"/>
+      <stop offset="100%" stop-color="#171311"/>
+    </linearGradient>
+    <linearGradient id="espresso-sleeve" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1A1513"/>
+      <stop offset="48%" stop-color="#28201D"/>
+      <stop offset="100%" stop-color="#181311"/>
+    </linearGradient>
+    <linearGradient id="espresso-collar" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2E2621"/>
+      <stop offset="100%" stop-color="#1B1613"/>
+    </linearGradient>
+    <linearGradient id="espresso-fleece-in" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#322924"/>
+      <stop offset="100%" stop-color="#251E1B"/>
+    </linearGradient>
+
+    <!-- Chalk Ash 245g Matte Micro-Suede Fleece Shading -->
+    <linearGradient id="chalk-body" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#EFECE6"/>
+      <stop offset="52%" stop-color="#E4E1D9"/>
+      <stop offset="100%" stop-color="#D4D0C7"/>
+    </linearGradient>
+    <linearGradient id="chalk-sleeve" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#D7D3CA"/>
+      <stop offset="50%" stop-color="#ECE9E2"/>
+      <stop offset="100%" stop-color="#D5D1C8"/>
+    </linearGradient>
+    <linearGradient id="chalk-collar" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#F2EFEA"/>
+      <stop offset="100%" stop-color="#DAD6CD"/>
+    </linearGradient>
+
+    <!-- 175g Breathable Micro-Grid Patterns (Woven Square/Diamond Grid) -->
+    <pattern id="espresso-grid" width="6" height="6" patternUnits="userSpaceOnUse">
+      <rect width="6" height="6" fill="#1A1513"/>
+      <path d="M 6 0 L 0 0 0 6" fill="none" stroke="#352C27" stroke-width="0.65"/>
+      <circle cx="3" cy="3" r="0.45" fill="#2F2723"/>
+    </pattern>
+    <pattern id="chalk-grid" width="6" height="6" patternUnits="userSpaceOnUse">
+      <rect width="6" height="6" fill="#DAD6CD"/>
+      <path d="M 6 0 L 0 0 0 6" fill="none" stroke="#BFBBAE" stroke-width="0.65"/>
+      <circle cx="3" cy="3" r="0.45" fill="#C7C3B7"/>
+    </pattern>
+
+    <!-- Inner Brushed Short-Pile Fleece Texture -->
+    <pattern id="inner-fleece-stipple" width="12" height="10" patternUnits="userSpaceOnUse">
+      <rect width="12" height="10" fill="#2B231F"/>
+      <path d="M 2 3 L 4 2 M 7 6 L 9 5 M 4 8 L 6 8 M 10 2 L 11 3" stroke="#3D322C" stroke-width="0.7" stroke-linecap="round"/>
+    </pattern>
+
+    <!-- Matte Circular Micro-Dot Silicone Anti-Slip Grip Pattern -->
+    <pattern id="espresso-microdot" width="7" height="7" patternUnits="userSpaceOnUse">
+      <circle cx="3.5" cy="3.5" r="1.15" fill="#493F39"/>
+    </pattern>
+    <pattern id="chalk-microdot" width="7" height="7" patternUnits="userSpaceOnUse">
+      <circle cx="3.5" cy="3.5" r="1.15" fill="#B5B1A6"/>
+    </pattern>
+
+    <!-- Subtle Matte Surface Grain -->
+    <pattern id="gallery-grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#E7E5DF" stroke-width="0.6"/>
+    </pattern>
+
+    <!-- Exact Garment Silhouette Clip Paths (Prevents Any Internal Panel Protrusion) -->
+    <clipPath id="clip-front-body">
+      <path d="M 125 55 Q 104 62 82 74 C 66 112, 50 194, 34 302 L 55 307 C 68 224, 80 172, 97 136 C 101 184, 105 224, 104 256 C 103 286, 100 312, 99 334 Q 160 340 221 334 C 220 312, 217 286, 216 256 C 215 224, 219 184, 223 136 C 240 172, 252 224, 265 307 L 286 302 C 270 194, 254 112, 238 74 Q 216 62 195 55 Q 160 64 125 55 Z"/>
+    </clipPath>
+    <clipPath id="clip-back-body">
+      <path d="M 125 53 Q 104 60 82 74 C 66 112, 50 194, 34 302 L 55 307 C 68 224, 80 172, 97 136 C 101 184, 105 224, 104 256 C 103 286, 100 312, 99 334 Q 160 353 221 334 C 220 312, 217 286, 216 256 C 215 224, 219 184, 223 136 C 240 172, 252 224, 265 307 L 286 302 C 270 194, 254 112, 238 74 Q 216 60 195 53 Q 160 59 125 53 Z"/>
+    </clipPath>
+  </defs>
+
+  <!-- Museum Gallery Warm-Stone Canvas -->
+  <rect width="1440" height="840" fill="#F4F3EF"/>
+  <rect width="1440" height="840" fill="url(#gallery-grid)" opacity="0.45"/>
+
+  <!-- Top Header Strip -->
+  <rect x="0" y="0" width="1440" height="74" fill="#F4F3EF"/>
+  <line x1="40" y1="74" x2="1400" y2="74" stroke="#D8D5CD" stroke-width="1"/>
+  <text x="44" y="34" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="20" font-weight="600" letter-spacing="1.5" fill="#171614">VORMO — 山 · FJELL-04 岩层 STRATO</text>
+  <text x="44" y="57" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12.5" letter-spacing="0.4" fill="#5D5B55">微厚弹力暖绒徒步紧身内搭 · 矢量结构款式图（245g 超细锦纶雾面微麂绒 × 175g 同色微格拼接 × 下摆微点阵防滑锁温）</text>
+  <g transform="translate(1152, 22)">
+    <rect x="0" y="0" width="112" height="28" rx="14" fill="#211B18"/>
+    <circle cx="15" cy="14" r="5" fill="#3B312B" stroke="#6B5D54" stroke-width="0.8"/>
+    <text x="27" y="18" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="12" fill="#EEEDE6">极深岩棕</text>
+    <rect x="124" y="0" width="112" height="28" rx="14" fill="#E4E1D9" stroke="#B8B4AA" stroke-width="1"/>
+    <circle cx="139" cy="14" r="5" fill="#EFECE6" stroke="#9B978C" stroke-width="0.8"/>
+    <text x="151" y="18" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="12" fill="#1E1D1B">岩灰白</text>
+  </g>
+
+  <!-- Panel Dividers for 4 Main Garment Flats -->
+  <rect x="40" y="92" width="1360" height="424" fill="#FAF9F6" stroke="#DFDDD5" stroke-width="1"/>
+  <line x1="380" y1="92" x2="380" y2="516" stroke="#E5E3DC" stroke-width="1"/>
+  <line x1="720" y1="92" x2="720" y2="516" stroke="#E5E3DC" stroke-width="1"/>
+  <line x1="1060" y1="92" x2="1060" y2="516" stroke="#E5E3DC" stroke-width="1"/>
+
+  <!-- ==================== 1. DEEP ESPRESSO · FRONT ==================== -->
+  <g transform="translate(50, 108)">
+    <text x="160" y="16" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="12.5" font-weight="500" fill="#231D1A">极深岩棕 Deep Espresso · 正面 FRONT</text>
+    <g transform="translate(0, 26)">
+      <!-- Drop-tail back hem peeking underneath -->
+      <path d="M 99 334 Q 160 353 221 334 Q 160 340 99 334 Z" fill="#130F0D" stroke="#0F0C0A" stroke-width="0.9"/>
+      <!-- Back collar rim inside neck -->
+      <path d="M 132 28 Q 160 21 188 28 L 194 54 Q 160 47 126 54 Z" fill="#14100E" stroke="#0F0C0A" stroke-width="0.9"/>
+      <!-- Main body + sleeves outer silhouette -->
+      <path d="M 125 55 Q 104 62 82 74 C 66 112, 50 194, 34 302 L 55 307 C 68 224, 80 172, 97 136 C 101 184, 105 224, 104 256 C 103 286, 100 312, 99 334 Q 160 340 221 334 C 220 312, 217 286, 216 256 C 215 224, 219 184, 223 136 C 240 172, 252 224, 265 307 L 286 302 C 270 194, 254 112, 238 74 Q 216 62 195 55 Q 160 64 125 55 Z" fill="url(#espresso-body)"/>
+      <g clip-path="url(#clip-front-body)">
+        <!-- 175g Side Torso + Internal Underarm Gusset Breathable Micro-Grid -->
+        <path d="M 97 136 C 101 184, 105 224, 104 256 C 103 286, 100 312, 99 334 L 116 336 C 117 308, 119 278, 118 248 C 116 206, 112 168, 108 138 Z" fill="url(#espresso-grid)" stroke="#3D332E" stroke-width="0.75"/>
+        <path d="M 223 136 C 219 184, 215 224, 216 256 C 217 286, 220 312, 221 334 L 204 336 C 203 308, 201 278, 202 248 C 204 206, 208 168, 212 138 Z" fill="url(#espresso-grid)" stroke="#3D332E" stroke-width="0.75"/>
+        <path d="M 97 136 C 91 149, 86 161, 82 174 L 74 168 C 79 152, 85 138, 92 126 L 108 138 Z" fill="url(#espresso-grid)" stroke="#3D332E" stroke-width="0.7"/>
+        <path d="M 223 136 C 229 149, 234 161, 238 174 L 246 168 C 241 152, 235 138, 228 126 L 212 138 Z" fill="url(#espresso-grid)" stroke="#3D332E" stroke-width="0.7"/>
+        <!-- Seamless Top Raglan Lines -->
+        <path d="M 127 56 C 115 86, 105 112, 97 136" fill="none" stroke="#3D332E" stroke-width="0.85"/>
+        <path d="M 193 56 C 205 86, 215 112, 223 136" fill="none" stroke="#3D332E" stroke-width="0.85"/>
+        <path d="M 129 57 C 117 87, 107 113, 99 136" fill="none" stroke="#4D403A" stroke-width="0.55" stroke-dasharray="2.5 2"/>
+        <path d="M 191 57 C 203 87, 213 113, 221 136" fill="none" stroke="#4D403A" stroke-width="0.55" stroke-dasharray="2.5 2"/>
+        <!-- Elbow Articulation Darts -->
+        <path d="M 55 198 Q 66 205 63 214" fill="none" stroke="#3D332E" stroke-width="0.7"/>
+        <path d="M 265 198 Q 254 205 257 214" fill="none" stroke="#3D332E" stroke-width="0.7"/>
+        <!-- Bonded Thin Cuff + Hidden Thumbhole -->
+        <path d="M 36 288 L 57 293" fill="none" stroke="#3D332E" stroke-width="0.75"/>
+        <path d="M 284 288 L 263 293" fill="none" stroke="#3D332E" stroke-width="0.75"/>
+        <path d="M 51 290 L 49 302" fill="none" stroke="#0C0908" stroke-width="1.9" stroke-linecap="round"/>
+        <path d="M 269 290 L 271 302" fill="none" stroke="#0C0908" stroke-width="1.9" stroke-linecap="round"/>
+        <!-- 4cm Bonded Thinned Hem Transition -->
+        <path d="M 100 310 Q 160 316 220 310" fill="none" stroke="#3D332E" stroke-width="0.75"/>
+      </g>
+      <path d="M 125 55 Q 104 62 82 74 C 66 112, 50 194, 34 302 L 55 307 C 68 224, 80 172, 97 136 C 101 184, 105 224, 104 256 C 103 286, 100 312, 99 334 Q 160 340 221 334 C 220 312, 217 286, 216 256 C 215 224, 219 184, 223 136 C 240 172, 252 224, 265 307 L 286 302 C 270 194, 254 112, 238 74 Q 216 62 195 55 Q 160 64 125 55 Z" fill="none" stroke="#0F0C0A" stroke-width="1.2"/>
+      <!-- Front Double-Layer Standing Mock Neck -->
+      <path d="M 132 28 Q 160 35 188 28 L 195 55 Q 160 64 125 55 Z" fill="url(#espresso-collar)" stroke="#0F0C0A" stroke-width="1.1"/>
+      <path d="M 132 30 Q 160 37 188 30" fill="none" stroke="#3F3530" stroke-width="0.7"/>
+      <!-- Offset 1/4 Reverse-Coil Zipper (Left Clavicle) -->
+      <path d="M 176 31 C 181 62, 185 96, 188 134" fill="none" stroke="#110D0C" stroke-width="2.1" stroke-linecap="round"/>
+      <path d="M 176 31 C 181 62, 185 96, 188 134" fill="none" stroke="#473D38" stroke-width="0.7" stroke-dasharray="1.5 1.5"/>
+      <path d="M 170 33 C 175 63, 179 97, 182 134" fill="none" stroke="#3D332E" stroke-width="0.6" stroke-dasharray="2 2"/>
+      <line x1="184" y1="134" x2="192" y2="134" stroke="#4D433D" stroke-width="1.2"/>
+      <!-- Minimalist Matte Puller -->
+      <rect x="175.5" y="40" width="5" height="13" rx="1.5" fill="#5B544F" stroke="#120E0D" stroke-width="0.7" transform="rotate(-5 178 46)"/>
+      <!-- Subtle Callout Markers -->
+      <g font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="11" font-weight="600">
+        <line x1="183" y1="44" x2="232" y2="30" stroke="#7A766E" stroke-width="0.8"/>
+        <circle cx="242" cy="28" r="9.5" fill="#171614"/>
+        <text x="242" y="32" text-anchor="middle" fill="#F4F3EF">01</text>
+
+        <line x1="106" y1="88" x2="64" y2="62" stroke="#7A766E" stroke-width="0.8"/>
+        <circle cx="55" cy="57" r="9.5" fill="#171614"/>
+        <text x="55" y="61" text-anchor="middle" fill="#F4F3EF">02</text>
+
+        <line x1="104" y1="226" x2="72" y2="226" stroke="#7A766E" stroke-width="0.8"/>
+        <circle cx="62" cy="226" r="9.5" fill="#171614"/>
+        <text x="62" y="230" text-anchor="middle" fill="#F4F3EF">03</text>
+
+        <line x1="48" y1="296" x2="22" y2="296" stroke="#7A766E" stroke-width="0.8"/>
+        <circle cx="12" cy="296" r="9.5" fill="#171614"/>
+        <text x="12" y="300" text-anchor="middle" fill="#F4F3EF">04</text>
+
+        <line x1="160" y1="324" x2="246" y2="342" stroke="#7A766E" stroke-width="0.8"/>
+        <circle cx="256" cy="344" r="9.5" fill="#171614"/>
+        <text x="256" y="348" text-anchor="middle" fill="#F4F3EF">05</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- ==================== 2. DEEP ESPRESSO · BACK ==================== -->
+  <g transform="translate(390, 108)">
+    <text x="160" y="16" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="12.5" font-weight="500" fill="#231D1A">极深岩棕 Deep Espresso · 背面 BACK</text>
+    <g transform="translate(0, 26)">
+      <!-- Main back silhouette with drop-tail hem -->
+      <path d="M 125 53 Q 104 60 82 74 C 66 112, 50 194, 34 302 L 55 307 C 68 224, 80 172, 97 136 C 101 184, 105 224, 104 256 C 103 286, 100 312, 99 334 Q 160 353 221 334 C 220 312, 217 286, 216 256 C 215 224, 219 184, 223 136 C 240 172, 252 224, 265 307 L 286 302 C 270 194, 254 112, 238 74 Q 216 60 195 53 Q 160 59 125 53 Z" fill="url(#espresso-body)"/>
+      <g clip-path="url(#clip-back-body)">
+        <!-- 175g Side Panels -->
+        <path d="M 97 136 C 101 184, 105 224, 104 256 C 103 286, 100 312, 99 334 L 116 338 C 117 310, 119 278, 118 248 C 116 206, 112 168, 108 138 Z" fill="url(#espresso-grid)" stroke="#3D332E" stroke-width="0.75"/>
+        <path d="M 223 136 C 219 184, 215 224, 216 256 C 217 286, 220 312, 221 334 L 204 338 C 203 310, 201 278, 202 248 C 204 206, 208 168, 212 138 Z" fill="url(#espresso-grid)" stroke="#3D332E" stroke-width="0.75"/>
+        <!-- Center Spine Breathable Micro-Grid Vent Channel -->
+        <path d="M 146 57 L 174 57 C 172 136, 171 224, 173 316 L 147 316 C 149 224, 148 136, 146 57 Z" fill="url(#espresso-grid)" stroke="#3D332E" stroke-width="0.8"/>
+        <path d="M 148 59 C 150 136, 151 224, 149 314" fill="none" stroke="#4D403A" stroke-width="0.55" stroke-dasharray="2.5 2"/>
+        <path d="M 172 59 C 170 136, 169 224, 171 314" fill="none" stroke="#4D403A" stroke-width="0.55" stroke-dasharray="2.5 2"/>
+        <!-- Back Raglan Lines -->
+        <path d="M 129 54 C 117 86, 106 114, 97 136" fill="none" stroke="#3D332E" stroke-width="0.85"/>
+        <path d="M 191 54 C 203 86, 214 114, 223 136" fill="none" stroke="#3D332E" stroke-width="0.85"/>
+        <!-- Elbow Darts + Bonded Cuffs -->
+        <path d="M 55 198 Q 66 205 63 214" fill="none" stroke="#3D332E" stroke-width="0.7"/>
+        <path d="M 265 198 Q 254 205 257 214" fill="none" stroke="#3D332E" stroke-width="0.7"/>
+        <path d="M 36 288 L 57 293" fill="none" stroke="#3D332E" stroke-width="0.75"/>
+        <path d="M 284 288 L 263 293" fill="none" stroke="#3D332E" stroke-width="0.75"/>
+        <!-- Bonded Thinned Drop-Tail Hem Line -->
+        <path d="M 100 312 Q 160 328 220 312" fill="none" stroke="#3D332E" stroke-width="0.75"/>
+      </g>
+      <path d="M 125 53 Q 104 60 82 74 C 66 112, 50 194, 34 302 L 55 307 C 68 224, 80 172, 97 136 C 101 184, 105 224, 104 256 C 103 286, 100 312, 99 334 Q 160 353 221 334 C 220 312, 217 286, 216 256 C 215 224, 219 184, 223 136 C 240 172, 252 224, 265 307 L 286 302 C 270 194, 254 112, 238 74 Q 216 60 195 53 Q 160 59 125 53 Z" fill="none" stroke="#0F0C0A" stroke-width="1.2"/>
+      <!-- Back Standing Collar + Tonal Locker Loop -->
+      <path d="M 132 26 Q 160 22 188 26 L 195 53 Q 160 59 125 53 Z" fill="url(#espresso-collar)" stroke="#0F0C0A" stroke-width="1.1"/>
+      <rect x="156" y="58" width="8" height="13" rx="2" fill="#2A221E" stroke="#3D332E" stroke-width="0.75"/>
+      <!-- Callout 03 & 06 -->
+      <g font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="11" font-weight="600">
+        <line x1="173" y1="165" x2="236" y2="154" stroke="#7A766E" stroke-width="0.8"/>
+        <circle cx="246" cy="152" r="9.5" fill="#171614"/>
+        <text x="246" y="156" text-anchor="middle" fill="#F4F3EF">03</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- ==================== 3. CHALK ASH · FRONT ==================== -->
+  <g transform="translate(730, 108)">
+    <text x="160" y="16" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="12.5" font-weight="500" fill="#3B3A36">岩灰白 Chalk Ash · 正面 FRONT</text>
+    <g transform="translate(0, 26)">
+      <!-- Drop-tail back hem peeking underneath -->
+      <path d="M 99 334 Q 160 353 221 334 Q 160 340 99 334 Z" fill="#C9C5BC" stroke="#8E8A80" stroke-width="0.9"/>
+      <!-- Back collar rim inside neck -->
+      <path d="M 132 28 Q 160 21 188 28 L 194 54 Q 160 47 126 54 Z" fill="#CCC8BF" stroke="#8E8A80" stroke-width="0.9"/>
+      <!-- Main body + sleeves outer silhouette -->
+      <path d="M 125 55 Q 104 62 82 74 C 66 112, 50 194, 34 302 L 55 307 C 68 224, 80 172, 97 136 C 101 184, 105 224, 104 256 C 103 286, 100 312, 99 334 Q 160 340 221 334 C 220 312, 217 286, 216 256 C 215 224, 219 184, 223 136 C 240 172, 252 224, 265 307 L 286 302 C 270 194, 254 112, 238 74 Q 216 62 195 55 Q 160 64 125 55 Z" fill="url(#chalk-body)"/>
+      <g clip-path="url(#clip-front-body)">
+        <!-- 175g Side Torso + Internal Underarm Gusset Breathable Micro-Grid -->
+        <path d="M 97 136 C 101 184, 105 224, 104 256 C 103 286, 100 312, 99 334 L 116 336 C 117 308, 119 278, 118 248 C 116 206, 112 168, 108 138 Z" fill="url(#chalk-grid)" stroke="#B3AFA4" stroke-width="0.75"/>
+        <path d="M 223 136 C 219 184, 215 224, 216 256 C 217 286, 220 312, 221 334 L 204 336 C 203 308, 201 278, 202 248 C 204 206, 208 168, 212 138 Z" fill="url(#chalk-grid)" stroke="#B3AFA4" stroke-width="0.75"/>
+        <path d="M 97 136 C 91 149, 86 161, 82 174 L 74 168 C 79 152, 85 138, 92 126 L 108 138 Z" fill="url(#chalk-grid)" stroke="#B3AFA4" stroke-width="0.7"/>
+        <path d="M 223 136 C 229 149, 234 161, 238 174 L 246 168 C 241 152, 235 138, 228 126 L 212 138 Z" fill="url(#chalk-grid)" stroke="#B3AFA4" stroke-width="0.7"/>
+        <!-- Seamless Top Raglan Lines -->
+        <path d="M 127 56 C 115 86, 105 112, 97 136" fill="none" stroke="#B3AFA4" stroke-width="0.85"/>
+        <path d="M 193 56 C 205 86, 215 112, 223 136" fill="none" stroke="#B3AFA4" stroke-width="0.85"/>
+        <path d="M 129 57 C 117 87, 107 113, 99 136" fill="none" stroke="#9F9B90" stroke-width="0.55" stroke-dasharray="2.5 2"/>
+        <path d="M 191 57 C 203 87, 213 113, 221 136" fill="none" stroke="#9F9B90" stroke-width="0.55" stroke-dasharray="2.5 2"/>
+        <!-- Elbow Articulation Darts -->
+        <path d="M 55 198 Q 66 205 63 214" fill="none" stroke="#B3AFA4" stroke-width="0.75"/>
+        <path d="M 265 198 Q 254 205 257 214" fill="none" stroke="#B3AFA4" stroke-width="0.75"/>
+        <!-- Bonded Thin Cuff + Hidden Thumbhole -->
+        <path d="M 36 288 L 57 293" fill="none" stroke="#B3AFA4" stroke-width="0.8"/>
+        <path d="M 284 288 L 263 293" fill="none" stroke="#B3AFA4" stroke-width="0.8"/>
+        <path d="M 51 290 L 49 302" fill="none" stroke="#78746B" stroke-width="1.9" stroke-linecap="round"/>
+        <path d="M 269 290 L 271 302" fill="none" stroke="#78746B" stroke-width="1.9" stroke-linecap="round"/>
+        <!-- 4cm Bonded Thinned Hem Transition -->
+        <path d="M 100 310 Q 160 316 220 310" fill="none" stroke="#B3AFA4" stroke-width="0.8"/>
+      </g>
+      <path d="M 125 55 Q 104 62 82 74 C 66 112, 50 194, 34 302 L 55 307 C 68 224, 80 172, 97 136 C 101 184, 105 224, 104 256 C 103 286, 100 312, 99 334 Q 160 340 221 334 C 220 312, 217 286, 216 256 C 215 224, 219 184, 223 136 C 240 172, 252 224, 265 307 L 286 302 C 270 194, 254 112, 238 74 Q 216 62 195 55 Q 160 64 125 55 Z" fill="none" stroke="#8E8A80" stroke-width="1.2"/>
+      <!-- Front Double-Layer Standing Mock Neck -->
+      <path d="M 132 28 Q 160 35 188 28 L 195 55 Q 160 64 125 55 Z" fill="url(#chalk-collar)" stroke="#8E8A80" stroke-width="1.1"/>
+      <path d="M 132 30 Q 160 37 188 30" fill="none" stroke="#BDB9AE" stroke-width="0.75"/>
+      <!-- Offset 1/4 Reverse-Coil Zipper -->
+      <path d="M 176 31 C 181 62, 185 96, 188 134" fill="none" stroke="#9F9B91" stroke-width="2.1" stroke-linecap="round"/>
+      <path d="M 176 31 C 181 62, 185 96, 188 134" fill="none" stroke="#CECAC0" stroke-width="0.7" stroke-dasharray="1.5 1.5"/>
+      <path d="M 170 33 C 175 63, 179 97, 182 134" fill="none" stroke="#B3AFA4" stroke-width="0.6" stroke-dasharray="2 2"/>
+      <line x1="184" y1="134" x2="192" y2="134" stroke="#8E8A80" stroke-width="1.2"/>
+      <!-- Minimalist Matte Titanium Puller -->
+      <rect x="175.5" y="40" width="5" height="13" rx="1.5" fill="#8D8980" stroke="#6E6A61" stroke-width="0.7" transform="rotate(-5 178 46)"/>
+    </g>
+  </g>
+
+  <!-- ==================== 4. CHALK ASH · BACK ==================== -->
+  <g transform="translate(1070, 108)">
+    <text x="160" y="16" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="12.5" font-weight="500" fill="#3B3A36">岩灰白 Chalk Ash · 背面 BACK</text>
+    <g transform="translate(0, 26)">
+      <!-- Main back silhouette with drop-tail hem -->
+      <path d="M 125 53 Q 104 60 82 74 C 66 112, 50 194, 34 302 L 55 307 C 68 224, 80 172, 97 136 C 101 184, 105 224, 104 256 C 103 286, 100 312, 99 334 Q 160 353 221 334 C 220 312, 217 286, 216 256 C 215 224, 219 184, 223 136 C 240 172, 252 224, 265 307 L 286 302 C 270 194, 254 112, 238 74 Q 216 60 195 53 Q 160 59 125 53 Z" fill="url(#chalk-body)"/>
+      <g clip-path="url(#clip-back-body)">
+        <!-- 175g Side Panels -->
+        <path d="M 97 136 C 101 184, 105 224, 104 256 C 103 286, 100 312, 99 334 L 116 338 C 117 310, 119 278, 118 248 C 116 206, 112 168, 108 138 Z" fill="url(#chalk-grid)" stroke="#B3AFA4" stroke-width="0.75"/>
+        <path d="M 223 136 C 219 184, 215 224, 216 256 C 217 286, 220 312, 221 334 L 204 338 C 203 310, 201 278, 202 248 C 204 206, 208 168, 212 138 Z" fill="url(#chalk-grid)" stroke="#B3AFA4" stroke-width="0.75"/>
+        <!-- Center Spine Breathable Micro-Grid Vent Channel -->
+        <path d="M 146 57 L 174 57 C 172 136, 171 224, 173 316 L 147 316 C 149 224, 148 136, 146 57 Z" fill="url(#chalk-grid)" stroke="#B3AFA4" stroke-width="0.8"/>
+        <path d="M 148 59 C 150 136, 151 224, 149 314" fill="none" stroke="#9F9B90" stroke-width="0.55" stroke-dasharray="2.5 2"/>
+        <path d="M 172 59 C 170 136, 169 224, 171 314" fill="none" stroke="#9F9B90" stroke-width="0.55" stroke-dasharray="2.5 2"/>
+        <!-- Back Raglan Lines -->
+        <path d="M 129 54 C 117 86, 106 114, 97 136" fill="none" stroke="#B3AFA4" stroke-width="0.85"/>
+        <path d="M 191 54 C 203 86, 214 114, 223 136" fill="none" stroke="#B3AFA4" stroke-width="0.85"/>
+        <!-- Elbow Darts + Bonded Cuffs -->
+        <path d="M 55 198 Q 66 205 63 214" fill="none" stroke="#B3AFA4" stroke-width="0.75"/>
+        <path d="M 265 198 Q 254 205 257 214" fill="none" stroke="#B3AFA4" stroke-width="0.75"/>
+        <path d="M 36 288 L 57 293" fill="none" stroke="#B3AFA4" stroke-width="0.8"/>
+        <path d="M 284 288 L 263 293" fill="none" stroke="#B3AFA4" stroke-width="0.8"/>
+        <!-- Bonded Thinned Drop-Tail Hem Line -->
+        <path d="M 100 312 Q 160 328 220 312" fill="none" stroke="#B3AFA4" stroke-width="0.8"/>
+      </g>
+      <path d="M 125 53 Q 104 60 82 74 C 66 112, 50 194, 34 302 L 55 307 C 68 224, 80 172, 97 136 C 101 184, 105 224, 104 256 C 103 286, 100 312, 99 334 Q 160 353 221 334 C 220 312, 217 286, 216 256 C 215 224, 219 184, 223 136 C 240 172, 252 224, 265 307 L 286 302 C 270 194, 254 112, 238 74 Q 216 60 195 53 Q 160 59 125 53 Z" fill="none" stroke="#8E8A80" stroke-width="1.2"/>
+      <!-- Back Standing Collar + Tonal Locker Loop -->
+      <path d="M 132 26 Q 160 22 188 26 L 195 53 Q 160 59 125 53 Z" fill="url(#chalk-collar)" stroke="#8E8A80" stroke-width="1.1"/>
+      <rect x="156" y="58" width="8" height="13" rx="2" fill="#D4D0C7" stroke="#A19D92" stroke-width="0.75"/>
+    </g>
+  </g>
+
+  <!-- ==================== BOTTOM 3 ENLARGED DETAIL CARDS ==================== -->
+  <!-- Detail Card 1: Offset 1/4 Zip Standing Collar -->
+  <g transform="translate(40, 536)">
+    <rect x="0" y="0" width="436" height="270" fill="#FAF9F6" stroke="#DFDDD5" stroke-width="1"/>
+    <text x="20" y="28" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="13" font-weight="600" fill="#171614">细节 01｜偏置隐形拉链 × 双层挺立微高领</text>
+    <text x="20" y="47" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="11.5" fill="#68655E">左锁骨偏置防外衣拉链在下巴打架 · 5 cm 双层定型领口不卷边</text>
+
+    <g transform="translate(18, 64)">
+      <!-- Enlarged Shoulder/Collar Bust -->
+      <path d="M 78 24 Q 124 14 170 24 L 180 68 Q 124 58 68 68 Z" fill="#14100E" stroke="#0F0C0A" stroke-width="1"/>
+      <path d="M 65 68 Q 34 78 8 98 L 12 184 L 236 184 L 240 98 Q 214 78 183 68 Q 124 82 65 68 Z" fill="url(#espresso-body)" stroke="#0F0C0A" stroke-width="1.2"/>
+      <!-- Raglan Seams -->
+      <path d="M 69 70 C 51 110, 38 148, 28 184" fill="none" stroke="#4D403A" stroke-width="1"/>
+      <path d="M 179 70 C 197 110, 210 148, 220 184" fill="none" stroke="#4D403A" stroke-width="1"/>
+      <!-- Double Layer Collar -->
+      <path d="M 78 24 Q 124 36 170 24 L 183 68 Q 124 83 65 68 Z" fill="url(#espresso-collar)" stroke="#0F0C0A" stroke-width="1.2"/>
+      <path d="M 78 28 Q 124 40 170 28" fill="none" stroke="#4D403A" stroke-width="0.9"/>
+      <!-- Inner Fleece Placket Chin Guard -->
+      <path d="M 148 27 C 154 62, 160 108, 164 156 L 150 156 C 146 108, 141 62, 136 29 Z" fill="#2A221E" opacity="0.7" stroke="#453A34" stroke-width="0.7" stroke-dasharray="2.5 2"/>
+      <!-- Matte Reverse-Coil Zip Track -->
+      <path d="M 149 27 C 156 64, 162 110, 166 156" fill="none" stroke="#0F0B0A" stroke-width="3.2" stroke-linecap="round"/>
+      <path d="M 149 27 C 156 64, 162 110, 166 156" fill="none" stroke="#534943" stroke-width="0.9" stroke-dasharray="1.8 1.8"/>
+      <line x1="160" y1="156" x2="172" y2="156" stroke="#5C524B" stroke-width="1.6"/>
+      <!-- Matte Gunmetal Puller -->
+      <rect x="148" y="42" width="8" height="22" rx="2.5" fill="#635B55" stroke="#151110" stroke-width="0.9" transform="rotate(-6 152 53)"/>
+      <circle cx="152" cy="46" r="1.5" fill="#211B18"/>
+
+      <!-- Right Annotations -->
+      <g font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="11.5" fill="#3F3D38">
+        <line x1="158" y1="53" x2="256" y2="53" stroke="#8E8A80" stroke-width="0.85"/>
+        <text x="262" y="57">哑光金属拉头 + 反装拉链</text>
+
+        <line x1="142" y1="96" x2="256" y2="96" stroke="#8E8A80" stroke-width="0.85"/>
+        <text x="262" y="100">内侧微绒防夹防风挡片</text>
+
+        <line x1="205" y1="138" x2="256" y2="138" stroke="#8E8A80" stroke-width="0.85"/>
+        <text x="262" y="142">无肩顶接缝（背负不硌）</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- Detail Card 2: Inside-Out Hem Anti-Slip Lock System -->
+  <g transform="translate(502, 536)">
+    <rect x="0" y="0" width="436" height="270" fill="#FAF9F6" stroke="#DFDDD5" stroke-width="1"/>
+    <text x="20" y="28" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="13" font-weight="600" fill="#171614">细节 02｜下摆内翻：无痕薄边 × 哑光微点阵防滑条</text>
+    <text x="20" y="47" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="11.5" fill="#68655E">底边 4 cm 热压打薄防裤腰鼓包 · 内侧点阵硅胶牢牢锁裤不滑脱</text>
+
+    <g transform="translate(22, 68)">
+      <!-- Exterior Lower Torso -->
+      <path d="M 18 12 L 222 12 L 222 104 Q 120 112 18 104 Z" fill="url(#espresso-body)" stroke="#0F0C0A" stroke-width="1.1"/>
+      <!-- Turned-Up Inside Peel Showing Warm Brushed Fleece + Bonded Thin Zone + Micro-Dot Silicone -->
+      <path d="M 18 104 Q 120 112 222 104 L 226 172 Q 120 184 14 172 Z" fill="url(#inner-fleece-stipple)" stroke="#0F0C0A" stroke-width="1.1"/>
+      <!-- 4cm Bonded Thinned Hem Transition -->
+      <path d="M 16 130 Q 120 140 224 130" fill="none" stroke="#4D403A" stroke-width="0.9" stroke-dasharray="3 2"/>
+      <path d="M 15 131 Q 120 141 225 131 L 226 172 Q 120 184 14 172 Z" fill="#1E1815" opacity="0.55"/>
+      <!-- Matte Circular Micro-Dot Silicone Grip Strip (1.2cm above bottom edge) -->
+      <path d="M 17 148 Q 120 158 223 148 L 224 164 Q 120 174 16 164 Z" fill="url(#espresso-microdot)"/>
+      <path d="M 17 148 Q 120 158 223 148" fill="none" stroke="#4F443E" stroke-width="0.5"/>
+      <path d="M 16 164 Q 120 174 224 164" fill="none" stroke="#4F443E" stroke-width="0.5"/>
+
+      <!-- Annotations -->
+      <g font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="11.5" fill="#3F3D38">
+        <line x1="210" y1="48" x2="246" y2="48" stroke="#8E8A80" stroke-width="0.85"/>
+        <text x="252" y="52">外层 245g 雾面微麂绒</text>
+
+        <line x1="215" y1="118" x2="246" y2="118" stroke="#8E8A80" stroke-width="0.85"/>
+        <text x="252" y="122">内里绵密短暖绒贴肤层</text>
+
+        <line x1="218" y1="142" x2="246" y2="142" stroke="#8E8A80" stroke-width="0.85"/>
+        <text x="252" y="146">4cm 无痕热压打薄边</text>
+
+        <line x1="216" y1="164" x2="246" y2="164" stroke="#8E8A80" stroke-width="0.85"/>
+        <text x="252" y="168">同色哑光微点阵硅胶条</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- Detail Card 3: Body-Mapping Micro-Grid & Hidden Thumbhole -->
+  <g transform="translate(964, 536)">
+    <rect x="0" y="0" width="436" height="270" fill="#FAF9F6" stroke="#DFDDD5" stroke-width="1"/>
+    <text x="20" y="28" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="13" font-weight="600" fill="#171614">细节 03｜同色微格透气分区 × 隐藏式拇指孔</text>
+    <text x="20" y="47" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="11.5" fill="#68655E">175g 细密微格导汗散热区 · 激光薄边袖口固定不缩袖</text>
+
+    <!-- Left Sub-illustration: Spine / Side Micro-Grid Flatlock Join -->
+    <g transform="translate(22, 68)">
+      <rect x="0" y="0" width="146" height="178" rx="4" fill="url(#chalk-body)" stroke="#8E8A80" stroke-width="1"/>
+      <path d="M 52 0 L 146 0 L 146 178 L 62 178 C 56 120, 54 60, 52 0 Z" fill="url(#chalk-grid)" stroke="#9B978C" stroke-width="0.9"/>
+      <!-- Four-needle Flatlock Seam Visualization -->
+      <path d="M 55 0 C 57 60, 59 120, 65 178" fill="none" stroke="#8C887D" stroke-width="0.7" stroke-dasharray="3 2"/>
+      <path d="M 49 0 C 51 60, 53 120, 59 178" fill="none" stroke="#8C887D" stroke-width="0.7" stroke-dasharray="3 2"/>
+      <text x="26" y="92" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="11" fill="#4A4842">245g</text>
+      <text x="26" y="108" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="11" fill="#4A4842">微麂绒</text>
+      <text x="102" y="92" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="11" fill="#4A4842">175g 同色</text>
+      <text x="102" y="108" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="11" fill="#4A4842">微格导汗区</text>
+    </g>
+
+    <!-- Right Sub-illustration: Bonded Cuff + Hidden Thumbhole -->
+    <g transform="translate(194, 68)">
+      <path d="M 28 8 L 130 8 L 116 146 L 42 146 Z" fill="url(#chalk-body)" stroke="#8E8A80" stroke-width="1"/>
+      <!-- Bonded cuff thin zone -->
+      <line x1="38" y1="104" x2="120" y2="104" stroke="#A19D92" stroke-width="0.9"/>
+      <path d="M 38 104 L 120 104 L 116 146 L 42 146 Z" fill="#DBD7CE" opacity="0.5"/>
+      <!-- Hidden thumbhole slit along inner side seam -->
+      <path d="M 108 98 C 110 112, 108 124, 106 134" fill="none" stroke="#5A574F" stroke-width="3.2" stroke-linecap="round"/>
+      <path d="M 108 98 C 110 112, 108 124, 106 134" fill="none" stroke="#B6B2A7" stroke-width="0.8" stroke-dasharray="1.5 1.5"/>
+      <line x1="112" y1="116" x2="138" y2="116" stroke="#8E8A80" stroke-width="0.85"/>
+      <text x="142" y="114" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="11" fill="#3F3D38">隐藏式</text>
+      <text x="142" y="129" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="11" fill="#3F3D38">平切拇指孔</text>
+      <text x="79" y="170" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="11" fill="#68655E">无痕热压薄袖口 · 叠穿不回缩</text>
+    </g>
+  </g>
+</svg>

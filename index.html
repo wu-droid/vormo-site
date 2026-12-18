@@ -562,7 +562,8 @@
     .look01-media-col { display: flex; flex-direction: column; }
     .look01-frame { position: relative; aspect-ratio: 2 / 3; width: 100%; background: var(--surface-panel); overflow: hidden; }
     .look01-photo, .look01-illustration-wrap { position: absolute; inset: 0; width: 100%; height: 100%; transition: transform .9s var(--ease); }
-    .look01-photo { object-fit: cover; }
+    .look01-photo { object-fit: contain; background: #F5F3EE; }
+    .look01-photo.is-custom-cover { object-fit: cover; }
     .look01-illustration-wrap { display: none; }
     .look01-frame:hover .look01-photo, .look01-frame:hover .look01-illustration-wrap { transform: scale(1.015); }
     .look01-frame.is-fallback .look01-photo { display: none; }
@@ -590,20 +591,25 @@
     .look01-piece-en { font-size: 11.5px; color: var(--ink-3); margin-top: 1px; }
     .look01-piece-arrow { font-size: 12px; color: var(--ink-2); white-space: nowrap; }
 
-    /* FJELL PASSO, CRESTA & OSSA Flagship Showcases */
-    #fjell-passo-container, #fjell-cresta-container, #ossa-flagship-container { margin-bottom: clamp(48px, 8vh, 88px); }
+    /* FJELL, CARBO, OSSA & ETCH Flagship Showcases */
+    #fjell-passo-container, #fjell-cresta-container, #fjell-sentiero-extra, #ossa-flagship-container, #etch-sanguis-container { margin-bottom: clamp(48px, 8vh, 88px); }
     .passo-showcase { display: flex; flex-direction: column; gap: clamp(20px, 3vw, 32px); }
     .passo-hero-frame { position: relative; aspect-ratio: 16 / 9; width: 100%; background: var(--surface-panel); overflow: hidden; cursor: zoom-in; }
     .passo-hero-photo, .passo-detail-photo { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .9s var(--ease); }
+    .passo-detail-photo.is-contain { object-fit: contain; background: #F5F3EE; }
+    .passo-detail-photo.is-contain-dark { object-fit: contain; background: #141517; }
     .passo-hero-frame:hover .passo-hero-photo, .passo-detail-frame:hover .passo-detail-photo,
-    .cresta-combo-frame:hover .passo-detail-photo, .ossa-duo-frame:hover .passo-detail-photo { transform: scale(1.015); }
+    .cresta-combo-frame:hover .passo-detail-photo, .ossa-duo-frame:hover .passo-detail-photo,
+    .blueprint-frame:hover .passo-detail-photo, .sanguis-coat-frame:hover .passo-detail-photo { transform: scale(1.015); }
     .passo-frame-bar { display: flex; justify-content: space-between; align-items: center; gap: 14px; flex-wrap: wrap; padding-top: 12px; font-size: 11px; letter-spacing: .14em; color: var(--ink-3); text-transform: uppercase; }
-    .passo-detail-grid { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: clamp(24px, 4vw, 56px); align-items: stretch; }
+    .passo-detail-grid, .sanguis-hero-grid { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: clamp(24px, 4vw, 56px); align-items: stretch; }
     .passo-detail-media { display: flex; flex-direction: column; }
     .passo-detail-frame { position: relative; aspect-ratio: 4 / 3; width: 100%; background: var(--surface-panel); overflow: hidden; cursor: zoom-in; flex-shrink: 0; }
+    .sanguis-coat-frame { position: relative; aspect-ratio: 3 / 4; width: 100%; background: var(--surface-panel); overflow: hidden; cursor: zoom-in; }
     .cresta-detail-frame { aspect-ratio: 16 / 9; }
     .cresta-combo-grid, .ossa-duo-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(18px, 2.6vw, 32px); }
     .cresta-combo-frame, .ossa-duo-frame { position: relative; aspect-ratio: 16 / 9; width: 100%; background: var(--surface-panel); overflow: hidden; cursor: zoom-in; }
+    .blueprint-frame { position: relative; aspect-ratio: 16 / 10; width: 100%; background: #F5F3EE; overflow: hidden; cursor: zoom-in; }
     .passo-info-col { background: var(--surface-panel); padding: clamp(24px, 3.6vw, 44px); display: flex; flex-direction: column; justify-content: space-between; gap: 28px; }
     .passo-row-head { display: flex; align-items: center; gap: 10px; }
     .passo-row-dot { width: 9px; height: 9px; border-radius: 50%; box-shadow: 0 0 0 1px var(--line-2); flex-shrink: 0; }
@@ -615,6 +621,7 @@
     .product-card-visual > svg { width: 52%; height: auto; max-height: 74%; transition: transform .75s var(--ease); }
     .product-card:hover .product-card-visual > svg { transform: scale(1.03); }
     .product-card-photo { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .75s var(--ease); }
+    .product-card-photo.is-contain { object-fit: contain; background: #F5F3EE; padding: 8px; }
     .product-card:hover .product-card-photo { transform: scale(1.03); }
     .product-card-body { background: var(--bg); padding: 14px 4px 4px; transition: background-color .65s var(--ease); }
     .product-card-top { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
@@ -890,7 +897,7 @@
       .adama-bar-tag { padding: 12px 0; font-size: 11px; }
       .collection-hero { max-width: 100%; }
       .collection-watermark { width: 68vw; }
-      .look01-module, .passo-detail-grid, .cresta-combo-grid, .ossa-duo-grid, .adama-panel, .designer-grid, .pillars-grid { grid-template-columns: 1fr; }
+      .look01-module, .passo-detail-grid, .sanguis-hero-grid, .cresta-combo-grid, .ossa-duo-grid, .adama-panel, .designer-grid, .pillars-grid { grid-template-columns: 1fr; }
       .look01-specs { grid-template-columns: 1fr; gap: 14px; }
       .designer-portrait-card { position: static; max-width: 320px; }
       .form-grid-2 { grid-template-columns: 1fr; }
@@ -1144,7 +1151,7 @@
           </button>
 
           <button class="gallery-col" type="button" data-line="fjell" data-go-line="fjell">
-            <div class="gallery-col-top"><span>03</span><span class="gallery-col-badge">PASSO · CRESTA</span></div>
+            <div class="gallery-col-top"><span>03</span><span class="gallery-col-badge">SENTIERO</span></div>
             <div class="gallery-col-middle"><span class="gallery-col-center-char" aria-hidden="true">山</span></div>
             <div class="gallery-col-bottom">
               <div class="gallery-col-title-row"><span class="gallery-col-cn">山</span><span class="gallery-col-en">FJELL</span></div>
@@ -1164,7 +1171,7 @@
           </button>
 
           <button class="gallery-col" type="button" data-line="etch" data-go-line="etch">
-            <div class="gallery-col-top"><span>05</span></div>
+            <div class="gallery-col-top"><span>05</span><span class="gallery-col-badge">SANGUIS</span></div>
             <div class="gallery-col-middle"><span class="gallery-col-center-char" aria-hidden="true">蚀</span></div>
             <div class="gallery-col-bottom">
               <div class="gallery-col-title-row"><span class="gallery-col-cn">蚀</span><span class="gallery-col-en">ETCH</span></div>
@@ -1243,7 +1250,7 @@
           <p id="collection-narrative" class="collection-narrative"></p>
         </div>
 
-        <!-- CARBO LOOK 01 Flagship Showcase (shown in CARBO ALL & MEN) -->
+        <!-- CARBO LOOK 01 Flagship Showcase (shown in CARBO) -->
         <div id="carbo-look01-container" style="display:none;">
           <div class="look01-module">
             <div class="look01-media-col">
@@ -1251,13 +1258,13 @@
                 <img
                   id="look01-img"
                   class="look01-photo"
-                  src="assets/IMG_4390.jpeg"
-                  alt="VORMO 炭 · CARBO LOOK 01 实拍造型：单翻领极短截垫肩深灰外套、炭灰高领针织打底衫与超高封腰双褶微喇黑西裤"
+                  src="assets/carbo/carbo01_plan_a.svg"
+                  alt="VORMO 炭 · CARBO-01 炭廓 MONOLITO 方案 A 单翻领极短截矢量款式设计图"
                 />
                 <div id="look01-illustration" class="look01-illustration-wrap" aria-label="炭 LOOK 01 矢量时装插画"></div>
               </div>
               <div class="look01-frame-bar">
-                <span id="look01-frame-tag" class="look01-frame-tag">LOOK 01 · CARBO</span>
+                <span id="look01-frame-tag" class="look01-frame-tag">CARBO-01 · 方案 A 矢量款式图</span>
                 <div class="look01-upload-controls">
                   <button id="look01-reset-btn" class="look01-reset-btn" type="button">恢复默认</button>
                   <button id="look01-upload-trigger" class="look01-upload-btn" type="button">替换/载入实拍图</button>
@@ -1268,7 +1275,7 @@
 
             <div class="look01-info-col">
               <div>
-                <p class="look01-eyebrow">Carbo Flagship Silhouette · Look 01</p>
+                <p class="look01-eyebrow">Carbo Flagship Silhouette · CARBO-01 炭廓</p>
                 <h3 class="look01-title">建筑短截肩线与高腰垂坠的平衡</h3>
                 <p class="look01-desc">围绕“抬升视觉腰线、舒展腿部比例”展开的三件式剪裁。极短截垫肩外套以干净的单翻领定调肩颈框架，内搭立体高领针织过渡层次，下装以宽封腰与前片双褶自然延展垂坠微喇裤脚。</p>
                 <div class="look01-specs">
@@ -1282,18 +1289,50 @@
                 <div class="look01-pieces-label">三件套结构拆解</div>
                 <div class="look01-pieces-list">
                   <button class="look01-piece-btn" type="button" data-open-sku="CARBO-01">
-                    <div><div class="look01-piece-sku">CARBO-01</div><div class="look01-piece-name">单翻领极短截垫肩外套</div><div class="look01-piece-en">Single-Lapel Ultra-Cropped Structured Jacket</div></div>
+                    <div><div class="look01-piece-sku">CARBO-01A</div><div class="look01-piece-name">单翻领极短截垫肩外套</div><div class="look01-piece-en">三套概念设计图 / A·B·C 款式方案</div></div>
                     <span class="look01-piece-arrow">查看详情 →</span>
                   </button>
                   <button class="look01-piece-btn" type="button" data-open-sku="CARBO-02">
-                    <div><div class="look01-piece-sku">CARBO-02</div><div class="look01-piece-name">立体高领针织打底衫</div><div class="look01-piece-en">Sculpted High-Neck Fine Knit</div></div>
+                    <div><div class="look01-piece-sku">CARBO-01B</div><div class="look01-piece-name">立体高领针织打底衫</div><div class="look01-piece-en">Sculpted High-Neck Fine Knit</div></div>
                     <span class="look01-piece-arrow">查看详情 →</span>
                   </button>
                   <button class="look01-piece-btn" type="button" data-open-sku="CARBO-03">
-                    <div><div class="look01-piece-sku">CARBO-03</div><div class="look01-piece-name">超高腰封腰双褶微喇西裤</div><div class="look01-piece-en">Ultra-High Waistband Double-Pleat Flared Trousers</div></div>
+                    <div><div class="look01-piece-sku">CARBO-01C</div><div class="look01-piece-name">超高腰封腰双褶微喇西裤</div><div class="look01-piece-en">Ultra-High Waistband Double-Pleat Flared Trousers</div></div>
                     <span class="look01-piece-arrow">查看详情 →</span>
                   </button>
                 </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="cresta-combo-grid" style="margin-top: clamp(24px, 3.5vw, 36px);">
+            <div>
+              <div class="blueprint-frame" role="button" tabindex="0" aria-label="点击放大查看 CARBO-01 炭廓三方案矢量设计总览" data-lightbox-frame>
+                <img
+                  class="passo-detail-photo is-contain"
+                  src="assets/carbo/carbo01_overview.svg"
+                  alt="VORMO 炭 · CARBO-01 炭廓 MONOLITO 方案 A / B / C 矢量总览设计图"
+                  data-lightbox-caption="CARBO-01 炭廓 · MONOLITO — 方案 A / B / C 三套版型结构矢量总览"
+                />
+              </div>
+              <div class="passo-frame-bar">
+                <span>CONCEPTS · CARBO-01 三方案矢量设计总览</span>
+                <span>点击放大预览</span>
+              </div>
+            </div>
+
+            <div>
+              <div class="blueprint-frame" style="background:#141517;" role="button" tabindex="0" aria-label="点击放大查看 CARBO 支线专属织唛领标" data-lightbox-frame>
+                <img
+                  class="passo-detail-photo is-contain-dark"
+                  src="assets/carbo/carbo_label.jpg"
+                  alt="VORMO CARBO 炭支线专属黑底织唛领标排版与尺寸标注"
+                  data-lightbox-caption="CARBO WOVEN LABEL · 炭支线专属无末暗纹织唛领标（CN 175/96A · EU 48）"
+                />
+              </div>
+              <div class="passo-frame-bar">
+                <span>WOVEN LABEL · 炭支线专属织唛领标</span>
+                <span>点击放大预览</span>
               </div>
             </div>
           </div>
@@ -1491,6 +1530,73 @@
           </div>
         </div>
 
+        <!-- FJELL SENTIERO Extended Garments & Blueprints (shown in 山 · FJELL) -->
+        <div id="fjell-sentiero-extra" style="display:none;">
+          <div class="passo-showcase">
+            <div class="cresta-combo-grid">
+              <div>
+                <div class="cresta-combo-frame" role="button" tabindex="0" aria-label="点击放大查看 岩脊工装裤后腰翻转反光示踪拉链袋结构" data-lightbox-frame>
+                  <img
+                    class="passo-detail-photo"
+                    src="assets/fjell/cresta/00_reflective_pocket.jpg"
+                    alt="VORMO 岩脊 CRESTA 后腰翻转反光示踪拉链袋结构细节"
+                    data-lightbox-caption="FJELL-01C 岩脊 · CRESTA — 后腰翻转反光示踪拉链袋专利结构示意图"
+                  />
+                </div>
+                <div class="passo-frame-bar">
+                  <span>FJELL-01C · 后腰翻转反光示踪拉链袋结构</span>
+                  <span>点击放大预览</span>
+                </div>
+              </div>
+
+              <div>
+                <div class="cresta-combo-frame" role="button" tabindex="0" aria-label="点击放大查看 FJELL-01B 岩层 STRATO 极深岩棕内搭正反双视图" data-lightbox-frame>
+                  <img
+                    class="passo-detail-photo"
+                    src="assets/fjell/strato/00_espresso_duo.jpg"
+                    alt="VORMO 岩层 STRATO 极深岩棕 245g 雾绒徒步紧身内搭正反面双视图"
+                    data-lightbox-caption="FJELL-01B 岩层 · STRATO — 极深岩棕 245g 雾绒徒步紧身内搭正反面实拍"
+                  />
+                </div>
+                <div class="passo-frame-bar">
+                  <span>FJELL-01B · 岩层 STRATO 极深岩棕正反双视图</span>
+                  <span>点击放大预览</span>
+                </div>
+              </div>
+
+              <div>
+                <div class="blueprint-frame" role="button" tabindex="0" aria-label="点击放大查看 FJELL-01A 岩垒 RIFUGIO 山野外套矢量款式图" data-lightbox-frame>
+                  <img
+                    class="passo-detail-photo is-contain"
+                    src="assets/fjell/rifugio/01_blueprint.svg"
+                    alt="VORMO 岩垒 RIFUGIO 山野多口袋徒步外套矢量结构款式图"
+                    data-lightbox-caption="FJELL-01A 岩垒 · RIFUGIO — 苔岩灰绿多口袋徒步外套矢量款式图"
+                  />
+                </div>
+                <div class="passo-frame-bar">
+                  <span>FJELL-01A · 岩垒 RIFUGIO 外套矢量款式图</span>
+                  <span>点击放大预览</span>
+                </div>
+              </div>
+
+              <div>
+                <div class="blueprint-frame" role="button" tabindex="0" aria-label="点击放大查看 FJELL-01B 岩层 STRATO 矢量结构款式图" data-lightbox-frame>
+                  <img
+                    class="passo-detail-photo is-contain"
+                    src="assets/fjell/strato/02_blueprint.svg"
+                    alt="VORMO 岩层 STRATO 徒步紧身内搭矢量结构款式图"
+                    data-lightbox-caption="FJELL-01B 岩层 · STRATO — 5cm 偏置半拉链紧身内搭矢量款式图"
+                  />
+                </div>
+                <div class="passo-frame-bar">
+                  <span>FJELL-01B · 岩层 STRATO 内搭矢量款式图</span>
+                  <span>点击放大预览</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
         <!-- OSSA Compression Two-Piece Flagship Showcase (shown in 骨 · OSSA ALL & MEN) -->
         <div id="ossa-flagship-container" style="display:none;">
           <div class="passo-showcase">
@@ -1558,6 +1664,126 @@
                     <span class="look01-piece-arrow">查看详情 →</span>
                   </button>
                 </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ETCH SANGUIS Flagship Avant-Garde Runway Set (shown in 蚀 · ETCH) -->
+        <div id="etch-sanguis-container" style="display:none;">
+          <div class="passo-showcase">
+            <div class="sanguis-hero-grid">
+              <div class="passo-detail-media">
+                <div class="sanguis-coat-frame" role="button" tabindex="0" aria-label="点击放大查看 ETCH-01A 血蚀高立领风衣实拍" data-lightbox-frame>
+                  <img
+                    class="passo-detail-photo"
+                    src="assets/etch/sanguis/coat_stand.jpg"
+                    alt="VORMO 蚀 · ETCH-01A 血蚀 SANGUIS 外黑内红不对称高立领长风衣"
+                    data-lightbox-caption="ETCH-01A 血蚀 · SANGUIS — 外黑内红不对称斜裁高立领风衣（立领形态）"
+                  />
+                </div>
+                <div class="passo-frame-bar">
+                  <span>ETCH-01A · 血蚀外黑内红高立领风衣实拍</span>
+                  <span>点击放大预览</span>
+                </div>
+              </div>
+
+              <div class="passo-info-col">
+                <div>
+                  <p class="look01-eyebrow">Etch Flagship Runway Set · ETCH-01 血蚀 · SANGUIS</p>
+                  <h3 class="look01-title">血蚀四件式先锋建筑套系</h3>
+                  <p class="look01-desc">围绕 9.5 头身修长比例与锐角斜裁构筑的吸血鬼先锋系列。曜石黑精纺外层内藏深血红（#6A121D）缎面衬里，结合不对称半斗篷内搭、脚口 3 暗扣折翼长裤与双面箱面小牛皮锋刃扣腰带，纯建筑走线无多余装饰。</p>
+                  <div class="look01-specs">
+                    <div><div class="look01-spec-label">廓形比例</div><div class="look01-spec-val">9.5 头身极瘦修长</div></div>
+                    <div><div class="look01-spec-label">核心用色</div><div class="look01-spec-val">曜石黑 × 深血红 #6A121D</div></div>
+                    <div><div class="look01-spec-label">剪裁工艺</div><div class="look01-spec-val">锐角斜裁 · 3D 暗扣折翼</div></div>
+                  </div>
+                </div>
+
+                <div>
+                  <div class="look01-pieces-label">套系四件拆解 · 点击查看单品实拍与细节</div>
+                  <div class="look01-pieces-list">
+                    <button class="look01-piece-btn" type="button" data-open-sku="ETCH-01" data-open-swatch="0">
+                      <div>
+                        <div class="look01-piece-sku">ETCH-01A · COAT</div>
+                        <div class="look01-piece-name">血蚀 · 外黑内红不对称高立领风衣</div>
+                        <div class="look01-piece-en">立领 / 翻领 / 背面 3 视角棚拍实拍</div>
+                      </div>
+                      <span class="look01-piece-arrow">查看实拍 →</span>
+                    </button>
+                    <button class="look01-piece-btn" type="button" data-open-sku="ETCH-02" data-open-swatch="0">
+                      <div>
+                        <div class="look01-piece-sku">ETCH-01B · TOP</div>
+                        <div class="look01-piece-name">血蚀 · 深血红不对称半斗篷莫代尔内搭</div>
+                        <div class="look01-piece-en">双层平摆内层 + 背部半斗篷斜裁尖角</div>
+                      </div>
+                      <span class="look01-piece-arrow">查看实拍 →</span>
+                    </button>
+                    <button class="look01-piece-btn" type="button" data-open-sku="ETCH-03" data-open-swatch="0">
+                      <div>
+                        <div class="look01-piece-sku">ETCH-01C · PANTS</div>
+                        <div class="look01-piece-name">血蚀 · 暗扣双模式斜裁露红长裤</div>
+                        <div class="look01-piece-en">脚口 3 暗扣 3D 折翼 / 高斜开叉露红衬</div>
+                      </div>
+                      <span class="look01-piece-arrow">查看实拍 →</span>
+                    </button>
+                    <button class="look01-piece-btn" type="button" data-open-sku="ETCH-04" data-open-swatch="0">
+                      <div>
+                        <div class="look01-piece-sku">ETCH-01D · BELT</div>
+                        <div class="look01-piece-name">血蚀 · 双面法国小牛皮锋刃扣腰带</div>
+                        <div class="look01-piece-en">哑光黑 Box 皮 × 深血红油蜡皮 · 180° 翻转扣桥</div>
+                      </div>
+                      <span class="look01-piece-arrow">查看实拍 →</span>
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="cresta-combo-grid">
+              <div>
+                <div class="cresta-combo-frame" role="button" tabindex="0" aria-label="点击放大查看 ETCH-01B 半斗篷内搭正反双视图" data-lightbox-frame>
+                  <img
+                    class="passo-detail-photo"
+                    src="assets/etch/sanguis/top_duo.jpg"
+                    alt="VORMO 蚀 · ETCH-01B 深血红不对称半斗篷双层内搭正面与背面全貌实拍"
+                    data-lightbox-caption="ETCH-01B 血蚀 · SANGUIS — 深血红半斗篷双层莫代尔内搭正面与背面实拍"
+                  />
+                </div>
+                <div class="passo-frame-bar">
+                  <span>ETCH-01B · 半斗篷内搭正反双视图</span>
+                  <span>点击放大预览</span>
+                </div>
+              </div>
+
+              <div>
+                <div class="cresta-combo-frame" role="button" tabindex="0" aria-label="点击放大查看 ETCH-01C 暗扣露红长裤正反及脚口特写" data-lightbox-frame>
+                  <img
+                    class="passo-detail-photo"
+                    src="assets/etch/sanguis/pants_sheet.jpg"
+                    alt="VORMO 蚀 · ETCH-01C 暗黑斜裁露红长裤正面、背面及脚口 3 暗扣特写"
+                    data-lightbox-caption="ETCH-01C 血蚀 · SANGUIS — 曜石黑垂坠羊毛斜裁长裤（脚口 3 暗扣折翼 / 露红开叉特写）"
+                  />
+                </div>
+                <div class="passo-frame-bar">
+                  <span>ETCH-01C · 暗扣折翼长裤全景与特写</span>
+                  <span>点击放大预览</span>
+                </div>
+              </div>
+            </div>
+
+            <div>
+              <div class="passo-hero-frame" role="button" tabindex="0" aria-label="点击放大查看 ETCH 支线血红织唛领标三材质实拍" data-lightbox-frame>
+                <img
+                  class="passo-hero-photo"
+                  src="assets/etch/sanguis/label_trio.jpg"
+                  alt="VORMO ETCH 血蚀支线深血红织唛领标三款纹理实拍"
+                  data-lightbox-caption="ETCH WOVEN LABEL · 血蚀支线深血红织唛领标（罗缎 / 暗纹提花 / 天鹅绒三材质）"
+                />
+              </div>
+              <div class="passo-frame-bar">
+                <span>WOVEN LABEL · 血蚀支线深血红三材质织唛领标</span>
+                <span>点击放大预览</span>
               </div>
             </div>
           </div>
@@ -1962,9 +2188,10 @@
           material: '防撕裂微弹机能斜纹 · 可拆金属挂环 · 裤脚双模式切换',
           photos: [
             { src: 'assets/fjell/cresta/black/01_front.jpg', label: '正面全貌' },
-            { src: 'assets/fjell/cresta/black/02_cinch_back.jpg', label: '右后 45° 束口' },
-            { src: 'assets/fjell/cresta/black/03_open_back.jpg', label: '背面放开直筒' },
+            { src: 'assets/fjell/cresta/black/02_cinch_back.jpg?v=2', label: '右后 45° 束口' },
+            { src: 'assets/fjell/cresta/black/03_open_back.jpg?v=2', label: '背面放开直筒' },
             { src: 'assets/fjell/cresta/00_detail.jpg', label: '核心结构细节' },
+            { src: 'assets/fjell/cresta/00_reflective_pocket.jpg', label: '后腰反光示踪袋' },
             { src: 'assets/fjell/cresta/00_combo_front.jpg', label: '双模式×岩步靴正面' },
             { src: 'assets/fjell/cresta/00_combo_back.jpg', label: '双模式×岩步靴背面' }
           ]
@@ -1975,8 +2202,8 @@
           material: '防泼水高密机能混纺 · 垂直拉链风琴侧袋 · 双模式裤脚',
           photos: [
             { src: 'assets/fjell/cresta/brown/01_front.jpg', label: '正面全貌' },
-            { src: 'assets/fjell/cresta/brown/02_cinch_back.jpg', label: '右后 45° 束口' },
-            { src: 'assets/fjell/cresta/brown/03_open_back.jpg', label: '背面放开直筒' },
+            { src: 'assets/fjell/cresta/brown/02_cinch_back.jpg?v=2', label: '右后 45° 束口' },
+            { src: 'assets/fjell/cresta/brown/03_open_back.jpg?v=2', label: '背面放开直筒' },
             { src: 'assets/fjell/cresta/00_family.jpg', label: '三色同版型全家福' }
           ]
         },
@@ -1986,9 +2213,65 @@
           material: '哑光防泼水粉笔白机能斜纹 · 立体膝部省道 · 绑带束口',
           photos: [
             { src: 'assets/fjell/cresta/white/01_front.jpg', label: '正面全貌' },
-            { src: 'assets/fjell/cresta/white/02_cinch_back.jpg', label: '右后 45° 束口' },
-            { src: 'assets/fjell/cresta/white/03_open_back.jpg', label: '背面放开直筒' },
+            { src: 'assets/fjell/cresta/white/02_cinch_back.jpg?v=2', label: '右后 45° 束口' },
+            { src: 'assets/fjell/cresta/white/03_open_back.jpg?v=2', label: '背面放开直筒' },
             { src: 'assets/fjell/cresta/00_family.jpg', label: '三色同版型全家福' }
+          ]
+        }
+      ];
+
+      const CARBO_MONOLITO_SWATCHES = [
+        {
+          name: '炭黑 · 方案 A',
+          hex: '#181A1E',
+          material: '420g 精纺哑光羊毛斜纹 · 铜氨丝里布 · 方案 A 单翻领极短截',
+          photos: [
+            { src: 'assets/carbo/carbo01_plan_a.svg', label: '方案 A 单翻领款式图', contain: true },
+            { src: 'assets/carbo/carbo01_overview.svg', label: '三方案对比总览', contain: true },
+            { src: 'assets/carbo/carbo_label.jpg', label: 'CARBO 织唛领标' },
+            { src: 'assets/carbo/carbo_label_blueprint.jpg', label: '领标尺寸蓝图' }
+          ]
+        },
+        {
+          name: '炭黑 · 方案 B',
+          hex: '#25282E',
+          material: '420g 精纺哑光羊毛斜纹 · 方案 B 立领斜门襟设计',
+          photos: [
+            { src: 'assets/carbo/carbo01_plan_b.svg', label: '方案 B 立领斜门襟', contain: true },
+            { src: 'assets/carbo/carbo01_overview.svg', label: '三方案对比总览', contain: true }
+          ]
+        },
+        {
+          name: '炭黑 · 方案 C',
+          hex: '#363A42',
+          material: '重磅精纺羊毛呢 · 方案 C 宽枪驳领短呢轮廓',
+          photos: [
+            { src: 'assets/carbo/carbo01_plan_c.svg', label: '方案 C 宽枪驳领短呢', contain: true },
+            { src: 'assets/carbo/carbo01_overview.svg', label: '三方案对比总览', contain: true }
+          ]
+        }
+      ];
+
+      const RIFUGIO_SWATCHES = [
+        {
+          name: '苔岩灰绿',
+          hex: '#4E5443',
+          material: '三层全哑光防风防泼水壳面 · 微棱镜反光示踪条',
+          photos: [
+            { src: 'assets/fjell/rifugio/01_blueprint.svg', label: '矢量结构款式图', contain: true }
+          ]
+        }
+      ];
+
+      const STRATO_SWATCHES = [
+        {
+          name: '极深岩棕',
+          hex: '#382F29',
+          material: '245g 外雾面微麂绒 / 内短暖绒 × 175g 微格透气弹力布',
+          photos: [
+            { src: 'assets/fjell/strato/01_espresso_front.jpg', label: '极深岩棕正面' },
+            { src: 'assets/fjell/strato/00_espresso_duo.jpg', label: '正反面双视图' },
+            { src: 'assets/fjell/strato/02_blueprint.svg', label: '矢量结构图', contain: true }
           ]
         }
       ];
@@ -2049,19 +2332,68 @@
         { name: '蚀岩灰', hex: '#6C5D60', base: '#716164', shadow: '#4B4042', highlight: '#928184', stroke: '#B5A5A8' }
       ];
 
+      const SANGUIS_COAT_SWATCHES = [
+        {
+          name: '曜石黑 × 深血红',
+          hex: '#141416',
+          material: '重磅精纺哑光黑羊毛 × 深血红 #6A121D 缎面内衬',
+          photos: [
+            { src: 'assets/etch/sanguis/coat_stand.jpg', label: '立领形态正面' },
+            { src: 'assets/etch/sanguis/coat_lapel.jpg', label: '翻领形态正面' },
+            { src: 'assets/etch/sanguis/coat_back.jpg', label: '背面开衩形态' },
+            { src: 'assets/etch/sanguis/label_trio.jpg', label: '血蚀领标三材质' }
+          ]
+        }
+      ];
+
+      const SANGUIS_TOP_SWATCHES = [
+        {
+          name: '深血红 · SANGUIS',
+          hex: '#6A121D',
+          material: '240g 兰精莫代尔 × 长绒棉高弹微压针织（不对称双层半斗篷）',
+          photos: [
+            { src: 'assets/etch/sanguis/top_front.jpg', label: '半斗篷正面全貌' },
+            { src: 'assets/etch/sanguis/top_duo.jpg', label: '正反双视图' }
+          ]
+        }
+      ];
+
+      const SANGUIS_PANTS_SWATCHES = [
+        {
+          name: '曜石黑 × 深血红内衬',
+          hex: '#141416',
+          material: '轻薄高垂精纺羊毛斜纹 · 右腿脚口 3 暗扣 3D 折翼 × 深血红缎面衬里',
+          photos: [
+            { src: 'assets/etch/sanguis/pants_front.jpg', label: '正面斜裁全貌' },
+            { src: 'assets/etch/sanguis/pants_sheet.jpg', label: '正背及脚口暗扣特写' }
+          ]
+        }
+      ];
+
+      const SANGUIS_BELT_SWATCHES = [
+        {
+          name: '双面黑 Box × 深血红',
+          hex: '#2B1317',
+          material: '法国哑光黑 Box 小牛皮 × 深血红油蜡小牛皮 · 拉丝黑枪灰锋刃针扣',
+          photos: [
+            { src: 'assets/etch/sanguis/belt_macro.jpg', label: '双面皮带精工实拍' }
+          ]
+        }
+      ];
+
       const PRODUCTS = [
         /* ----- CARBO (炭) ----- */
         {
           sku: 'CARBO-01',
           line: 'carbo',
           gender: 'men',
-          name: '单翻领极短截垫肩外套',
-          en: 'Single-Lapel Ultra-Cropped Structured Jacket',
+          name: 'CARBO-01 炭廓 · 单翻领极短截垫肩外套',
+          en: 'MONOLITO Single-Lapel Ultra-Cropped Jacket',
           archetype: 'cropped_jacket',
-          shortNote: '干净利落的单翻领建筑肩线，极短截衣长重塑上身视觉比例。',
-          desc: '作为 LOOK 01 核心外搭，以克制而锋利的建筑垫肩与不对称单翻领构建上身框架。极短截下摆自然收于腰节上方，与高腰西裤衔接出修长而从容的整体轮廓。',
-          fabric: '精纺羊毛混纺 · 轻量化结构垫肩',
-          swatches: CARBO_SWATCHES,
+          shortNote: '干净利落的单翻领建筑肩线，极短截衣长重塑上身视觉比例（含 A/B/C 三套概念图）。',
+          desc: '作为 CARBO-01「炭廓 · MONOLITO」核心外搭，以克制而锋利的建筑垫肩与不对称单翻领构建上身框架；同时同步探索立领斜门襟（方案 B）与宽枪驳领短呢（方案 C）。极短截下摆自然收于腰节上方，与高腰西裤衔接出修长轮廓。',
+          fabric: '420g 精纺哑光羊毛斜纹 · 轻量化结构垫肩 · 铜氨丝里布',
+          swatches: CARBO_MONOLITO_SWATCHES,
           defaultSwatch: 0
         },
         {
@@ -2166,27 +2498,27 @@
           sku: 'FJELL-03',
           line: 'fjell',
           gender: 'men',
-          name: '短截机能防风多功能外套',
-          en: 'Cropped Technical Alpine Jacket',
+          name: '岩垒 · RIFUGIO 山野多口袋徒步外套',
+          en: 'RIFUGIO Multi-Pocket Alpine Trekking Jacket',
           archetype: 'alpine_jacket',
-          shortNote: '防风防泼水功能结构与短截正式廓形融合，轻松跨越城市与山野。',
-          desc: '采用三层哑光防风科技面料与隐藏式立体口袋布局，将户外机能收束在干净的短截剪裁之内，苔藓黄绿细节点缀门襟与抽绳件。',
-          fabric: '三层防风防泼水哑光壳面 · 压胶接缝',
-          swatches: FJELL_SWATCHES,
+          shortNote: '防风防泼水功能结构与短截正式廓形融合，风琴胸袋配微棱镜反光示踪条。',
+          desc: '面向真实山径徒步设计的多口袋多功能外壳，采用三层哑光苔岩灰绿防泼水科技面料，腋下透气散热与立体袖肘剪裁保留背负活动余量，领口特别避开内搭偏置拉链避免重叠。',
+          fabric: '三层全哑光防风防泼水壳面 · 微棱镜反光示踪条',
+          swatches: RIFUGIO_SWATCHES,
           defaultSwatch: 0
         },
         {
           sku: 'FJELL-04',
           line: 'fjell',
           gender: 'men',
-          name: '速干高弹立体剪裁紧身内搭',
-          en: 'Technical Compression Base Layer',
+          name: '岩层 · STRATO 微厚雾绒徒步紧身内搭',
+          en: 'STRATO Brushed Compression Trekking Base',
           archetype: 'sculpt_long',
-          shortNote: '吸湿排汗四面弹力内搭，为多层户外叠穿提供顺滑保暖基底。',
-          desc: '轻盈贴合身形的运动人体工学拼片设计，具备出色透气排湿与弹性恢复表现，适配山野徒步与外套叠穿。',
-          fabric: '速干四面弹功能针织 · 平整四针六线工艺',
-          swatches: FJELL_SWATCHES,
-          defaultSwatch: 2
+          shortNote: '5cm 双层挺立微高领配左锁骨偏置 1/4 哑光拉链，防滑硅胶下摆稳固不灌风。',
+          desc: '主身采用 245 gsm 外雾面微麂绒 / 内短暖绒弹力针织，腋下与脊柱中轴拼接 175 gsm 微格透气弹力布；无肩顶插肩剪裁配合袖口平切拇指孔与微弧加长后摆，专为长距离背负背包打造。',
+          fabric: '245g 消光锦纶雾绒 × 175g 微格透气弹力拼接 · 硅胶防滑下摆',
+          swatches: STRATO_SWATCHES,
+          defaultSwatch: 0
         },
 
         /* ----- OSSA (骨) — Slate Grey / Bone White, sculpted athletic curves ----- */
@@ -2243,44 +2575,60 @@
           defaultSwatch: 0
         },
 
-        /* ----- ETCH (蚀) ----- */
+        /* ----- ETCH (蚀) — ETCH-01 血蚀 · SANGUIS Runway 4-Piece Set ----- */
         {
           sku: 'ETCH-01',
           line: 'etch',
           gender: 'men',
-          name: '不对称解构秀场建筑大衣',
-          en: 'Asymmetric Deconstructed Runway Coat',
+          name: '血蚀 · 外黑内红不对称高立领风衣',
+          en: 'ETCH-01A SANGUIS Asymmetric High-Collar Coat',
           archetype: 'runway_coat',
-          shortNote: '大幅斜裁包裹驳领与外露结构省道，呈现强烈的时装周秀场张力。',
-          desc: '打破传统对称大衣秩序，以单侧延伸的雕塑感驳领与错位下摆重构身体体量，在步履摆动间释放极具辨识度的先锋视觉语言。',
-          fabric: '重磅洗水羊毛呢 · 手工毛边解构拼缝',
-          swatches: ETCH_SWATCHES,
+          shortNote: '曜石黑重磅羊毛外层内藏深血红缎面衬里，领片可立可翻配锐角斜裁下摆。',
+          desc: '「血蚀 · SANGUIS」先锋套系核心大衣。9.5 头身修长剪裁配建筑方肩与外露袖笼斜线，前襟与不对称短下摆精准露出一侧长裤斜裁与深血红内衬层次，提供立领、翻领与后背高开衩三种形态张力。',
+          fabric: '重磅精纺哑光黑羊毛 × 深血红 #6A121D 缎面衬里',
+          swatches: SANGUIS_COAT_SWATCHES,
           defaultSwatch: 0
         },
         {
           sku: 'ETCH-02',
           line: 'etch',
           gender: 'men',
-          name: '斜裁蚀刻肌理短截夹克',
-          en: 'Bias-Cut Eroded-Texture Cropped Jacket',
+          name: '血蚀 · 深血红不对称半斗篷莫代尔内搭',
+          en: 'ETCH-01B SANGUIS Half-Cape Compression Top',
           archetype: 'cropped_jacket',
-          shortNote: '特殊水洗蚀刻肌理与对角斜门襟，极具实验性的先锋短截结构。',
-          desc: '通过特殊微蚀洗工艺赋予厚重斜纹面料岁月沉淀般的深邃纹理，斜向立体门襟与加宽肩部共同营造秀场级雕塑感。',
-          fabric: '实验水洗肌理重磅斜纹 · 斜裁立体结构',
-          swatches: ETCH_SWATCHES,
-          defaultSwatch: 1
+          shortNote: '底层全平摆紧身打底 + 后颈肩一体展翼半斗篷，斜裁锐角自然遮带露扣。',
+          desc: '严格对色风衣内衬的深血红（#6A121D）240g 极薄兰精莫代尔弹力针织。内层完整扎入高腰裤消除鼓胀；表层从高领后颈延伸出锋锐斜裁半斗篷绕过右肩垂落，自然留出左侧腰带断锋扣头。',
+          fabric: '240g 高支兰精莫代尔 × 长绒棉高弹微压针织',
+          swatches: SANGUIS_TOP_SWATCHES,
+          defaultSwatch: 0
         },
         {
           sku: 'ETCH-03',
           line: 'etch',
           gender: 'men',
-          name: '垂坠缠绕式先锋阔腿长裤',
-          en: 'Draped Wrap Avant-Garde Trousers',
+          name: '血蚀 · 暗扣双模式斜裁露红长裤',
+          en: 'ETCH-01C SANGUIS Split-Snap Draped Trousers',
           archetype: 'flared_trousers',
-          shortNote: '不对称前片叠层缠绕设计，重塑常规西裤的几何秩序。',
-          desc: '前片附加折纸式斜裁垂片，随行走自然打开层次阴影，兼顾宽阔步幅与高辨识度秀场造型力。',
-          fabric: '重磅垂感精纺毛涤 · 折纸叠层前片',
-          swatches: ETCH_SWATCHES,
+          shortNote: '右腿脚口 3 枚微暗扣切换 3D 立体折翼与高斜开叉露深血红缎面内衬。',
+          desc: '采用与风衣同源轻薄高垂精纺羊毛斜纹。右腿大腿覆以平整斜裁刃片，脚口藏 3 枚哑光黑枪灰微暗扣，扣合支撑 3D 折翼脊线、解开随步履张开高斜血红开叉；左腿辅以连续螺旋斜向走线。',
+          fabric: '哑光曜石黑高垂精纺羊毛斜纹 · 深血红缎面内衬',
+          swatches: SANGUIS_PANTS_SWATCHES,
+          defaultSwatch: 0
+        },
+        {
+          sku: 'ETCH-04',
+          line: 'etch',
+          gender: 'men',
+          name: '血蚀 · 双面法国小牛皮锋刃扣腰带',
+          en: 'ETCH-01D SANGUIS Reversible Blade-Buckle Belt',
+          archetype: 'belt',
+          sizeType: 'belt',
+          sizes: ['85', '90', '95', '100'],
+          defaultSize: '90',
+          shortNote: '2.4cm 窄版法国哑光黑 Box 小牛皮 × 深血红油蜡皮双面可翻，配不对称斜角断锋扣。',
+          desc: '可独立配搭的高奢单品。一面法国哑光黑 Box 小牛皮、一面深血红油蜡小牛皮，配 35° 斜切皮尾、五遍深红油边与 180° 隐藏旋转扣桥；拉丝黑枪灰实心斜角断锋针扣，零多余 Logo。',
+          fabric: '法国哑光 Box 小牛皮 × 深血红油蜡牛皮 · 拉丝黑枪灰钢扣',
+          swatches: SANGUIS_BELT_SWATCHES,
           defaultSwatch: 0
         }
       ];
@@ -2578,7 +2926,9 @@
         carboLook01Container: document.getElementById('carbo-look01-container'),
         fjellPassoContainer: document.getElementById('fjell-passo-container'),
         fjellCrestaContainer: document.getElementById('fjell-cresta-container'),
+        fjellSentieroExtra: document.getElementById('fjell-sentiero-extra'),
         ossaFlagshipContainer: document.getElementById('ossa-flagship-container'),
+        etchSanguisContainer: document.getElementById('etch-sanguis-container'),
         look01Frame: document.getElementById('look01-frame'),
         look01Img: document.getElementById('look01-img'),
         look01Illustration: document.getElementById('look01-illustration'),
@@ -2932,7 +3282,9 @@
           el.carboLook01Container.style.display = 'none';
           el.fjellPassoContainer.style.display = 'none';
           el.fjellCrestaContainer.style.display = 'none';
+          el.fjellSentieroExtra.style.display = 'none';
           el.ossaFlagshipContainer.style.display = 'none';
+          el.etchSanguisContainer.style.display = 'none';
           el.collectionProductGrid.style.display = 'none';
           el.carboAdamaContainer.style.display = 'block';
           if (el.adamaPanel) {
@@ -2949,7 +3301,9 @@
         el.carboLook01Container.style.display = col.key === 'carbo' ? 'block' : 'none';
         el.fjellPassoContainer.style.display = col.key === 'fjell' ? 'block' : 'none';
         el.fjellCrestaContainer.style.display = col.key === 'fjell' ? 'block' : 'none';
+        el.fjellSentieroExtra.style.display = col.key === 'fjell' ? 'block' : 'none';
         el.ossaFlagshipContainer.style.display = col.key === 'ossa' ? 'block' : 'none';
+        el.etchSanguisContainer.style.display = col.key === 'etch' ? 'block' : 'none';
 
         const list = PRODUCTS.filter(function (p) {
           return p.line === col.key;
@@ -2961,8 +3315,9 @@
           const dots = p.swatches.map(function (s) {
             return `<span class="swatch-mini-dot" style="background:${s.hex};" title="${s.name}"></span>`;
           }).join('');
+          const containCls = (swatch.photos && swatch.photos.length && swatch.photos[0].contain) ? ' is-contain' : '';
           const visualHtml = (swatch.photos && swatch.photos.length)
-            ? `<img class="product-card-photo" src="${swatch.photos[0].src}" alt="${p.name} · ${swatch.name}" loading="lazy" />`
+            ? `<img class="product-card-photo${containCls}" src="${swatch.photos[0].src}" alt="${p.name} · ${swatch.name}" loading="lazy" />`
             : renderGarmentSVG(p.archetype, swatch);
           return `
             <button class="product-card" type="button" data-open-sku="${p.sku}" data-reveal style="--d:${Math.min(idx % 3, 3) * 0.06}s">
@@ -3004,7 +3359,8 @@
 
         el.look01Img.addEventListener('load', function () {
           el.look01Frame.classList.remove('is-fallback');
-          el.look01FrameTag.textContent = state.customLook01DataUrl ? 'LOOK 01 · 本地实拍预览' : 'LOOK 01 · CARBO 实拍';
+          el.look01Img.classList.toggle('is-custom-cover', Boolean(state.customLook01DataUrl));
+          el.look01FrameTag.textContent = state.customLook01DataUrl ? 'LOOK 01 · 本地实拍预览' : 'CARBO-01 · 方案 A 矢量款式图';
         });
 
         // If already failed before listener attached
@@ -3025,6 +3381,7 @@
             state.customLook01DataUrl = ev.target.result;
             el.look01Img.src = state.customLook01DataUrl;
             el.look01Frame.classList.remove('is-fallback');
+            el.look01Img.classList.add('is-custom-cover');
             el.look01FrameTag.textContent = 'LOOK 01 · 本地实拍预览';
             el.look01ResetBtn.classList.add('is-visible');
           };
@@ -3035,7 +3392,8 @@
           state.customLook01DataUrl = null;
           el.look01FileInput.value = '';
           el.look01ResetBtn.classList.remove('is-visible');
-          el.look01Img.src = 'assets/IMG_4390.jpeg';
+          el.look01Img.classList.remove('is-custom-cover');
+          el.look01Img.src = 'assets/carbo/carbo01_plan_a.svg';
         });
       }
 
@@ -3110,8 +3468,9 @@
       function renderDrawerSizes(product) {
         const sizes = product.sizes || ['S', 'M', 'L', 'XL'];
         const isShoe = product.sizeType === 'shoe';
-        el.drawerSizeLabel.textContent = isShoe ? '标准鞋码 · EU Size' : '标准成衣尺码 · Size';
-        el.drawerSizeGuideBtn.style.display = isShoe ? 'none' : '';
+        const isBelt = product.sizeType === 'belt';
+        el.drawerSizeLabel.textContent = isShoe ? '标准鞋码 · EU Size' : (isBelt ? '腰围尺码 · Belt Size (cm)' : '标准成衣尺码 · Size');
+        el.drawerSizeGuideBtn.style.display = (isShoe || isBelt) ? 'none' : '';
         el.drawerSizeSelector.classList.toggle('is-shoe-sizes', isShoe);
 
         el.drawerSizeSelector.innerHTML = sizes.map(function (sz) {
@@ -3205,7 +3564,7 @@
       el.drawerTaobaoBtn.addEventListener('click', function () {
         if (!state.drawerProduct) return;
         const swatch = state.drawerProduct.swatches[state.drawerSwatchIdx] || state.drawerProduct.swatches[0];
-        const sizeSuffix = state.drawerProduct.sizeType === 'shoe' ? ' 码（EU）' : ' 码';
+        const sizeSuffix = state.drawerProduct.sizeType === 'shoe' ? ' 码（EU）' : (state.drawerProduct.sizeType === 'belt' ? ' cm' : ' 码');
         const summary = 'VORMO 官方淘宝店 · ' + state.drawerProduct.sku + ' ' + state.drawerProduct.name + '（' + swatch.name + ' / ' + state.drawerSize + sizeSuffix + '）';
         if (navigator.clipboard && navigator.clipboard.writeText) {
           navigator.clipboard.writeText(summary).catch(function () {});
